@@ -787,7 +787,7 @@
             <span class="tag">${a.typeIcon ? `<img src="${img(a.typeIcon)}" alt="">` : ""}${esc(a.type)}</span>
           </div>
           ${a.desc ? `<p class="lede txt" style="font-style:italic">${rich(a.desc)}</p>` : ""}
-          ${AS ? levelBox(AS.atk.length, statRow("atk", "ATK", "stAtk") + statRow("atk", "ATK %", "stUp")) : ""}
+          ${AS ? levelBox(AS.atk.length, statRow("atk", "ATK", "stAtk") + (AS.sub ? statRow({ "HP %": "hp", "DEF %": "def", "CRIT Rate": "crit", "CRIT DMG": "crit" }[AS.sub] || "atk", esc(AS.sub), "stUp") : "")) : ""}
           ${AS ? matBox(AS.mats, SD.items, S("MATERIAL ASCENSION · LV.1 → " + AS.atk.length, "ASCENSION MATERIALS · LV.1 → " + AS.atk.length)) : ""}
           ${a.effect ? `
             <div class="group-label">${S("Efek Arc", "Arc Effect")}</div>
@@ -814,7 +814,7 @@
         const i = +$("#lvRange").value - 1;
         $("#lvNum").textContent = i + 1;
         $("#stAtk").textContent = nf(AS.atk[i]);
-        $("#stUp").textContent = `${+(AS.up[i] * 100).toFixed(1)}%`;
+        if (AS.sub) $("#stUp").textContent = AS.pct ? `${+(AS.up[i] * 100).toFixed(2)}%` : nf(AS.up[i]);
       };
       $("#lvRange").addEventListener("input", upd);
       upd();
@@ -2665,7 +2665,7 @@
       cB: S("Biarkan ATK. Ganti hanya kalau skill itu menghitung damage dari HP atau DEF.", "Leave it on ATK. Change only if that skill scales with HP or DEF."),
       cEl: S("Elemen serangannya. Sudah otomatis sesuai karakter, tidak perlu diubah.", "The attack's element. Already set from the character, no need to change it."),
       cR: S("Pilih serangan yang mau dihitung, misalnya satu kali pakai skill.", "Pick the attack to calculate, for example one use of the skill."),
-      cAP: S("Tambahan ATK dalam persen. Jumlahkan semua yang tertulis \"ATK +…%\" dari modul dan buff. Contoh: +10% dan +20% → isi 30. Tidak ada? Isi 0.", "Extra ATK in percent. Add up every \"ATK +…%\" from modules and buffs. Example: +10% and +20% → enter 30. None? Enter 0."),
+      cAP: S("Tambahan ATK dalam persen. Jumlahkan semua yang tertulis \"ATK +…%\" dari modul dan buff. Contoh: +10% dan +20% → isi 30. Sub-stat ATK % dari Arc sudah dihitung otomatis, jangan dimasukkan lagi. Tidak ada? Isi 0.", "Extra ATK in percent. Add up every \"ATK +…%\" from modules and buffs. Example: +10% and +20% → enter 30. The Arc's ATK % sub-stat is added automatically, do not enter it again. None? Enter 0."),
       cAF: S("Tambahan ATK berupa angka biasa, tanpa tanda %, misalnya \"ATK +50\". Base ATK karakter dan Arc tidak perlu diisi di sini, sudah otomatis. Tidak ada? Isi 0.", "Extra ATK as a plain number, no % sign, such as \"ATK +50\". Do not enter base ATK here, it is automatic. None? Enter 0."),
       cCR: S("Tulis CRIT Rate persis seperti di status karakter. Contoh: tertulis 45% → isi 45.", "Enter CRIT Rate exactly as shown in the character stats. Example: it shows 45% → enter 45."),
       cCD: S("Tulis CRIT DMG persis seperti di status karakter. Contoh: tertulis 150% → isi 150.", "Enter CRIT DMG exactly as shown in the character stats. Example: it shows 150% → enter 150."),
@@ -2768,7 +2768,9 @@
       const e = esper($c("cE").value), st = SD.espers[e.id], lc = clamp(val("cL"), 1, 80), s = enemyStat();
       const arc = $c("cA").value ? SD.arcs[$c("cA").value] : null, la = clamp(val("cAL"), 1, 80);
       const base = $c("cB").value, bs = st[base][lc - 1], arcAtk = base === "atk" && arc ? arc.atk[la - 1] : 0;
-      const statAuto = (bs + arcAtk) * (1 + val("cAP") / 100) + val("cAF"), useTotal = val("cAT") > 0, stat = useTotal ? val("cAT") : statAuto;
+      const arcPct = arc && arc.sub === base.toUpperCase() + " %" ? +(arc.up[la - 1] * 100).toFixed(2) : 0;
+      const arcCrit = arc && /^CRIT/.test(arc.sub || "") ? `${arc.sub} ${+(arc.up[la - 1] * 100).toFixed(2)}%` : "";
+      const statAuto = (bs + arcAtk) * (1 + (val("cAP") + arcPct) / 100) + val("cAF"), useTotal = val("cAT") > 0, stat = useTotal ? val("cAT") : statAuto;
       const resCut = (val("cRR") + val("cRP")) / 100;
       const sk = (st.skills[$c("cG").value] || {}).rows || [], row = sk[+$c("cR").value];
       const lvS = clamp(val("cSL"), 1, 10), ratio = row ? ratioOf(row.f, row.v[Math.min(lvS, row.v.length) - 1]) : null;
@@ -2781,8 +2783,9 @@
         const noCrit = stat * (ratio / 100) * bonus * dz * rz * fin, crit = noCrit * (1 + cd), avg = noCrit * (1 + cr * cd);
         const hits = Math.ceil(s.hp / Math.max(1, avg)).toLocaleString(LANG === "en" ? "en-US" : "id-ID");
         $c("cOut").innerHTML = `<div class="cres"><div><span>${S("Tanpa CRIT", "Non-crit")}</span><b>${num(noCrit)}</b></div><div><span>CRIT</span><b>${num(crit)}</b></div><div class="avg"><span>${S("Rata-rata", "Average")}</span><b>${num(avg)}</b></div></div>
-          <p class="mono calc-eq">${useTotal ? `${base.toUpperCase()} ${S("total dari game", "total from game")} = <b>${num(stat)}</b>` : `Base ${base.toUpperCase()}: ${num(bs)} (${S("karakter", "character")} Lv${lc})${arcAtk ? ` + ${num(arcAtk)} (Arc Lv${la})` : ""} → × (1 + ${val("cAP")}%) + ${num(val("cAF"))} (flat) = <b>${num(stat)}</b>`}</p>
+          <p class="mono calc-eq">${useTotal ? `${base.toUpperCase()} ${S("total dari game", "total from game")} = <b>${num(stat)}</b>` : `Base ${base.toUpperCase()}: ${num(bs)} (${S("karakter", "character")} Lv${lc})${arcAtk ? ` + ${num(arcAtk)} (Arc Lv${la})` : ""} → × (1 + ${val("cAP")}%${arcPct ? ` + ${arcPct}% (Arc)` : ""}) + ${num(val("cAF"))} (flat) = <b>${num(stat)}</b>`}</p>
           <p class="mono calc-eq">${num(stat)} ${base.toUpperCase()} × ${ratio}% × ${bonus.toFixed(2)} (DMG) × ${dz.toFixed(3)} (DEF) × ${rz.toFixed(3)} (RES ${esc($c("cEl").value)}) × ${fin.toFixed(2)} (Final) · CR ${Math.round(cr * 100)}% / CD ${Math.round(cd * 100)}%</p>
+          ${arcCrit ? `<p class="txt calc-note">${S(`Sub-stat Arc ini (${arcCrit}) tidak ditambahkan otomatis. Isi CRIT Rate dan CRIT DMG sesuai layar status karakter saat Arc dipakai.`, `This Arc's sub-stat (${arcCrit}) is not added automatically. Enter CRIT Rate and CRIT DMG as shown on the character status screen with the Arc equipped.`)}</p>` : ""}
           <p class="txt calc-note">${S(`Butuh sekitar ${hits} serangan seperti ini untuk menghabiskan HP musuh.`, `About ${hits} hits like this to deplete the enemy's HP.`)}</p>`;
       }
       // Break: jumlah semua karakter (harus 4)

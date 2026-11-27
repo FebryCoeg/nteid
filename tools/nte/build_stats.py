@@ -1,7 +1,8 @@
 """Statistik Esper dan Arc per level -> nte/data/stats.json
 
 Esper : stat dasar (DT_PlayerPackData) + paket level (DT_PlayerModifyPackData, <Nama>_lv_N)
-Arc   : ATK paket level (DT_ForkModifyData) + ATK tahap breakthrough, serta ATK% tahap tersebut
+Arc   : ATK paket level (DT_ForkModifyData) + ATK tahap breakthrough, serta sub-stat tahap tersebut
+        (ATK %, HP %, DEF %, CRIT Rate, CRIT DMG, Break Intensity, atau Charge Efficiency)
 Angka Sakiri Lv.80 (HP 9955, ATK 386, DEF 549) dan Cosmos Daze, Wild Reverie Lv.80
 (ATK 475, ATK 25%) cocok dengan situs referensi.
 
@@ -133,7 +134,10 @@ def skill_levels(char_id, cfg, tips, dmg):
     return out
 
 
-BONUS_NAMES = {"AtkUp": "ATK", "HPMaxUp": "HP", "DefUp": "DEF", "CritBase": "CRIT Rate", "CritDamageBase": "CRIT DMG"}
+BONUS_NAMES = {"AtkUp": "ATK", "HPMaxUp": "HP", "DefUp": "DEF", "CritBase": "CRIT Rate", "CritDamageBase": "CRIT DMG",
+               "UnbalIntensityBase": "Break Intensity", "ChargeGetEfficiencyBase": "Charge Efficiency"}
+PERCENT_UP = {"AtkUp", "HPMaxUp", "DefUp"}  # ditulis "ATK %" dst. supaya beda dari angka biasa
+FLAT_PROPS = {"UnbalIntensityBase"}  # angka biasa, bukan persen
 
 
 def affinity(cid, role, drops, gifts, mod):
@@ -206,6 +210,17 @@ def esper_stats():
     return out
 
 
+def arc_sub(stage_mods):
+    """Sub-stat Arc dari tahap breakthrough: (properti, label, apakah persen), atau None bila tidak ada di data."""
+    props = {k for m in stage_mods for k in m if k != "AtkBase"}
+    if not props:
+        return None
+    assert len(props) == 1 and props <= set(BONUS_NAMES), f"sub-stat Arc belum dikenal: {sorted(props)}"
+    prop = props.pop()
+    label = BONUS_NAMES[prop] + (" %" if prop in PERCENT_UP else "")
+    return prop, label, prop not in FLAT_PROPS
+
+
 def arc_stats():
     items = B.table("DataTable/Fork/DT_ForkItemData.json")
     upg = B.table("DataTable/Fork/DT_ForkUpgradeData.json")
@@ -230,6 +245,7 @@ def arc_stats():
             continue
         cap = stages[-1][0]
         atk, up = [], []
+        kind = arc_sub([s[1] for s in stages])
         for lv in range(1, cap + 1):
             u = upg.get(f"{up_id}_{lv}")
             if not u:
@@ -237,14 +253,18 @@ def arc_stats():
             m = mods(fmod, u["ModifyPack"])
             st = next((s for s in stages if s[0] >= lv), stages[-1])[1]
             atk.append(round(m.get("AtkBase", 0) + st.get("AtkBase", 0)))
-            up.append(round(st.get("AtkUp", 0), 4))
+            if kind:
+                up.append(round(st[kind[0]], 4))
         items_t, gold_t = [], []
         n = 0
         while f"{br_id}_{n}" in brk:
             items_t.append(brk[f"{br_id}_{n}"].get("NeedItems"))
             gold_t.append(brk[f"{br_id}_{n}"].get("NeedGolds"))
             n += 1
-        out[a["slug"]] = {"atk": atk, "up": up, "caps": [s[0] for s in stages], "mats": mat_list(parse_items(*items_t, *gold_t))}
+        row = {"atk": atk, "caps": [s[0] for s in stages], "mats": mat_list(parse_items(*items_t, *gold_t))}
+        if kind:
+            row.update(sub=kind[1], pct=kind[2], up=up)
+        out[a["slug"]] = row
     return out
 
 
@@ -299,7 +319,9 @@ if __name__ == "__main__":
     s = data["espers"].get("1003")
     assert (s["hp"][79], s["atk"][79], s["def"][79]) == (9955, 386, 549), s
     bopu = data["arcs"]["cosmos-daze-wild-reverie"]
-    assert (bopu["atk"][79], bopu["up"][79]) == (475, 0.25), bopu
+    assert (bopu["atk"][79], bopu["sub"], bopu["up"][79]) == (475, "ATK %", 0.25), bopu
+    dotted = data["arcs"]["dotted-horizon"]
+    assert (dotted["sub"], dotted["up"][0], dotted["up"][79]) == ("CRIT DMG", 0.192, 0.48), dotted
     (B.OUT_DATA / "stats.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     B.build_images()
     print("Esper:", len(data["espers"]), "Arc:", len(data["arcs"]))
