@@ -21,3 +21,16 @@ test("awakening: terjemahan ID dan EN memuat angka yang sama", () => {
     for (const [n, t] of Object.entries(rows)) assert.deepEqual(nums(t.id), nums(t.en), `${slug} ${n}`);
   }
 });
+
+for (const [lang, data] of [["id", ID], ["en", EN]]) {
+  test(`awakening (${lang}): bonus Awakening di daftar console ikut isian dari layar game`, () => {
+    for (const [slug, rows] of Object.entries(O)) {
+      if (slug.startsWith("_")) continue;
+      const e = data.find((x) => x.slug === slug);
+      for (const [n, t] of Object.entries(rows)) {
+        const name = e.awakening[+n - 1].name;
+        for (const c of e.console.filter((x) => x.name === name)) assert.equal(c.desc, t[lang], `${slug} ${n} console`);
+      }
+    }
+  });
+}

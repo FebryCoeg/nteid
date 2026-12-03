@@ -26,3 +26,22 @@ for (const [lang, arcs] of [["id", ID], ["en", EN]]) {
     assert.deepEqual([a.sub, a.up[79]], ["ATK %", 0.25]);
   });
 }
+
+test("setiap Arc punya stat utama (ATK) dan sub-stat sampai Lv.80", () => {
+  const fs = require("node:fs");
+  const path = require("node:path");
+  const J = (n) => JSON.parse(fs.readFileSync(path.join(__dirname, "../../../nte/data", n), "utf8"));
+  const arcs = J("arcs.json"), stats = J("stats.json").arcs, en = J("en/stats.json").arcs;
+  for (const a of arcs) for (const [lang, s] of [["id", stats[a.slug]], ["en", en[a.slug]]]) {
+    assert.ok(s, `${a.slug} (${lang}) tanpa stat`);
+    assert.ok(s.atk.length >= 20 && s.atk.every((v) => v > 0), `${a.slug} ATK`);
+    assert.ok(s.sub && s.up.length === s.atk.length && s.up[s.up.length - 1] > 0, `${a.slug} sub-stat`);
+    assert.equal(s.atk.length, s.caps[s.caps.length - 1], `${a.slug} panjang level`);
+  }
+});
+
+test("baris Arc di tab Build menampilkan ATK dan sub-stat Lv.80", () => {
+  const app = require("node:fs").readFileSync(require("node:path").join(__dirname, "../../../nte/app.js"), "utf8");
+  assert.match(app, /arcSubText\(arcStats\[a\.slug\]\)/);
+  assert.match(app, /const arcSubText = /);
+});

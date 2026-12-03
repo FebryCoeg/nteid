@@ -353,6 +353,10 @@ def build_espers():
             if int(n) <= len(awaken):
                 awaken[int(n) - 1]["desc"] = t["en" if LANG_BUILD == "en" else "id"]
         skills, extras = esper_skills(ns, name)
+        for n, t in fix.items():  # bonus Awakening juga tercatat di daftar console
+            for ex in extras:
+                if int(n) <= len(awaken) and ex["name"] == awaken[int(n) - 1]["name"]:
+                    ex["desc"] = t["en" if LANG_BUILD == "en" else "id"]
         lk = like.get(cid, {})
         prof = esper_profile(name) or {}
         el = (ed.get("CharacterElementType") or "").rsplit("_", 1)[-1]
@@ -624,7 +628,14 @@ def main():
     (TOOLS / "untranslated.json").write_text(json.dumps(pend, ensure_ascii=False, indent=1), encoding="utf-8")
     total = len(PENDING) + sum(1 for _ in I18N)
     chars = sum(len(k) for k in PENDING)
-    meta = {"source": REPO, "sourceCommit": SRC["sha"], "sourceVersion": SRC["version"],
+    # pesan commit tidak selalu berupa nomor versi (mis. "bump icon"); pakai versi sebelumnya bila begitu
+    ver = SRC["version"]
+    if not re.match(r"^\d+\.\d+", ver):
+        try:
+            ver = json.loads((OUT_DATA / "meta.json").read_text(encoding="utf-8")).get("sourceVersion", ver)
+        except (OSError, ValueError):
+            pass
+    meta = {"source": REPO, "sourceCommit": SRC["sha"], "sourceVersion": ver,
             "sourceDate": SRC["date"], "translated": len(I18N), "pending": len(PENDING)}
     save("meta", meta)
     # daftar file sumber yang dipakai, supaya check_update.py hanya melaporkan perubahan yang relevan

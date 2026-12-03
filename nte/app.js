@@ -610,9 +610,10 @@
               <p class="txt bd-teamnote">${S("Ini satu susunan tim yang sudah diuji. Rekomendasi susunan tim lain baru bisa dibandingkan setelah ada rekaman pertarungan dengan tim berbeda.", "This is one team that has been tested. Other team compositions can only be compared once recordings of different teams are available.")}</p></div>`;
           }
           const arcStats = SD.arcs || {};
+          const arcSubText = (st) => (st && st.sub && st.up && st.up.length ? ` · ${esc(st.sub)} ${st.pct ? `${+(st.up[st.up.length - 1] * 100).toFixed(2)}%` : nf(st.up[st.up.length - 1])}` : "");
           if ((bd.arcs || []).length) html += `<div class="af-sec"><h4>${S("Arc terbaik", "Best Arcs")}</h4><p class="mono">${S("URUTAN = PRIORITAS · ATK DASAR PADA LV.80", "ORDER = PRIORITY · BASE ATK AT LV.80")}</p>${calcNote}${bd.arcNote ? `<p class="txt bd-arcnote">${esc(tx(bd.arcNote))}</p>` : ""}<div class="bd-arcs">${bd.arcs.map(arcOf).filter(Boolean).map((a, i) => {
             const at = (arcStats[a.slug] || {}).atk, why = bd.role ? [] : (bd.arcWhy || {})[a.slug] || [];
-            return `<a class="bd-arc q${a.rarity}" href="/arc/${a.slug}" data-link>${rankBadge(i)}<img src="${img(a.icon)}" alt="" loading="lazy"><span><b>${esc(a.name)}</b><small>${esc(a.type)} · ★${a.rarity}${at ? ` · ATK ${at[at.length - 1]}` : ""}</small>${why.length ? `<span class="bd-why">${why.map((c) => WHY[c] ? `<em>${esc(WHY[c])}</em>` : "").join("")}</span>` : ""}</span>${pctOf((bd.arcPct || {})[a.slug])}</a>`;
+            return `<a class="bd-arc q${a.rarity}" href="/arc/${a.slug}" data-link>${rankBadge(i)}<img src="${img(a.icon)}" alt="" loading="lazy"><span><b>${esc(a.name)}</b><small>${esc(a.type)} · ★${a.rarity}${at ? ` · ATK ${at[at.length - 1]}` : ""}${arcSubText(arcStats[a.slug])}</small>${why.length ? `<span class="bd-why">${why.map((c) => WHY[c] ? `<em>${esc(WHY[c])}</em>` : "").join("")}</span>` : ""}</span>${pctOf((bd.arcPct || {})[a.slug])}</a>`;
           }).join("")}</div></div>`;
           if ((bd.sets || []).length) html += `<div class="af-sec"><h4>${S("Cartridge terbaik", "Best Cartridges")}</h4><p class="mono">${S("SET MODUL BERURUTAN", "MODULE SETS IN ORDER")}</p>${bd.sets.map((x, i) => {
             const st = MODS.sets.find((m) => m.id === x.id); if (!st) return "";

@@ -227,6 +227,8 @@ def arc_stats():
     brk = B.table("DataTable/Fork/DT_ForkBreakthroughData.json")
     fmod = B.table(P + "DT_ForkModifyData.json")
     by_lower = {k.lower(): k for k in items}
+    # nama paket di tabel item kadang beda huruf besar/kecil dari kunci tabel (mis. Fork_wushoutieyu vs fork_wushoutieyu)
+    brk = {k.lower(): v for k, v in brk.items()}
     arcs = json.loads((B.OUT_DATA / "arcs.json").read_text(encoding="utf-8"))
     out = {}
     for a in arcs:
@@ -237,8 +239,8 @@ def arc_stats():
         up_id, br_id = ed["UpgradePackId"], ed["BreakthroughPackId"]
         stages = []
         n = 0
-        while f"{br_id}_{n}" in brk:
-            r = brk[f"{br_id}_{n}"]
+        while f"{br_id}_{n}".lower() in brk:
+            r = brk[f"{br_id}_{n}".lower()]
             stages.append((r["MaxForkLevel"], mods(fmod, r["ModifyPackID"])))
             n += 1
         if not stages:
@@ -257,9 +259,9 @@ def arc_stats():
                 up.append(round(st[kind[0]], 4))
         items_t, gold_t = [], []
         n = 0
-        while f"{br_id}_{n}" in brk:
-            items_t.append(brk[f"{br_id}_{n}"].get("NeedItems"))
-            gold_t.append(brk[f"{br_id}_{n}"].get("NeedGolds"))
+        while f"{br_id}_{n}".lower() in brk:
+            items_t.append(brk[f"{br_id}_{n}".lower()].get("NeedItems"))
+            gold_t.append(brk[f"{br_id}_{n}".lower()].get("NeedGolds"))
             n += 1
         row = {"atk": atk, "caps": [s[0] for s in stages], "mats": mat_list(parse_items(*items_t, *gold_t))}
         if kind:
