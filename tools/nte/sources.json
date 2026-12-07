@@ -1,5 +1,5 @@
 {
-"commit": "c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e",
+"commit": "4c573de386fb17d854180222a0b872360b068724",
 "data": [
 "DataTable/Character/Appearance/DT_AppearanceData.json",
 "DataTable/Character/Awaken/1003AwakenEffect.json",
@@ -630,6 +630,15 @@
 "UI/store/UI_YH_Operate_Info_Like_01.png": "img/item/ui_yh_operate_info_like_01.webp",
 "UI_Icon/Appearance/1074/Fashion_1074_0/1024_Fashion_1074_0.png": "img/fashion/1024_fashion_1074_0.webp",
 "UI_Icon/Appearance/1074/Fashion_1074_0/256_Fashion_1074_0.png": "img/fashion/256_fashion_1074_0.webp",
+"UI_Icon/Appearance/1074/Fashion_1074_1/1024_Fashion_1074_1.png": "img/fashion/1024_fashion_1074_1.webp",
+"UI_Icon/Appearance/1074/Fashion_1074_1/256_Fashion_1074_1.png": "img/fashion/256_fashion_1074_1.webp",
+"UI_Icon/Appearance/1074/Fashion_1074_1/Avatar_Fashion_1074_1.png": "img/item/avatar_fashion_1074_1.webp",
+"UI_Icon/Appearance/1074/Fashion_1074_2/1024_Fashion_1074_2.png": "img/fashion/1024_fashion_1074_2.webp",
+"UI_Icon/Appearance/1074/Fashion_1074_2/256_Fashion_1074_2.png": "img/fashion/256_fashion_1074_2.webp",
+"UI_Icon/Appearance/1074/Fashion_1074_2/Avatar_Fashion_1074_2.png": "img/item/avatar_fashion_1074_2.webp",
+"UI_Icon/Appearance/1074/Fashion_1074_nighty/1024_Fashion_1074_nighty.png": "img/fashion/1024_fashion_1074_nighty.webp",
+"UI_Icon/Appearance/1074/Fashion_1074_nighty/256_Fashion_1074_nighty.png": "img/fashion/256_fashion_1074_nighty.webp",
+"UI_Icon/Appearance/1074/Fashion_1074_nighty/Avatar_Fashion_1074_nighty.png": "img/item/avatar_fashion_1074_nighty.webp",
 "UI_Icon/Appearance/1074/Fashion_Glide_1074/256_Fashion_Glide_1074.png": "img/item/256_fashion_glide_1074.webp",
 "UI_Icon/Appearance/1074/Fashion_Vehicle_1074/256_Fashion_Vehicle_1074.png": "img/item/256_fashion_vehicle_1074.webp",
 "UI_Icon/Appearance/1090/Fashion_1090_0/1024_Fashion_1090_0.png": "img/fashion/1024_fashion_1090_0.webp",
