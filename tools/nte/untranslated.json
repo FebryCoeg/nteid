@@ -1,1 +1,10 @@
-[]
+[
+ {
+  "en": "<i>The ordinary moments of our lives may be miracles still unfolding.</i>\n<i>Whose fleeting shadow will you glimpse in a scene from yesterday?</i>\n\nFeatures both single-target and AoE forms.\nDefaults to the AoE form at <b>Weak Connection</b>.\nAt <b>Medium Connection</b> or <b>Strong Connection</b>, automatically switches between the two forms based on the target-scan results of the Intermittent Existence, Goodbye to You, and I'm Here while she is active.\nThe DMG Ratio of Do You Get Deja Vu is determined by her <b>Connection Strength</b> at the time of casting. After casting or leaving combat, her <b>Connection Strength</b> resets to <b>Weak Connection</b>.\n\nGrants the whole team an ATK Bonus based on her Base ATK after casting Do You Get Deja Vu, increasing their Follow-up Attack DMG for a limited time.\nGrants the <b>On the Line</b> buff. While this buff is active, <b>Remembrance</b> automatically triggers as a coordinated attack if Elyms is off-field.\n<b>Remembrance</b> takes the same single-target or AoE form as the preceding Do You Get Deja Vu, with its DMG Ratio determined by her <b>Connection Strength</b> when that skill was cast.\nDMG dealt by <b>Remembrance</b> counts as Follow-up Attack DMG.\nThe <b>On the Line</b> buff ends when <b>Remembrance</b> reaches its use limit.",
+  "ctx": "skill:Elyms"
+ },
+ {
+  "en": "Allows DMG dealt by all team members to ignore <b>12%</b> of the target's All Resistances while Elyms is alive and on the team.\nDeals <b>1</b> additional instance of <b>Cosmos DMG</b> when the final instance of Goodbye to You hits a target, provided the skill consumed <b>Optical Illusion</b>. At the current level of Counting Electric Sheep, this additional hit's DMG Ratio is <b>{0}%</b> per <b>Optical Illusion</b><b> stack consumed</b>.",
+  "ctx": "console:Elyms"
+ }
+]
