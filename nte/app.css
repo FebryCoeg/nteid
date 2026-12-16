@@ -1940,3 +1940,20 @@ main { flex: 1; width: 100%; max-width: 1320px; margin: 0 auto; padding: clamp(1
 .bd-video span { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
 .bd-video b { font: 800 0.92rem var(--display); }
 .bd-video small { font: 500 0.78rem var(--body); color: var(--muted); }
+
+/* ---------------- Impor tracker dari tangkapan layar ---------------- */
+.oc-card[hidden] { display: none; }
+.oc-status { margin-top: 10px; min-height: 1.2em; text-transform: none; letter-spacing: 0.02em; overflow-wrap: anywhere; }
+.oc-sum { margin-top: 12px; }
+.oc-warns { margin: 10px 0 0; padding-left: 18px; color: var(--gold); font-size: 0.85rem; }
+.oc-tablewrap { overflow-x: auto; margin-top: 8px; border-radius: 14px; background: var(--panel-2); }
+.oc-table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.oc-table td { padding: 8px 10px; border-bottom: 1px solid var(--panel-3); vertical-align: middle; }
+.oc-table tr:last-child td { border-bottom: 0; }
+.oc-table select { max-width: 100%; padding: 6px 8px; border-radius: 10px; background: var(--panel); color: var(--text); border: 2px solid var(--edge); font: inherit; }
+.oc-raw { display: block; margin-top: 3px; color: var(--muted); font: 500 0.68rem var(--mono); }
+.oc-doubt { background: color-mix(in srgb, var(--gold) 14%, transparent); }
+.oc-doubt select { border-color: var(--gold); }
+.oc-rk { display: inline-grid; place-items: center; min-width: 26px; height: 26px; border-radius: 8px; border: 2px solid var(--edge); font: 800 0.8rem var(--mono); color: var(--ink); background: var(--cream); }
+.oc-rk.oc-S { background: var(--gold); }
+.oc-rk.oc-A { background: #e46bd0; }

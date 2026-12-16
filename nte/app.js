@@ -1948,6 +1948,12 @@
             <p class="txt calc-note" style="margin-top:10px">${S("Data tersimpan di browser ini saja. Ekspor berkasnya untuk dipindah ke perangkat lain.", "Data is stored in this browser only. Export the file to move it to another device.")}</p></section>
         </div>
       </div>
+      <section class="calc-card oc-card" id="tkOcrCard" style="margin-top:14px"><h3>${S("Impor dari tangkapan layar", "Import from screenshots")}</h3>
+        <p class="txt calc-note">${S("Buka Board Details → Dice Roll Records di game (papan Limited), lalu foto tiap halaman dari 1 sampai terakhir. Pilih semua gambarnya di sini; roll, A-Class, dan pity S-Class dihitung otomatis. Gambar dibaca di browsermu dan tidak diunggah ke mana pun. Satu roll = satu waktu perolehan.", "Open Board Details → Dice Roll Records in the game (Limited board) and screenshot every page from 1 to the last. Pick all the images here; rolls, A-Class and S-Class pity are worked out for you. Images are read in your browser and are never uploaded. One roll = one acquisition time.")}</p>
+        <div class="gc-btns"><button type="button" class="chip" id="ocPick" aria-pressed="true">${S("Pilih gambar…", "Choose images…")}</button><button type="button" class="chip" id="ocClear" hidden>${S("Mulai ulang", "Start over")}</button></div>
+        <input type="file" id="ocFile" accept="image/*" multiple hidden>
+        <p class="mono oc-status" id="ocStatus" role="status" aria-live="polite"></p>
+        <div id="ocOut"></div></section>
       <section class="calc-card" style="margin-top:14px"><h3>${S("Diagram pity", "Pity chart")}</h3><div id="tkChart" class="tk-chart"></div></section>`;
 
     const $t = (s) => main.querySelector(s);
@@ -2104,6 +2110,79 @@
       if (!confirm(S("Hapus semua catatan di tab ini?", "Delete all entries in this tab?"))) return;
       data[tab] = { total: 0, a: 0, entries: [] }; save(); refresh();
     };
+
+    // ---- impor dari tangkapan layar (OCR di browser; tab Esper saja)
+    const OI = window.NteOcrImport;
+    const ocNames = espers.filter((e) => e.slug !== "zero-1046").map((e) => ({ id: e.slug, name: e.name.split(" (")[0] })).sort((a, b) => a.name.localeCompare(b.name));
+    const ocRank = (id) => (eMap[id] ? eMap[id].rank : null);
+    let ocPages = [], ocBusy = false;
+    const syncOcr = () => { $t("#tkOcrCard").hidden = tab !== "esper" || !OI; };
+    const ocScript = (src) => new Promise((res, rej) => { if (window.NteOcrReader) return res(); const s = document.createElement("script"); s.src = src + ver; s.onload = res; s.onerror = () => rej(new Error("load")); document.head.appendChild(s); });
+
+    function ocRender() {
+      const out = $t("#ocOut"), clr = $t("#ocClear");
+      clr.hidden = !ocPages.length;
+      if (!ocPages.length) { out.innerHTML = ""; return; }
+      const asm = OI.assemble(ocPages.map((p) => ({ page: p.page, total: p.total, rows: p.rows })));
+      const est = OI.toEsperData(asm.records, ocRank);
+      const errs = asm.errors.concat(est.errors), warns = asm.warnings.concat(est.warnings);
+      const chars = ocPages.slice().sort((a, b) => a.page - b.page).flatMap((p) => p.rows.map((r) => ({ p, r }))).filter((x) => x.r.kind === "character");
+      const opts = (sel) => `<option value="">${S("— pilih nama —", "— pick a name —")}</option>` + ocNames.map((n) => `<option value="${esc(n.id)}"${n.id === sel ? " selected" : ""}>${esc(n.name)}</option>`).join("");
+      const rows = chars.map(({ p, r }, i) => {
+        const rk = r.rank || ocRank(r.id) || "?", db = r.id ? ocRank(r.id) : null;
+        const doubt = !r.id || r.m.ambiguous || r.m.score < 0.8 || (r.rank && db && r.rank !== db);
+        return `<tr class="${doubt ? "oc-doubt" : ""}"><td class="mono">${S("hal.", "p.")} ${p.page}</td><td class="mono">${esc(r.time)}</td><td><b class="oc-rk oc-${esc(rk)}">${esc(rk)}</b></td><td><select data-oc="${i}" aria-label="${S("Nama karakter", "Character name")}">${opts(r.id)}</select><small class="oc-raw">${S("terbaca", "read as")}: ${esc(r.name || "—")}</small></td></tr>`;
+      });
+      const got = new Set(ocPages.map((p) => p.page)).size, tot = asm.total;
+      const sTxt = est.data.entries.map((e) => `${esc(eMap[e.id] ? eMap[e.id].name.split(" (")[0] : e.id)} (${e.p})`).join(", ");
+      out.innerHTML = `<div class="gc-stats oc-sum"><div class="gc-st"><span>${S("Halaman terbaca", "Pages read")}</span><b>${got}/${tot || "?"}</b></div><div class="gc-st"><span>${S("Total roll", "Total rolls")}</span><b>${est.data.total}</b></div><div class="gc-st"><span>S-Class</span><b>${est.data.entries.length}</b></div><div class="gc-st"><span>A-Class</span><b>${est.data.a}</b></div></div>
+        ${sTxt ? `<p class="txt calc-note"><b>${S("Urutan S-Class (pity)", "S-Class order (pity)")}:</b> ${sTxt}</p>` : ""}
+        ${errs.length ? `<ul class="tk-warn">${errs.map((m) => `<li>${esc(m)}</li>`).join("")}</ul>` : ""}${warns.length ? `<ul class="oc-warns">${warns.map((m) => `<li>${esc(m)}</li>`).join("")}</ul>` : ""}
+        ${rows.length ? `<p class="mono" style="margin-top:12px">${S("KARAKTER YANG TERBACA · PERIKSA YANG BERTANDA", "CHARACTERS READ · CHECK THE MARKED ONES")}</p><div class="oc-tablewrap"><table class="oc-table"><tbody>${rows.join("")}</tbody></table></div>` : ""}
+        <div class="gc-btns" style="margin-top:12px"><button type="button" class="chip" id="ocApply" aria-pressed="true" ${errs.length || !asm.records.length ? "disabled" : ""}>${S("Pakai hasil ini", "Use these results")}</button></div>`;
+      out.querySelectorAll("select[data-oc]").forEach((sel) => { sel.onchange = () => { const x = chars[+sel.dataset.oc]; x.r.id = sel.value || null; x.r.m = { id: x.r.id, score: 1, ambiguous: false }; ocRender(); }; });
+      const ap = $t("#ocApply");
+      if (ap) ap.onclick = () => {
+        const cur = data.esper;
+        if ((cur.total || cur.entries.length) && !confirm(S("Hasil ini akan menggantikan data tab Esper (total, A-Class, dan daftar S-Class). Lanjutkan?", "These results will replace the Esper tab data (total, A-Class and S-Class list). Continue?"))) return;
+        data.esper = { total: est.data.total, a: est.data.a, entries: est.data.entries };
+        save(); tab = "esper"; buildAdd(); refresh(); syncOcr();
+        toast(S("Data Esper diganti dengan hasil impor.", "Esper data replaced with the import."));
+      };
+    }
+
+    async function ocRun(files) {
+      if (ocBusy || !files.length) return;
+      const list = files.filter((f) => f.type.startsWith("image/") && f.size <= 20 * 1024 * 1024).slice(0, 300);
+      if (!list.length) return toast(S("Pilih berkas gambar (maks. 20 MB per gambar).", "Pick image files (max 20 MB each)."));
+      ocBusy = true; $t("#ocPick").disabled = true;
+      const st = $t("#ocStatus"), bad = [];
+      try {
+        st.textContent = S("Menyiapkan pembaca teks (sekitar 9 MB, hanya sekali)…", "Preparing the text reader (about 9 MB, once)…");
+        await ocScript("/nte/ocr-reader.js");
+        for (let i = 0; i < list.length; i++) {
+          st.textContent = S(`Membaca gambar ${i + 1} dari ${list.length}…`, `Reading image ${i + 1} of ${list.length}…`);
+          let res;
+          try { res = await window.NteOcrReader.readImage(list[i], ver); } catch (e) { res = { error: String(e && e.message || e) }; }
+          if (res.error) { bad.push(`${list[i].name}: ${res.error}`); continue; }
+          if (!res.page) { bad.push(S(`${list[i].name}: nomor halaman (n/total) tidak terbaca.`, `${list[i].name}: page number (n/total) not readable.`)); continue; }
+          const dup = ocPages.find((p) => p.page === res.page);
+          if (dup) { toast(S(`Halaman ${res.page} sudah ada, gambar dobel dilewati.`, `Page ${res.page} already added, duplicate skipped.`)); continue; }
+          res.rows.forEach((r) => { r.m = r.kind === "character" ? OI.matchName(r.name, ocNames) : { id: null, score: 1, ambiguous: false }; r.id = r.kind === "character" ? r.m.id : null; });
+          ocPages.push(res);
+        }
+        st.textContent = bad.length ? S(`${bad.length} gambar dilewati: `, `${bad.length} image(s) skipped: `) + bad.join(" · ") : S("Selesai membaca.", "Finished reading.");
+      } catch (e) {
+        st.textContent = S("Pembaca teks gagal dimuat. Muat ulang halaman lalu coba lagi.", "The text reader failed to load. Reload the page and try again.");
+      } finally { ocBusy = false; $t("#ocPick").disabled = false; ocRender(); }
+    }
+    $t("#ocPick").onclick = () => $t("#ocFile").click();
+    $t("#ocFile").onchange = (ev) => { const f = Array.from(ev.target.files || []); ev.target.value = ""; ocRun(f); };
+    $t("#ocClear").onclick = () => { ocPages = []; $t("#ocStatus").textContent = ""; ocRender(); };
+    const tabE = $t("#tkTabE").onclick, tabA = $t("#tkTabA").onclick;
+    $t("#tkTabE").onclick = () => { tabE(); syncOcr(); };
+    $t("#tkTabA").onclick = () => { tabA(); syncOcr(); };
+    syncOcr();
     buildAdd(); refresh();
   }
 
