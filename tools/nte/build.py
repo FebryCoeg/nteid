@@ -70,8 +70,23 @@ def fetch(rel, binary=False):
 
 import urllib.parse  # noqa: E402
 
+def localize(o):
+    """Sejak 1.6.6 CN, tabel game menyimpan teks Mandarin. Ganti dengan teks Inggris lewat TableId + Key."""
+    if isinstance(o, dict):
+        key = o.get("Key")
+        if key and o.get("LocalizedString"):
+            en = L((o.get("TableId") or "").split(".")[-1] or o.get("Namespace", ""), key)
+            if en:
+                o["LocalizedString"] = en
+        for v in o.values():
+            localize(v)
+    elif isinstance(o, list):
+        for v in o:
+            localize(v)
+    return o
+
 def table(rel):
-    d = json.loads(fetch(rel))
+    d = localize(json.loads(fetch(rel)))
     return d[0].get("Rows", {}) if isinstance(d, list) else d
 
 def loc_text(v):
@@ -79,9 +94,30 @@ def loc_text(v):
         return v.get("LocalizedString") or v.get("CultureInvariantString") or ""
     return v or ""
 
+HAN = re.compile(r"[\u3400-\u9fff]")  # masih ada huruf Han = belum ada versi Inggrisnya
 LOC = json.loads(fetch("Localization/en/game.json"))
+# Teks Inggris yang belum/tidak lagi ada di Localization. Teks resmi selalu didahulukan.
+#   text_fallback.json = teks Inggris yang tampil di game global 1.5.4 tetapi berbeda/tidak ada di Localization
+#                        {namespace: {kunci: [teks, teks Localization saat dicatat]}}; gugur sendiri bila teks resminya berubah
+#   text_extra.json    = terjemahan sendiri dari teks Mandarin {namespace: {kunci: {"en", "id"}}} (Ellie, Nitsa)
+EXTRA = json.loads((TOOLS / "text_extra.json").read_text(encoding="utf-8"))
+FALLBACK = json.loads((TOOLS / "text_fallback.json").read_text(encoding="utf-8"))
+NS = {n.lower(): n for n in LOC}
+def loc_en(ns, key):
+    for d in (LOC.get(NS.get(ns.lower(), ns)), LOC.get(""), LOC.get("NewStringTable")):
+        v = (d or {}).get(key) or ""
+        if v.strip() and not HAN.search(v):
+            return v
+    return ""
 def L(ns, key):
-    return (LOC.get(ns) or {}).get(key, "")
+    v = loc_en(ns, key)
+    old = (FALLBACK.get(ns) or {}).get(key)
+    return old[0] if old and old[1] == v else v
+for _ns, _d in EXTRA.items():  # supaya pembaca LOC langsung (skill, profil) juga mendapatkannya
+    _t = LOC.setdefault(NS.get(_ns.lower(), _ns), {})
+    for _k, _v in _d.items():
+        if not (_t.get(_k) or "").strip() or HAN.search(_t[_k]):
+            _t[_k] = _v["en"]
 
 # ------------------------------------------------------------------ teks
 TAG_HL = re.compile(r"<(NumGreen|lv|TextHLT|Ling|Red|red|blue|Blue|Yellow|Orange|Bold|NumRed|NumYellow|TextEXPL|Highlight)[^>]*>(.*?)</>", re.S)
@@ -131,6 +167,10 @@ def plain(s):
 I18N_FILE = TOOLS / "i18n_id.json"
 I18N = json.loads(I18N_FILE.read_text(encoding="utf-8")) if I18N_FILE.exists() else {}
 PENDING = {}  # teks Inggris yang belum diterjemahkan -> konteks
+for _d in EXTRA.values():
+    for _v in _d.values():
+        if _v.get("id"):
+            I18N.setdefault(clean(_v["en"]), _v["id"])
 LANG_BUILD = os.environ.get("NTE_LANG", "id")  # "en" = bangun versi bahasa Inggris (dipakai build_en.py)
 
 def T(s, ctx=""):
@@ -264,10 +304,10 @@ def esper_profile(name):
 SKILL_GROUPS = [
     ("basic", re.compile(r"^(Melee|AirAttack|Attack|NormalAttack)")),
     ("reflexive", re.compile(r"^(PerfectEvade|Evade|Dodge)")),
-    ("redirect", re.compile(r"^Skill")),
+    ("redirect", re.compile(r"^(Skill|SupSkill)")),
     ("ultimate", re.compile(r"^(UltraSkill|UtraSkill|Ultra|Ult)")),
     ("support", re.compile(r"^(QTE|Support)")),
-    ("passive", re.compile(r"^Passive")),
+    ("passive", re.compile(r"^(Passive|SpecialAbility)")),
 ]
 
 def esper_skills(ns, name):
@@ -286,6 +326,8 @@ def esper_skills(ns, name):
         g = next((g for g, rx in SKILL_GROUPS if rx.match(base[7:] if evolve else base)), None)
         if not g:
             continue
+        if re.search(r" Ratio$", d.get(P + base + "_des") or ""):
+            continue  # kunci tanpa angka berisi label statistik (Nitsa)
         base0 = re.sub(r"\d+$", "", base).rstrip("_")
         # beberapa Ultimate (Elyms, Linko, Blackbird) menyimpan deskripsi di kunci tanpa angka atau bersufiks _tidy
         des = (d.get(P + base + "_des") or d.get(P + base + "_des_tidy") or d.get(P + base0 + "_des")
@@ -297,6 +339,8 @@ def esper_skills(ns, name):
         if not bg and base0.startswith("Utra"):  # ejaan "Utra" pada nama kunci, kutipan memakai "Ultra"
             bg = d.get(P + base0.replace("Utra", "Ultra") + "_background") or ""
         order = int(re.search(r"(\d+)$", base).group(1)) if re.search(r"(\d+)$", base) else 0
+        if base == "SpecialAbility":
+            order = 9  # setelah passive bernomor
         groups[g].append({"o": order + (100 if evolve else 0), "name": plain(v),"desc": T(des, f"skill:{name}"), "quote": T(bg, f"kutipan-skill:{name}") if bg else ""})
     skills = []
     for g, _ in SKILL_GROUPS:
@@ -336,6 +380,8 @@ def build_espers():
         if not name:
             # beberapa karakter (mis. Zankou) tidak punya teks di tabel karakter; ambil dari ST_Player
             name = L("ST_Player", f"Role_Name_{cid[-3:]}").strip()
+        if HAN.search(name):  # belum ada nama Inggris: jangan ditampilkan dulu
+            continue
         if not name or cid == "1999" or cid not in awaken_files:
             continue
         ed = r.get("ElementData") or {}
@@ -529,7 +575,7 @@ def build_items():
     for iid, r in items.items():
         name = plain(loc_text(r.get("ItemName")))
         # nama yang masih berhuruf Han = entri internal yang belum dilokalisasi, bukan item sungguhan
-        if not name or name.lower().startswith(("test", "测试")) or re.search(r"[㐀-鿿]", name):
+        if not name or name.lower().startswith(("test", "测试")) or name.startswith("<!>") or re.search(r"[㐀-鿿]", name):
             continue
         t = (r.get("ItemType") or "").replace("EItemType::ITEM_TYPE_", "")
         icon = asset(r.get("ItemIcon"), "item", 160)
@@ -558,10 +604,10 @@ def build_vehicles():
     out, seen = [], set()
     for vid, r in vd.items():
         name = loc_text(r.get("Name"))
-        if not name or name in seen:
+        if not name or name in seen or HAN.search(name):
             continue
         desc = loc_text(r.get("Description"))
-        if not desc:
+        if not desc or HAN.search(desc):
             continue
         seen.add(name)
         out.append({

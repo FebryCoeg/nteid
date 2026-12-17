@@ -1,0 +1,882 @@
+{
+ "Ellie_SkillDes": {
+  "GA_Ellie_Melee1_name": {
+   "en": "Basic Attack: Monologue"
+  },
+  "GA_Ellie_Melee1_des": {
+   "en": "Two figures, one solo act. Ellie pulls her strings or guides the Scarlet Knight, performing up to 5 consecutive attacks and dealing <b>Incantation DMG</b>.",
+   "id": "Dua sosok, satu pertunjukan tunggal. Ellie menarik benang atau mengendalikan Scarlet Knight, melancarkan hingga 5 serangan beruntun yang memberikan <b>Incantation DMG</b>."
+  },
+  "GA_Ellie_Melee1_background": {
+   "en": "<i>This is a world woven from strings. People follow the pull of the threads, frowning and smiling, moving just as they should.\nLittle by little, characters of every temperament were born among them. Some longed for freedom above all else and saw the strings as shackles to be torn. Some, lost before the future, saw them as infallible oracles. Some did not care at all: everyone is born with strings, so why search for their meaning? And some were full of curiosity: what are the strings, after all, and where does the other end lead?\nThe girl with long, pale flaxen hair gently holds a string in her palm. It trembles faintly, like a butterfly beating its wings. Perhaps someone at the other end is saying something. At this rhythm… are they laughing?\nAlong the slender thread in her hand, she seems to hear a voice: faint, distant, and warm.</i>",
+   "id": "<i>Inilah dunia yang ditenun dari benang. Orang-orang mengikuti tarikan benang, mengernyit dan tersenyum, bergerak persis sebagaimana mestinya.\nPerlahan, lahirlah tokoh-tokoh dengan watak yang berbeda. Ada yang mendambakan kebebasan di atas segalanya dan menganggap benang sebagai belenggu yang harus diputus. Ada yang bingung menghadapi masa depan dan menganggapnya petunjuk yang pasti benar. Ada yang sama sekali tidak peduli: semua orang terlahir dengan benang, jadi untuk apa mencari maknanya? Ada pula yang penuh rasa ingin tahu: sebenarnya benang itu apa, dan di mana ujung satunya?\nGadis berambut panjang pirang pucat itu menggenggam lembut seutas benang. Benang itu bergetar halus, seperti kupu-kupu mengepakkan sayap. Mungkin seseorang di ujung sana sedang mengatakan sesuatu. Irama ini… apakah ia sedang tertawa?\nMenyusuri benang tipis di telapaknya, ia seakan mendengar suara yang samar, jauh, dan hangat.</i>"
+  },
+  "GA_Ellie_Melee2_name": {
+   "en": "Basic Attack: Curtain Fall"
+  },
+  "GA_Ellie_Melee2_des": {
+   "en": "Today's curtain has fallen, and tomorrow's will rise like the sun. Press Basic Attack while airborne to deal 1 instance of <b>Incantation DMG</b> to an area upon landing. DMG increases with fall height, up to 100%.",
+   "id": "Tirai hari ini telah turun, dan esok ia akan naik lagi seperti matahari. Tekan Basic Attack saat di udara untuk memberikan 1 hit <b>Incantation DMG</b> ke area saat mendarat. DMG meningkat berdasarkan ketinggian jatuh, hingga 100%."
+  },
+  "GA_Ellie_PerfectEvadeAtk_name": {
+   "en": "Critical Riposte: Encore"
+  },
+  "GA_Ellie_PerfectEvadeAtk_des": {
+   "en": "With an encore this enthusiastic, the audience's hopes must be answered!\nTriggers when using Basic Attack: Monologue after a Critical Dodge. Ellie guides the Scarlet Knight to counterattack, dealing 1 instance of <b>Incantation DMG</b> to an area and deducting additional Break. Grants <b>Cheers</b> when dealing DMG to Spotlit Targets.",
+   "id": "Encore semeriah ini tentu harus dibalas sesuai harapan penonton!\nAktif saat menggunakan Basic Attack: Monologue setelah Critical Dodge. Ellie mengendalikan Scarlet Knight untuk menyerang balik, memberikan 1 hit <b>Incantation DMG</b> ke area dan mengurangi Break tambahan. Mendapat <b>Cheers</b> saat memberikan DMG ke Spotlit Target."
+  },
+  "GA_Ellie_Skill_name": {
+   "en": "Entr'acte"
+  },
+  "GA_Ellie_Skill_des": {
+   "en": "Let's take a short rest before the next act begins. Ellie guides the Scarlet Knight to attack, dealing DMG to an area, gaining 40 <b>Cheers</b>, and restoring HP for all allies.\n\n<b>Cheers</b>: Dealing DMG to or taking DMG from a Spotlit Target grants 3 Cheers, at most once every 1s. Marionette DMG cannot grant Cheers. Grants another 20 Cheers when a team member triggers an Esper Cycle. Cheers cap at 120 and decay by 12 per second after 2.5s without gaining any. Gaining Cheers again stops the decay at once, and Cheers never decay below the current threshold.",
+   "id": "Sebelum babak berikutnya dimulai, mari beristirahat sejenak. Ellie mengendalikan Scarlet Knight untuk menyerang, memberikan DMG area, mendapat 40 <b>Cheers</b>, dan memulihkan HP seluruh tim.\n\n<b>Cheers</b>: Memberikan DMG ke Spotlit Target atau menerima DMG darinya memberi 3 Cheers, maksimal sekali tiap 1 detik. Marionette DMG tidak memberi Cheers. Mendapat 20 Cheers tambahan saat anggota tim memicu Esper Cycle. Cheers maksimal 120 dan berkurang 12 per detik setelah 2,5 detik tidak bertambah. Pengurangan langsung berhenti saat Cheers bertambah lagi, dan Cheers tidak turun di bawah ambang saat ini."
+  },
+  "GA_Ellie_Skill_background": {
+   "en": "<i>Even when the lights go out, the curtain falls, and the end draws near, we will take the stage with a smile. Rise on tiptoe, and let the world spin for us once more!</i>",
+   "id": "<i>Walau lampu padam, tirai turun, dan akhir dunia kian dekat, kita akan tetap naik ke panggung sambil tersenyum. Berjinjitlah, dan biarkan dunia berputar untuk kita sekali lagi!</i>"
+  },
+  "GA_Ellie_UltraSkill_name": {
+   "en": "Dance of the Puppeteer"
+  },
+  "GA_Ellie_UltraSkill_des": {
+   "en": "On this grand stage, we write ourselves and create ourselves.\nEllie dances hand in hand with the Scarlet Knight, dealing multiple instances of massive AoE <b>Incantation DMG</b> and pulling enemies to center stage once.\nGrants Ellie <b>Puppet Theater</b> and the active character <b>Limelight</b>, and places <b>Spotlight</b> on up to 5 targets on the field.\nResets <b>Scene Change</b> to 1 use after casting.\n\n<b>Spotlight</b>: A mark placed on enemies, who become Spotlit Targets. Reduces their movement speed by 20%.\n<b>Puppet Theater</b>: At each settlement interval, Ellie deals 1 instance of Marionette DMG to every Spotlit Target on the field. Marionette DMG = total DMG dealt to Spotlit Targets by all allies' Redirect Skills and Ultimates during the past interval × Marionette Ratio ÷ number of Spotlit Targets at the previous settlement. Its cap scales with Ellie's Base ATK, and the ratio depends on the tier of Cheers consumed. Ends together with Limelight.\n<b>Limelight</b>: Held by only 1 character at a time, and ends early once its maximum number of transfers is exceeded. Restores HP for all allies and grants the holder Cycle Intensity based on the tier of Cheers consumed.\n<b>Scene Change</b>: If Cycle Energy is full and uses remain, switching to a teammate who can trigger an Esper Cycle consumes <b>Scene Change</b> first to trigger it.",
+   "id": "Di panggung megah ini, kita menulis dan menciptakan diri kita sendiri.\nEllie menari bersama Scarlet Knight, memberikan beberapa hit <b>Incantation DMG</b> area luas dan menarik musuh sekali ke tengah panggung.\nEllie mendapat <b>Puppet Theater</b>, karakter yang sedang aktif mendapat <b>Limelight</b>, dan hingga 5 target di medan mendapat tanda <b>Spotlight</b>.\nSetelah digunakan, jumlah pemakaian <b>Scene Change</b> direset menjadi 1.\n\n<b>Spotlight</b>: Tanda pada musuh, yang lalu disebut Spotlit Target. Kecepatan geraknya turun 20%.\n<b>Puppet Theater</b>: Setiap selang penghitungan, Ellie memberikan 1 hit Marionette DMG ke semua Spotlit Target di medan. Marionette DMG = total DMG Redirect Skill dan Ultimate seluruh tim ke Spotlit Target selama selang terakhir × Marionette Ratio ÷ jumlah Spotlit Target pada penghitungan sebelumnya. Batasnya mengikuti Base ATK Ellie, dan rasionya bergantung pada tingkat Cheers yang dihabiskan. Berakhir bersama Limelight.\n<b>Limelight</b>: Hanya dimiliki 1 karakter dalam satu waktu, dan berakhir lebih awal bila batas jumlah perpindahannya terlampaui. Memulihkan HP seluruh tim dan memberi pemegangnya Cycle Intensity sesuai tingkat Cheers yang dihabiskan.\n<b>Scene Change</b>: Jika Cycle Energy penuh dan pemakaian masih tersisa, berganti ke rekan yang bisa memicu Esper Cycle akan memakai <b>Scene Change</b> lebih dulu untuk memicunya."
+  },
+  "GA_Ellie_UltraSkill_background": {
+   "en": "<i>The illusion of your existence, flowing from my fingertips; the dream I cannot put into words, sleeping soundly in your palm.\nThe warp and weft of the fate we wove entwine in fantasy's projection. When will the ball end? When will dawn come?</i>",
+   "id": "<i>Ilusi keberadaanmu di dunia, mengalir dari ujung jariku; impian yang tak sanggup kuucapkan, terlelap damai di telapak tanganmu.\nBenang takdir yang kita tenun saling berpilin dalam bayangan fantasi. Kapan pesta dansa ini usai? Kapan fajar tiba?</i>"
+  },
+  "GA_Ellie_QTE_name": {
+   "en": "Stage Direction"
+  },
+  "GA_Ellie_QTE_des": {
+   "en": "Careful not to drift off center stage! Ellie pulls her strings, dealing DMG to the target and drawing in nearby enemies.",
+   "id": "Hati-hati, jangan sampai melenceng dari tengah panggung! Ellie menarik benangnya, memberikan DMG ke target dan menarik musuh di sekitarnya."
+  },
+  "GA_Ellie_QTE_background": {
+   "en": "<i>Before the curtain rises, the gods arrange the world amid darkness and chaos.</i>",
+   "id": "<i>Sebelum tirai terangkat, para dewa menata dunia di tengah kegelapan dan kekacauan.</i>"
+  },
+  "GA_Ellie_Passive_1_name": {
+   "en": "Ensemble Theater"
+  },
+  "GA_Ellie_Passive_1_des": {
+   "en": "Increases all allies' summon DMG by 25% for 25s each time <b>Scene Change</b> is triggered. Triggering it again resets the duration.\n<b>Scorch Enhancement</b>: Grants an additional 4 <b>Cheers</b> when Scorch deals DMG, at most once per second.",
+   "id": "Setiap kali <b>Scene Change</b> terpicu, summon DMG seluruh tim meningkat 25% selama 25 detik. Pemicuan ulang memperbarui durasinya.\n<b>Scorch Enhancement</b>: Saat Scorch memberikan DMG, mendapat 4 <b>Cheers</b> tambahan, maksimal sekali per detik."
+  },
+  "GA_Ellie_Passive_1_background": {
+   "en": "<i>Everyone is born into this world with a role that is theirs alone. People of every kind give the world its breath and pulse. Does the stage call for its actors, or do the actors build the stage?</i>",
+   "id": "<i>Setiap orang lahir ke dunia dengan peran yang hanya miliknya. Orang-orang dari segala rupa memberi dunia napas dan denyut. Apakah panggung yang memanggil para pemainnya, atau para pemain yang membangun panggungnya?</i>"
+  },
+  "GA_Ellie_Passive_2_name": {
+   "en": "Protagonist's Halo"
+  },
+  "GA_Ellie_Passive_2_des": {
+   "en": "Enters combat with the maximum of 120 <b>Cheers</b>. When a character with <b>Limelight</b> takes fatal DMG, negates that DMG and grants the active character a Shield equal to 50% of Ellie's Max HP for 20s. Triggers at most once every 10 minutes.\nIncreases Resistance to Interruptions by 20% for the character with <b>Limelight</b>.",
+   "id": "Memulai pertarungan dengan <b>Cheers</b> penuh, yaitu 120. Saat karakter dengan <b>Limelight</b> menerima DMG mematikan, DMG itu dibatalkan dan karakter di medan mendapat Shield sebesar 50% Max HP Ellie selama 20 detik. Terpicu maksimal sekali dalam 10 menit.\nResistance to Interruptions karakter dengan <b>Limelight</b> meningkat 20%."
+  },
+  "GA_Ellie_Passive_2_background": {
+   "en": "<i>Every dream can come true, and every miracle can happen. For in the script called \"Your Life,\" you are the undisputed lead.</i>",
+   "id": "<i>Mimpi apa pun bisa terwujud, keajaiban apa pun bisa terjadi. Sebab dalam naskah berjudul \"Hidupmu\", kamulah pemeran utamanya.</i>"
+  },
+  "GA_Ellie_Passive_3_name": {
+   "en": "Stage Illusion"
+  },
+  "GA_Ellie_Passive_3_des": {
+   "en": "Excuse me, please keep quiet during the show! Ellie dances in the open world, pinning weak enemies nearby with a spotlight and defeating them.\nWhile Ellie is in the team, defeating weak enemies in the open world grants extra Heterogeneous Units, up to 10 times per day and 3,000 times in total.",
+   "id": "Maaf, mohon tenang selama pertunjukan! Ellie menari di dunia terbuka, mengunci musuh lemah di sekitar dengan lampu sorot dan mengalahkannya.\nSelama Ellie ada di tim, mengalahkan musuh lemah di dunia terbuka memberi Heterogeneous Unit tambahan, maksimal 10 kali per hari dan 3.000 kali secara keseluruhan."
+  },
+  "GA_Ellie_Passive_3_background": {
+   "en": "<i>Dance, and do not let time slip by! Life is full of stages, and the stage is life itself!</i>",
+   "id": "<i>Menarilah, jangan sia-siakan waktu! Hidup penuh dengan panggung, dan panggung adalah hidup itu sendiri!</i>"
+  },
+  "GA_Ellie_star1_name": {
+   "en": "Prologue: Once Upon a Time"
+  },
+  "GA_Ellie_star1_des": {
+   "en": "Increases DMG dealt by the holder by <b>20%</b> while <b>Limelight</b> is active.",
+   "id": "Selama <b>Limelight</b> aktif, DMG pemegangnya meningkat <b>20%</b>."
+  },
+  "GA_Ellie_star2_name": {
+   "en": "Act I: The Lonely Kingdom"
+  },
+  "GA_Ellie_star2_des": {
+   "en": "Increases Ellie's Healing Bonus by <b>36%</b>. While <b>Limelight</b> is active, every <b>2</b>s restores <b>2%</b>/<b>2.5%</b>/<b>3%</b>/<b>3.5%</b> HP for all allies based on the tier, plus another <b>1%</b>/<b>1.25%</b>/<b>1.5%</b>/<b>1.75%</b> HP for the character with <b>Limelight</b>.",
+   "id": "Healing Bonus Ellie meningkat <b>36%</b>. Selama <b>Limelight</b> aktif, setiap <b>2</b> detik memulihkan <b>2%</b>/<b>2,5%</b>/<b>3%</b>/<b>3,5%</b> HP seluruh tim sesuai tingkatnya, ditambah <b>1%</b>/<b>1,25%</b>/<b>1,5%</b>/<b>1,75%</b> HP untuk karakter dengan <b>Limelight</b>."
+  },
+  "GA_Ellie_star3_name": {
+   "en": "Entr'acte: The Forgotten Story"
+  },
+  "GA_Ellie_star3_des": {
+   "en": "Grants <b>5</b> <b>Cheers</b> every <b>1</b>s while Ellie is off-field.",
+   "id": "Mendapat <b>5</b> <b>Cheers</b> setiap <b>1</b> detik selama Ellie berada di luar medan."
+  },
+  "GA_Ellie_star4_name": {
+   "en": "Act II: The Storyteller"
+  },
+  "GA_Ellie_star4_des": {
+   "en": "Increases the DMG ratio of <b>Puppet Theater</b> from <b>2</b>/<b>4</b>/<b>6</b>/<b>8%</b> to <b>3</b>/<b>6</b>/<b>9</b>/<b>12%</b>.",
+   "id": "Meningkatkan rasio DMG <b>Puppet Theater</b> dari <b>2</b>/<b>4</b>/<b>6</b>/<b>8%</b> menjadi <b>3</b>/<b>6</b>/<b>9</b>/<b>12%</b>."
+  },
+  "GA_Ellie_star5_name": {
+   "en": "Act III: Chorus of Blossoms"
+  },
+  "GA_Ellie_star5_des": {
+   "en": "Increases Dance of the Puppeteer DMG by <b>30%</b>.\nDance of the Puppeteer can be cast immediately after Entr'acte. This effect does not charge teammates' Ultimates and triggers at most <b>1</b> time every <b>16</b>s.",
+   "id": "DMG Dance of the Puppeteer meningkat <b>30%</b>.\nSetelah menggunakan Entr'acte, Dance of the Puppeteer bisa langsung digunakan. Efek ini tidak mengisi Ultimate rekan dan terpicu maksimal <b>1</b> kali tiap <b>16</b> detik."
+  },
+  "GA_Ellie_star6_name": {
+   "en": "Epilogue: Happily Ever After"
+  },
+  "GA_Ellie_star6_des": {
+   "en": "While <b>Limelight</b> is active, a target that dies with <b>Spotlight</b> passes the mark to a nearby unmarked enemy and refreshes its duration to <b>20</b>s. Marks passed this way cannot be passed again.",
+   "id": "Selama <b>Limelight</b> aktif, target dengan <b>Spotlight</b> yang mati meneruskan tandanya ke satu musuh terdekat yang belum ditandai, dengan durasi diperbarui menjadi <b>20</b> detik. Tanda yang diteruskan dengan cara ini tidak bisa diteruskan lagi."
+  },
+  "GA_Ellie_starExtra1_name": {
+   "en": "We Are Such Stuff as Dreams Are Made On"
+  },
+  "GA_Ellie_starExtra1_des": {
+   "en": "Increases the skill level of Basic Attack, Entr'acte, and Dance of the Puppeteer by <b>1</b>.\nRaises the DMG cap of <b>Puppet Theater</b> to <b>10000%</b> of Ellie's Base ATK.\nExtends the recorded DMG to all types (excluding settlement DMG). Marionette DMG dealt by <b>Puppet Theater</b> itself is still not recorded and keeps the current formula.\nIncreases Ellie's Healing Bonus by <b>300%</b> for <b>20</b>s upon entering combat. Cooldown: <b>10</b> minutes.",
+   "id": "Meningkatkan level skill Basic Attack, Entr'acte, dan Dance of the Puppeteer sebesar <b>1</b>.\nBatas DMG <b>Puppet Theater</b> naik menjadi <b>10000%</b> Base ATK Ellie.\nDMG yang dicatat meluas ke semua jenis DMG (kecuali DMG penghitungan). Marionette DMG dari <b>Puppet Theater</b> sendiri tetap tidak dicatat dan memakai rumus yang sama.\nSetelah masuk pertarungan, Healing Bonus Ellie meningkat <b>300%</b> selama <b>20</b> detik. Cooldown: <b>10</b> menit."
+  },
+  "GA_Ellie_starExtra2_name": {
+   "en": "All the World's a Stage"
+  },
+  "GA_Ellie_starExtra2_des": {
+   "en": "Increases the CRIT DMG of the final hit of Entr'acte and Dance of the Puppeteer by <b>100%</b>.\n<b>Scene Change</b> can be triggered by the character with <b>Limelight</b>.\n<b>Limelight</b> can be passed an unlimited number of times as the active character changes while it is active.",
+   "id": "CRIT DMG hit terakhir Entr'acte dan Dance of the Puppeteer meningkat <b>100%</b>.\n<b>Scene Change</b> bisa dipicu oleh karakter yang sedang memegang <b>Limelight</b>.\nSelama aktif, <b>Limelight</b> bisa berpindah tanpa batas mengikuti pergantian karakter aktif."
+  },
+  "GA_Ellie_Melee1_Damage_des": {
+   "en": "1st Instance Ratio"
+  },
+  "GA_Ellie_Melee1_Damage_num": {
+   "en": "{0}% Max HP"
+  },
+  "GA_Ellie_Melee2_Damage_des": {
+   "en": "2nd Instance Ratio"
+  },
+  "GA_Ellie_Melee2_Damage_num": {
+   "en": "{0}%*4+{1}% Max HP"
+  },
+  "GA_Ellie_Melee3_Damage_des": {
+   "en": "3rd Instance Ratio"
+  },
+  "GA_Ellie_Melee3_Damage_num": {
+   "en": "{0}%*3 Max HP"
+  },
+  "GA_Ellie_Melee4_Damage_des": {
+   "en": "4th Instance Ratio"
+  },
+  "GA_Ellie_Melee4_Damage_num": {
+   "en": "{0}%+{1}% Max HP"
+  },
+  "GA_Ellie_Melee5_Damage_des": {
+   "en": "5th Instance Ratio"
+  },
+  "GA_Ellie_Melee5_Damage_num": {
+   "en": "{0}% Max HP"
+  },
+  "GA_Ellie_AirAttack_Damage_des": {
+   "en": "Plunge DMG Ratio"
+  },
+  "GA_Ellie_AirAttack_Damage_num": {
+   "en": "{0}% Max HP"
+  },
+  "GA_Ellie_PerfectEvadeAtk_Damage_des": {
+   "en": "Critical Riposte Ratio"
+  },
+  "GA_Ellie_PerfectEvadeAtk_Damage_num": {
+   "en": "{0}% Max HP"
+  },
+  "GA_Ellie_Skill_Damage_des": {
+   "en": "Skill DMG Ratio"
+  },
+  "GA_Ellie_Skill_Damage_num": {
+   "en": "{0}%*3+{1}% Max HP"
+  },
+  "GA_Ellie_Skill_TeamHeal_des": {
+   "en": "Team Healing Ratio"
+  },
+  "GA_Ellie_Skill_TeamHeal_num": {
+   "en": "{0}%"
+  },
+  "GA_Ellie_UltraSkill_Damage_des": {
+   "en": "Ultimate DMG Ratio"
+  },
+  "GA_Ellie_UltraSkill_Damage_num": {
+   "en": "{0}%+{1}%+{2}%+{3}%+{4}%*3+{5}% Max HP"
+  },
+  "GA_Ellie_QTE_Damage_des": {
+   "en": "Support Skill DMG Ratio"
+  },
+  "GA_Ellie_QTE_Damage_num": {
+   "en": "{0}%*2+{1}% Max HP"
+  }
+ },
+ "Nitsa_SkillDes": {
+  "GA_Nitsa_Melee1_name": {
+   "en": "Basic Attack: Blockade"
+  },
+  "GA_Nitsa_Melee1_des": {
+   "en": "Nitsa uses martial arts and her ability tendrils to perform up to <b>5</b> consecutive attacks, dealing <b>Psyche DMG</b> and Mental DMG. When Blockade deals DMG, grants <b>Scattered Thoughts</b> (up to <b>100</b>) and reduces the cooldown of Induce Fear.",
+   "id": "Nitsa memakai bela diri dan untaian kemampuannya untuk melancarkan hingga <b>5</b> serangan beruntun, memberikan <b>Psyche DMG</b> dan Mental DMG. Saat Blockade memberikan DMG, Nitsa mendapat <b>Scattered Thoughts</b> (maksimal <b>100</b>) dan cooldown Induce Fear berkurang."
+  },
+  "GA_Nitsa_Melee1_background": {
+   "en": "<i>\"Form the line, squeeze their room to move, and break their will to resist. Combat is a means of making your opponent yield.\"</i>",
+   "id": "<i>\"Bangun garis pertahanan, persempit ruang gerak, hancurkan keinginan melawan. Pertarungan adalah cara membuat lawan menyerah.\"</i>"
+  },
+  "GA_Nitsa_Melee2_name": {
+   "en": "Basic Attack: Pressure"
+  },
+  "GA_Nitsa_Melee2_des": {
+   "en": "Press Basic Attack while airborne to deal <b>1</b> instance of <b>Psyche DMG</b> to an area upon landing. DMG increases with fall height, up to <b>100%</b>.",
+   "id": "Tekan Basic Attack saat di udara untuk memberikan <b>1</b> hit <b>Psyche DMG</b> ke area saat mendarat. DMG meningkat berdasarkan ketinggian jatuh, hingga <b>100%</b>."
+  },
+  "GA_Nitsa_Melee3_name": {
+   "en": "Redirect Skill: Check"
+  },
+  "GA_Nitsa_Melee3_des": {
+   "en": "Hold Basic Attack while Nitsa has <b>Solid Emotion</b> to trigger. Nitsa moves above the target, stomps down, and attacks around it, dealing <b>Psyche DMG</b> and Mental DMG. Based on the stacks of <b>Solid Emotion</b> at the start, grants increased ATK (1 stack), CRIT DMG (2 stacks), and Mental DMG (3 stacks). Afterward, consumes all <b>Solid Emotion</b> and grants an equal amount of <b>Renewed Resolve</b>.",
+   "id": "Tahan Basic Attack selama Nitsa memiliki <b>Solid Emotion</b>. Nitsa bergerak cepat ke atas target, menghentak turun, dan menyerang di sekitarnya, memberikan <b>Psyche DMG</b> dan Mental DMG. Di awal serangan, Nitsa mendapat buff sesuai jumlah stack <b>Solid Emotion</b>: ATK (1 stack), CRIT DMG (2 stack), lalu Mental DMG (3 stack). Setelah selesai, semua <b>Solid Emotion</b> dihabiskan dan Nitsa mendapat <b>Renewed Resolve</b> sejumlah yang sama."
+  },
+  "GA_Nitsa_Melee4_name": {
+   "en": "Flaw in the Mind"
+  },
+  "GA_Nitsa_Melee4_des": {
+   "en": "While Nitsa is off-field with <b>Solid Emotion</b>, each Redirect Skill or Support Skill cast by another team member consumes 1 stack of <b>Solid Emotion</b> and triggers Flaw in the Mind.\nFlaw in the Mind deals <b>Psyche DMG</b> to an area, increases Nitsa's Psyche DMG (up to <b>3</b> stacks), and grants <b>1</b> stack of <b>Reshaped Self</b>.",
+   "id": "Selama Nitsa berada di luar medan dan memiliki <b>Solid Emotion</b>, setiap Redirect Skill atau Support Skill dari anggota tim lain menghabiskan 1 stack <b>Solid Emotion</b> dan memicu Flaw in the Mind.\nFlaw in the Mind memberikan <b>Psyche DMG</b> ke area, meningkatkan Psyche DMG Nitsa (maksimal <b>3</b> stack), lalu memberi <b>1</b> stack <b>Reshaped Self</b>."
+  },
+  "GA_Nitsa_PerfectEvade_name": {
+   "en": "Critical Riposte: Sacrificed Pawn"
+  },
+  "GA_Nitsa_PerfectEvade_des": {
+   "en": "Triggers when using Blockade after a Critical Dodge. Nitsa lunges and strikes with her ability tendrils, dealing <b>Psyche DMG</b>. When it deals DMG, grants <b>Scattered Thoughts</b> (up to <b>100</b>) and reduces the cooldown of Induce Fear.",
+   "id": "Aktif saat menggunakan Blockade setelah Critical Dodge. Nitsa menerjang dan menyerang dengan untaian kemampuannya, memberikan <b>Psyche DMG</b>. Saat memberikan DMG, Nitsa mendapat <b>Scattered Thoughts</b> (maksimal <b>100</b>) dan cooldown Induce Fear berkurang."
+  },
+  "GA_Nitsa_Skill1_name": {
+   "en": "Induce Fear"
+  },
+  "GA_Nitsa_Skill1_des": {
+   "en": "Press to attack the target swiftly from multiple directions, dealing <b>Psyche DMG</b>. When it deals DMG, grants <b>Scattered Thoughts</b> (up to <b>100</b>).",
+   "id": "Tekan skill untuk menyerang target dengan cepat dari beberapa arah, memberikan <b>Psyche DMG</b>. Saat memberikan DMG, Nitsa mendapat <b>Scattered Thoughts</b> (maksimal <b>100</b>)."
+  },
+  "GA_Nitsa_Skill1_background": {
+   "en": "<i>\"Fear makes an enemy's will to fight falter and sends them seeking shelter in a group, which only makes them easier to round up.\"\n\"My ability happens to be enough to make people afraid. And at times, fear itself… is enough to hurt someone.\"</i>",
+   "id": "<i>\"Rasa takut membuat semangat bertarung musuh surut dan mendorong mereka berlindung dalam kelompok, justru jadi lebih mudah disapu sekaligus.\"\n\"Kemampuanku kebetulan cukup untuk membuat orang takut. Dan ada kalanya, rasa takut itu sendiri… cukup untuk melukai.\"</i>"
+  },
+  "GA_Nitsa_SupSkill_into_name": {
+   "en": "Redirect Skill: Hyper-Empathy"
+  },
+  "GA_Nitsa_SupSkill_into_des": {
+   "en": "Press Redirect Skill when <b>Scattered Thoughts</b> reaches <b>100</b>. Nitsa circles the target and attacks, dealing <b>Psyche DMG</b> and Mental DMG. Consumes all <b>Scattered Thoughts</b> and enters <b>Hyper-Empathy</b>, increasing her Resistance to Interruptions by 50%. The state ends once <b>Solid Emotion</b> has been gained and fully consumed.",
+   "id": "Tekan Redirect Skill saat <b>Scattered Thoughts</b> mencapai <b>100</b>. Nitsa mengitari target dan menyerang, memberikan <b>Psyche DMG</b> dan Mental DMG. Semua <b>Scattered Thoughts</b> dihabiskan dan Nitsa masuk <b>Hyper-Empathy</b>, yang meningkatkan Resistance to Interruptions 50%. Status ini berakhir setelah <b>Solid Emotion</b> didapat lalu dihabiskan seluruhnya."
+  },
+  "GA_Nitsa_SupSkill_name": {
+   "en": "Redirect Skill: Manifest Fear Form"
+  },
+  "GA_Nitsa_SupSkill_des": {
+   "en": "Fear. Comes. True.\nIn <b>Hyper-Empathy</b>, Nitsa's ability tendrils can turn into <b>Fear Form</b>. Press to perform up to <b>3</b> consecutive attacks, dealing <b>Psyche DMG</b>. The <b>3</b>rd attack also deals Mental DMG. Each attack grants <b>Solid Emotion</b>, up to <b>3</b> stacks.\nAfter the full sequence or switching characters, Nitsa needs 100 <b>Scattered Thoughts</b> to use this skill again.",
+   "id": "Rasa. Takut. Menjadi. Nyata.\nSelama <b>Hyper-Empathy</b>, untaian kemampuan Nitsa bisa berubah menjadi <b>Fear Form</b>. Tekan skill untuk melancarkan hingga <b>3</b> serangan beruntun yang memberikan <b>Psyche DMG</b>. Serangan ke-<b>3</b> juga memberikan Mental DMG. Setiap serangan memberi <b>Solid Emotion</b>, maksimal <b>3</b> stack.\nSetelah rangkaian penuh atau berganti karakter, Nitsa perlu mengumpulkan 100 <b>Scattered Thoughts</b> lagi untuk memakai skill ini."
+  },
+  "GA_Nitsa_UtraSkill1_name": {
+   "en": "Caged Beast of the Abyss"
+  },
+  "GA_Nitsa_UtraSkill_des": {
+   "en": "Press when Ultimate Energy is full. Nitsa channels her emotions and pushes her ability to the brink of losing control. Her tendrils become multiple <b>Fear Form</b>s that charge the target, dealing multiple instances of <b>Psyche DMG</b>, enhanced by all <b>Reshaped Self</b> and <b>Renewed Resolve</b> she holds. Enemies hit are suppressed for a time (ineffective against Bosses) and cannot move.\n\n<b>Reshaped Self</b>: Each stack makes this Ultimate ignore part of the target's Psyche Resistance and deal additional <b>Psyche DMG</b>.\n<b>Renewed Resolve</b>: Each stack makes this Ultimate ignore part of the target's Mental Resistance and deal additional Mental DMG.\nBoth stack up to 5 times, last 60s, and are fully consumed after the Ultimate ends.",
+   "id": "Tekan saat Ultimate Energy penuh. Nitsa memanfaatkan emosinya dan mendorong kemampuannya ke ambang lepas kendali. Untaiannya berubah menjadi beberapa <b>Fear Form</b> yang menerjang target, memberikan beberapa hit <b>Psyche DMG</b>, dan diperkuat oleh semua <b>Reshaped Self</b> serta <b>Renewed Resolve</b> yang dimiliki. Musuh yang terkena tertekan selama beberapa saat (tidak berlaku untuk Boss) dan tidak bisa bergerak.\n\n<b>Reshaped Self</b>: Setiap stack membuat Ultimate ini mengabaikan sebagian Psyche Resistance dan memberikan <b>Psyche DMG</b> tambahan.\n<b>Renewed Resolve</b>: Setiap stack membuat Ultimate ini mengabaikan sebagian Mental Resistance dan memberikan Mental DMG tambahan.\nKeduanya maksimal 5 stack, bertahan 60 detik, dan habis seluruhnya setelah Ultimate selesai."
+  },
+  "GA_Nitsa_UltraSkill_background": {
+   "en": "<i>\"Everything hidden deep in my heart pours out in this moment.\"</i>",
+   "id": "<i>\"Segala yang tersembunyi di dasar hati, tercurah bebas di saat ini.\"</i>"
+  },
+  "GA_Nitsa_QTE_name": {
+   "en": "The Final Piece"
+  },
+  "GA_Nitsa_QTE_des": {
+   "en": "Nitsa pulls the target in with her ability tendrils and kicks it, dealing <b>1</b> instance of <b>Psyche DMG</b>.",
+   "id": "Nitsa menarik target dengan untaian kemampuannya lalu menendangnya, memberikan <b>1</b> hit <b>Psyche DMG</b>."
+  },
+  "GA_Nitsa_QTE_background": {
+   "en": "<i>\"Filling in that one last bit that was missing.\"</i>",
+   "id": "<i>\"Melengkapi 'satu titik' yang masih kurang itu.\"</i>"
+  },
+  "GA_Nitsa_Passive_1_name": {
+   "en": "Discovered Check"
+  },
+  "GA_Nitsa_Passive_1_des": {
+   "en": "When a Support Skill triggers a Psyche-related Esper Cycle, the active character and Nitsa each gain <b>1</b> stack of <b>10%</b> increased Psyche DMG and Mental DMG for <b>30</b>s, up to 2 stacks. Each of them then deals 2 additional instances of Mental DMG equal to <b>600%</b> of their ATK to the target, counted as Redirect Skill DMG. Triggers at most once every 18s.\n\n<b>Nova Enhancement</b>: When Nova ends, Nitsa deals additional Mental DMG equal to <b>12%</b> of the total DMG the target took while Nova was active (excluding DMG dealt by the Support Skill that triggered Nova and by Nova itself), up to 800 times Nitsa's Base ATK and unaffected by other DMG modifiers. Nitsa then inflicts Nova on the target <b>1</b> time. Nova inflicted this way cannot trigger this infliction again. (Among similar effects, only the one dealing the highest DMG takes effect.)",
+   "id": "Saat Support Skill memicu Esper Cycle yang melibatkan Psyche, karakter di medan dan Nitsa masing-masing mendapat <b>1</b> stack peningkatan Psyche DMG dan Mental DMG <b>10%</b> selama <b>30</b> detik, maksimal 2 stack. Keduanya lalu masing-masing memberikan 2 hit Mental DMG tambahan sebesar <b>600%</b> ATK mereka ke target, dihitung sebagai Redirect Skill DMG. Terpicu maksimal sekali tiap 18 detik.\n\n<b>Nova Enhancement</b>: Saat Nova berakhir, Nitsa memberikan Mental DMG tambahan sebesar <b>12%</b> dari total DMG yang diterima target selama Nova aktif (tidak termasuk DMG dari Support Skill yang memicu Nova dan dari Nova itu sendiri), maksimal 800 kali Base ATK Nitsa dan tidak terpengaruh penambah atau pengurang DMG lain. Nitsa lalu menerapkan Nova <b>1</b> kali pada target. Nova dari efek ini tidak bisa memicu penerapan Nova lagi. (Di antara efek sejenis, hanya yang DMG-nya tertinggi yang berlaku.)"
+  },
+  "GA_Nitsa_Passive_1_background": {
+   "en": "<i>\"Force your opponent into the least terrible of terrible choices.\"</i>",
+   "id": "<i>\"Paksa lawan mengambil pilihan buruk yang tidak terlalu buruk.\"</i>"
+  },
+  "GA_Nitsa_Passive_2_name": {
+   "en": "Double Check"
+  },
+  "GA_Nitsa_Passive_2_des": {
+   "en": "Increases Nitsa's ATK by <b>7.5%</b> for <b>30</b>s upon entering <b>Hyper-Empathy</b>. If the team includes a Chaos character, Redirect Skill: Hyper-Empathy inflicts Nova 1 time on targets hit.",
+   "id": "Saat masuk <b>Hyper-Empathy</b>, ATK Nitsa meningkat <b>7,5%</b> selama <b>30</b> detik. Jika ada karakter Chaos di tim, Redirect Skill: Hyper-Empathy menerapkan Nova 1 kali pada target yang terkena."
+  },
+  "GA_Nitsa_Passive_2_background": {
+   "en": "<i>\"The attack is in place. There is nowhere to run.\"</i>",
+   "id": "<i>\"Serangan sudah terbentuk. Tak ada jalan keluar.\"</i>"
+  },
+  "GA_Nitsa_SpecialAbility_name": {
+   "en": "Skyline Patrol"
+  },
+  "GA_Nitsa_SpecialAbility_des": {
+   "en": "Outside of combat, Nitsa can use her ability tendrils to swing through the city when she is above a certain height.",
+   "id": "Di luar pertarungan, Nitsa bisa memakai untaian kemampuannya untuk berayun di kota saat berada di atas ketinggian tertentu."
+  },
+  "GA_Nitsa_SpecialAbility_background": {
+   "en": "<i>\"My seniors in Squad 6 all seem to have quick ways to reach a mission site… And this one is mine.\"</i>",
+   "id": "<i>\"Para senior di Regu 6 sepertinya punya cara cepat untuk tiba di lokasi misi… Dan inilah caraku.\"</i>"
+  },
+  "GA_Nitsa_star1_name": {
+   "en": "Starfall in Early Spring Snow"
+  },
+  "GA_Nitsa_star1_des": {
+   "en": "Grants Nitsa <b>100</b> <b>Scattered Thoughts</b> upon entering combat.\nCheck reduces the Mental Resistance of targets hit by <b>4%</b> per stack of <b>Solid Emotion</b>. Flaw in the Mind reduces the Psyche Resistance of targets hit by <b>4%</b>. Each effect lasts <b>25</b>s and stacks up to <b>3</b> times.",
+   "id": "Nitsa langsung mendapat <b>100</b> <b>Scattered Thoughts</b> saat masuk pertarungan.\nCheck mengurangi Mental Resistance target yang terkena sebesar <b>4%</b> per stack <b>Solid Emotion</b>. Flaw in the Mind mengurangi Psyche Resistance target yang terkena sebesar <b>4%</b>. Masing-masing efek bertahan <b>25</b> detik, maksimal <b>3</b> stack."
+  },
+  "GA_Nitsa_star2_name": {
+   "en": "A Dearly Loved Shell"
+  },
+  "GA_Nitsa_star2_des": {
+   "en": "Increases Nitsa's CRIT Rate by <b>12%</b>. Pulls in enemies near the target when casting Induce Fear, entering Hyper-Empathy, or triggering Flaw in the Mind.",
+   "id": "CRIT Rate Nitsa meningkat <b>12%</b>. Musuh di sekitar target tertarik saat Nitsa menggunakan Induce Fear, masuk Hyper-Empathy, atau memicu Flaw in the Mind."
+  },
+  "GA_Nitsa_star3_name": {
+   "en": "To Meet, Then Part"
+  },
+  "GA_Nitsa_star3_des": {
+   "en": "Increases the DMG ratio per stack of Solid Emotion in Check and Flaw in the Mind by <b>50%</b>. If only <b>1</b> target is hit, deals <b>1</b> additional instance of DMG equal to <b>36%</b> of the current Solid Emotion DMG ratio: Mental DMG if triggered by Check, or <b>Psyche DMG</b> if triggered by Flaw in the Mind.",
+   "id": "Rasio DMG per stack Solid Emotion pada Check dan Flaw in the Mind meningkat <b>50%</b>. Jika hanya mengenai <b>1</b> target, memberikan <b>1</b> hit DMG tambahan sebesar <b>36%</b> dari rasio DMG Solid Emotion saat itu: Mental DMG bila dipicu Check, atau <b>Psyche DMG</b> bila dipicu Flaw in the Mind."
+  },
+  "GA_Nitsa_star4_name": {
+   "en": "A Birth Announced by Wailing"
+  },
+  "GA_Nitsa_star4_des": {
+   "en": "Increases Nitsa's DMG by <b>4%</b> for <b>30</b>s when she gains <b>Reshaped Self</b> or <b>Renewed Resolve</b>, up to <b>5</b> stacks.",
+   "id": "DMG Nitsa meningkat <b>4%</b> selama <b>30</b> detik saat mendapat <b>Reshaped Self</b> atau <b>Renewed Resolve</b>, maksimal <b>5</b> stack."
+  },
+  "GA_Nitsa_star5_name": {
+   "en": "Farewell to the Fairy-Tale Mirage"
+  },
+  "GA_Nitsa_star5_des": {
+   "en": "Increases Resistance to Interruptions by <b>50%</b> while using Blockade.\nEach stack of <b>Solid Emotion</b> consumed heals Nitsa for <b>300%</b> of her Base ATK and increases her DEF by <b>10%</b> for <b>20</b>s, up to <b>3</b> stacks.",
+   "id": "Resistance to Interruptions meningkat <b>50%</b> saat menggunakan Blockade.\nSetiap stack <b>Solid Emotion</b> yang dihabiskan memulihkan HP Nitsa sebesar <b>300%</b> Base ATK-nya dan meningkatkan DEF <b>10%</b> selama <b>20</b> detik, maksimal <b>3</b> stack."
+  },
+  "GA_Nitsa_star6_name": {
+   "en": "Here and Now, See Me as Me"
+  },
+  "GA_Nitsa_star6_des": {
+   "en": "Increases Nitsa's ATK by <b>20%</b> for <b>30</b>s upon entering <b>Hyper-Empathy</b>. Increases her Resistance to Interruptions by <b>80%</b> while in <b>Hyper-Empathy</b>.",
+   "id": "ATK Nitsa meningkat <b>20%</b> selama <b>30</b> detik saat masuk <b>Hyper-Empathy</b>. Selama <b>Hyper-Empathy</b>, Resistance to Interruptions Nitsa meningkat <b>80%</b>."
+  },
+  "GA_Nitsa_starExtra1_name": {
+   "en": "Solving the Riddle of the \"Heart\""
+  },
+  "GA_Nitsa_starExtra1_des": {
+   "en": "Increases the skill level of Blockade, Induce Fear, and Caged Beast of the Abyss by 1. Increases the base DMG ratio of Caged Beast of the Abyss and the additional DMG ratios of <b>Reshaped Self</b> and <b>Renewed Resolve</b> by <b>40%</b>.\nGrants <b>3</b> stacks of <b>Reshaped Self</b> and <b>3</b> stacks of <b>Renewed Resolve</b> upon entering combat.\n\nReduces the stamina cost of swinging with Skyline Patrol to <b>80%</b>.",
+   "id": "Meningkatkan level skill Blockade, Induce Fear, dan Caged Beast of the Abyss sebesar 1. Rasio DMG dasar Caged Beast of the Abyss serta rasio DMG tambahan <b>Reshaped Self</b> dan <b>Renewed Resolve</b> meningkat <b>40%</b>.\nNitsa langsung mendapat <b>3</b> stack <b>Reshaped Self</b> dan <b>3</b> stack <b>Renewed Resolve</b> saat masuk pertarungan.\n\nStamina untuk berayun dengan Skyline Patrol turun menjadi <b>80%</b>."
+  },
+  "GA_Nitsa_starExtra2_name": {
+   "en": "Reshaping the Form of \"Me\""
+  },
+  "GA_Nitsa_starExtra2_des": {
+   "en": "Grants <b>1</b> stack of <b>Renewed Resolve</b> when casting Induce Fear and The Final Piece. Grants <b>1</b> stack of <b>Reshaped Self</b> when other team members cast Support Skills and Ultimates. When casting Caged Beast of the Abyss, each stack of <b>Reshaped Self</b> and <b>Renewed Resolve</b> increases Nitsa's CRIT DMG by <b>10%</b> for <b>30</b>s, up to <b>5</b> stacks.\n\nReduces the stamina cost of swinging with Skyline Patrol to <b>60%</b>.",
+   "id": "Nitsa mendapat <b>1</b> stack <b>Renewed Resolve</b> saat menggunakan Induce Fear dan The Final Piece, serta <b>1</b> stack <b>Reshaped Self</b> saat anggota tim lain menggunakan Support Skill dan Ultimate. Saat menggunakan Caged Beast of the Abyss, setiap stack <b>Reshaped Self</b> dan <b>Renewed Resolve</b> meningkatkan CRIT DMG Nitsa <b>10%</b> selama <b>30</b> detik, maksimal <b>5</b> stack.\n\nStamina untuk berayun dengan Skyline Patrol turun menjadi <b>60%</b>."
+  },
+  "GA_Nitsa_Melee_1_des": {
+   "en": "1st Instance Ratio"
+  },
+  "GA_Nitsa_Melee_1_num": {
+   "en": "{0}%+{1}%"
+  },
+  "GA_Nitsa_Melee_2_des": {
+   "en": "2nd Instance Ratio"
+  },
+  "GA_Nitsa_Melee_2_num": {
+   "en": "{0}%+{1}%"
+  },
+  "GA_Nitsa_Melee_3_des": {
+   "en": "3rd Instance Ratio"
+  },
+  "GA_Nitsa_Melee_3_num": {
+   "en": "{0}%"
+  },
+  "GA_Nitsa_Melee_3_xinling_des": {
+   "en": "3rd Instance Mental DMG Ratio"
+  },
+  "GA_Nitsa_Melee_3_xinling_num": {
+   "en": "{0}%*2"
+  },
+  "GA_Nitsa_Melee_4_des": {
+   "en": "4th Instance Ratio"
+  },
+  "GA_Nitsa_Melee_4_num": {
+   "en": "{0}%+{1}%"
+  },
+  "GA_Nitsa_Melee_4_xinling_des": {
+   "en": "4th Instance Mental DMG Ratio"
+  },
+  "GA_Nitsa_Melee_4_xinling_num": {
+   "en": "{0}%*8"
+  },
+  "GA_Nitsa_Melee_5_des": {
+   "en": "5th Instance Ratio"
+  },
+  "GA_Nitsa_Melee_5_num": {
+   "en": "{0}%"
+  },
+  "GA_Nitsa_Melee_5_xinling_des": {
+   "en": "5th Instance Mental DMG Ratio"
+  },
+  "GA_Nitsa_Melee_5_xinling_num": {
+   "en": "{0}%"
+  },
+  "GA_Nitsa_AirAttack_1_des": {
+   "en": "Plunge DMG Ratio"
+  },
+  "GA_Nitsa_AirAttack_1_num": {
+   "en": "{0}%"
+  },
+  "GA_Nitsa_PerfectEvade_dmg_des": {
+   "en": "Critical Riposte Ratio"
+  },
+  "GA_Nitsa_PerfectEvade_dmg_num": {
+   "en": "{0}%"
+  },
+  "GA_Nitsa_Skill_des": {
+   "en": "Induce Fear Ratio"
+  },
+  "GA_Nitsa_Skill_num": {
+   "en": "{0}%+{1}%+{2}%+{3}%"
+  },
+  "GA_Nitsa_Super_Skill_Into_des": {
+   "en": "Hyper-Empathy Ratio"
+  },
+  "GA_Nitsa_Super_Skill_Into_num": {
+   "en": "{0}%*2"
+  },
+  "GA_Nitsa_Super_Skill_Into_xinling_des": {
+   "en": "Hyper-Empathy Mental DMG Ratio"
+  },
+  "GA_Nitsa_Super_Skill_Into_xinling_num": {
+   "en": "{0}%"
+  },
+  "GA_Nitsa_Super_Skill_1_des": {
+   "en": "Manifest Fear Form 1 Ratio"
+  },
+  "GA_Nitsa_Super_Skill_1_num": {
+   "en": "{0}%*2+{1}%"
+  },
+  "GA_Nitsa_Super_Skill_2_des": {
+   "en": "Manifest Fear Form 2 Ratio"
+  },
+  "GA_Nitsa_Super_Skill_2_num": {
+   "en": "{0}%"
+  },
+  "GA_Nitsa_Super_Skill_3_xinling_des": {
+   "en": "Manifest Fear Form 3 Mental DMG Ratio"
+  },
+  "GA_Nitsa_Super_Skill_3_xinling_num": {
+   "en": "{0}%"
+  },
+  "GA_Nitsa_SupEnd_dmg_des": {
+   "en": "Check Ratio"
+  },
+  "GA_Nitsa_SupEnd_dmg_num": {
+   "en": "{0}%+{1}%"
+  },
+  "GA_Nitsa_SupEnd_dmg_xinling_des": {
+   "en": "Check Mental DMG Ratio"
+  },
+  "GA_Nitsa_SupEnd_dmg_xinling_num": {
+   "en": "{0}%*5+{1}%"
+  },
+  "Nitsa_Super_Skill_Hou_dmg_des": {
+   "en": "Flaw in the Mind Ratio"
+  },
+  "Nitsa_Super_Skill_Hou_dmg_num": {
+   "en": "{0}%"
+  },
+  "GA_Nitsa_UltraSkill_des": {
+   "en": "Ultimate DMG Ratio"
+  },
+  "GA_Nitsa_UltraSkill_num": {
+   "en": "{0}%*6+{1}%"
+  },
+  "GA_Nitsa_QTE_dmg_des": {
+   "en": "Support Skill DMG Ratio"
+  },
+  "GA_Nitsa_QTE_dmg_num": {
+   "en": "{0}%"
+  }
+ },
+ "ST_Player": {
+  "Role_Name_078": {
+   "en": "Nitsa"
+  },
+  "Role_Name_044": {
+   "en": "Ellie"
+  }
+ },
+ "ST_Likeability": {
+  "1078_title": {
+   "en": "ETD-6, Probationary Member"
+  },
+  "1044_title": {
+   "en": "Head Puppeteer of Pukaland"
+  },
+  "1078_des": {
+   "en": "Weather, temperature, coordinates, time, the smell of takoyaki, the sigh of an office worker brushing past, the shadow of a bird on the ground, the faint tremor of a passing subway… Points become lines and lines become planes. Scattered clues lead to a riddle waiting to be solved. This is the world as Nitsa sees it.\n\"Newbie, I'm picking up a signal that says it's time for mille-feuille!\"\n\"Senior?! We had ice cream ten minutes ago!\"\nThere is still so much in the world that Nitsa cannot understand, and her puzzle-solving journey has a long way to go.",
+   "id": "Cuaca, suhu, koordinat, waktu, aroma takoyaki, helaan napas pekerja kantoran yang berpapasan, bayangan burung di tanah, getaran halus saat kereta bawah tanah lewat… Titik menjadi garis, garis menjadi bidang. Petunjuk kecil menuntun ke sebuah teka-teki yang menunggu dipecahkan. Itulah dunia di mata Nitsa.\n\"Anak baru, aku menangkap sinyal kalau sekarang waktunya makan mille-feuille!\"\n\"Senior?! Sepuluh menit yang lalu kita baru saja makan es krim!\"\nMasih banyak hal di dunia ini yang tidak dipahami Nitsa, dan perjalanannya memecahkan teka-teki masih panjang."
+  },
+  "1044_des": {
+   "en": "The genius Head Puppeteer of Pukaland, the young lady of the Cordelein family, the face of Puka Group, the creator of \"Asahi Inori\" (star of the puppet show \"Fleeting—A Gala under the Moonlight\" and the best-selling DSD collab mystery box), Her Highness Princess Ellie of the Puka Kingdom… There's no room here for this many people!\nEllie's recent worry is that the titles before her name keep multiplying. The slightly overzealous fans who call themselves the \"Princess's Knights\" insist that only those who can recite every title are true fans, and they always address her in full.\n\"Finally, I get to meet you! The genius Head Puppeteer of Pukaland, the young lady of the Cordelein family, the face of Puka Group… um, what came next…\"\n\"Ahaha… Just call me Ellie. Really, I mean it.\"",
+   "id": "Kepala Puppeteer jenius di Pukaland, putri keluarga Cordelein, wajah Puka Group, pencipta \"Asahi Inori\" (bintang pertunjukan boneka \"Fleeting—A Gala under the Moonlight\" sekaligus mystery box kolaborasi DSD terlaris), Yang Mulia Putri Ellie dari Kerajaan Puka… Tempat ini tidak muat untuk orang sebanyak itu!\nBelakangan Ellie dibuat pusing karena gelar di depan namanya terus bertambah. Para penggemar yang menyebut diri \"Ksatria Sang Putri\" dan agak terlalu bersemangat yakin hanya yang hafal semua gelar itulah penggemar sejati, jadi mereka selalu memanggilnya lengkap.\n\"Akhirnya bisa bertemu Anda! Kepala Puppeteer jenius di Pukaland, putri keluarga Cordelein, wajah Puka Group… hmm, setelah itu apa ya…\"\n\"Ahaha… Panggil Ellie saja. Sungguh, serius.\""
+  }
+ },
+ "ST_File": {
+  "F_NPC031_001": {
+   "en": "Nitsa"
+  },
+  "F_NPC031_002": {
+   "en": "April 2"
+  },
+  "F_NPC031_004": {
+   "en": "Psyche"
+  },
+  "F_NPC031_005": {
+   "en": "\"Malleable Self\""
+  },
+  "F_NPC031_007": {
+   "en": "An earnest, stubborn girl: the last piece missing from your puzzle.",
+   "id": "Gadis serius dan keras kepala, kepingan terakhir yang hilang dari puzzle-mu."
+  },
+  "F_NPC031_008": {
+   "en": "Why is a raven like a writing desk",
+   "id": "Kenapa gagak mirip meja tulis"
+  },
+  "F_NPC031_009": {
+   "en": "Weather, temperature, coordinates, time, the smell of takoyaki, the sigh of an office worker brushing past, the shadow of a bird on the ground, the faint tremor of a passing subway… Points become lines and lines become planes. Scattered clues lead to a riddle waiting to be solved. This is the world as Nitsa sees it.\n\"Newbie, I'm picking up a signal that says it's time for mille-feuille!\"\n\"Senior?! We had ice cream ten minutes ago!\"\nThere is still so much in the world that Nitsa cannot understand, and her puzzle-solving journey has a long way to go.",
+   "id": "Cuaca, suhu, koordinat, waktu, aroma takoyaki, helaan napas pekerja kantoran yang berpapasan, bayangan burung di tanah, getaran halus saat kereta bawah tanah lewat… Titik menjadi garis, garis menjadi bidang. Petunjuk kecil menuntun ke sebuah teka-teki yang menunggu dipecahkan. Itulah dunia di mata Nitsa.\n\"Anak baru, aku menangkap sinyal kalau sekarang waktunya makan mille-feuille!\"\n\"Senior?! Sepuluh menit yang lalu kita baru saja makan es krim!\"\nMasih banyak hal di dunia ini yang tidak dipahami Nitsa, dan perjalanannya memecahkan teka-teki masih panjang."
+  },
+  "F_NPC031_010": {
+   "en": "Books, oddly flavored snacks, puzzles"
+  },
+  "F_NPC035_001": {
+   "en": "Ellie Cordelein"
+  },
+  "F_NPC035_002": {
+   "en": "July 2"
+  },
+  "F_NPC035_003": {
+   "en": "Head Puppeteer of Pukaland"
+  },
+  "F_NPC035_004": {
+   "en": "Incantation"
+  },
+  "F_NPC035_005": {
+   "en": "\"Waltz of the Flowers\""
+  },
+  "F_NPC035_006": {
+   "en": "Puka Group"
+  },
+  "F_NPC035_007": {
+   "en": "A puppet theater world without Ellie is like an amusement park without a carousel, or a cupcake without a cherry.",
+   "id": "Dunia pertunjukan boneka tanpa Ellie ibarat taman hiburan tanpa komidi putar, atau cupcake tanpa ceri."
+  },
+  "F_NPC035_008": {
+   "en": "\"Ellie\" will never ask for money on Bagel under any name. Beware of scams!",
+   "id": "\"Ellie\" tidak akan pernah meminta uang di Bagel dengan alasan apa pun. Waspada penipuan!"
+  },
+  "F_NPC035_009": {
+   "en": "The genius Head Puppeteer of Pukaland, the young lady of the Cordelein family, the face of Puka Group, the creator of \"Asahi Inori\" (star of the puppet show \"Fleeting—A Gala under the Moonlight\" and the best-selling DSD collab mystery box), Her Highness Princess Ellie of the Puka Kingdom… There's no room here for this many people!\nEllie's recent worry is that the titles before her name keep multiplying. The slightly overzealous fans who call themselves the \"Princess's Knights\" insist that only those who can recite every title are true fans, and they always address her in full.\n\"Finally, I get to meet you! The genius Head Puppeteer of Pukaland, the young lady of the Cordelein family, the face of Puka Group… um, what came next…\"\n\"Ahaha… Just call me Ellie. Really, I mean it.\"",
+   "id": "Kepala Puppeteer jenius di Pukaland, putri keluarga Cordelein, wajah Puka Group, pencipta \"Asahi Inori\" (bintang pertunjukan boneka \"Fleeting—A Gala under the Moonlight\" sekaligus mystery box kolaborasi DSD terlaris), Yang Mulia Putri Ellie dari Kerajaan Puka… Tempat ini tidak muat untuk orang sebanyak itu!\nBelakangan Ellie dibuat pusing karena gelar di depan namanya terus bertambah. Para penggemar yang menyebut diri \"Ksatria Sang Putri\" dan agak terlalu bersemangat yakin hanya yang hafal semua gelar itulah penggemar sejati, jadi mereka selalu memanggilnya lengkap.\n\"Akhirnya bisa bertemu Anda! Kepala Puppeteer jenius di Pukaland, putri keluarga Cordelein, wajah Puka Group… hmm, setelah itu apa ya…\"\n\"Ahaha… Panggil Ellie saja. Sungguh, serius.\""
+  },
+  "F_NPC035_010": {
+   "en": "Dolls, books, and beautiful handicrafts"
+  }
+ },
+ "ST_Fork": {
+  "fork_ellie_name": {
+   "en": "Flower Box Theater"
+  },
+  "fork_ellie_des": {
+   "en": "Life is like a stage: the show runs only once.",
+   "id": "Hidup ibarat panggung, hanya dipentaskan sekali."
+  },
+  "fork_nitsa_des": {
+   "en": "Press on through hardship, until the moment of transformation.",
+   "id": "Terus melangkah di tengah cobaan, hingga tiba saatnya berubah."
+  },
+  "buff_fork_nitsa_name": {
+   "en": "Passed Pawn"
+  },
+  "buff_fork_ellie_name": {
+   "en": "Moonlight Variations"
+  },
+  "buff_fork_nitsa_effect": {
+   "en": "Increases CRIT Rate by <b>{0}</b>.\nIncreases the Wearer's Mental DMG by <b>{1}</b> and Psyche DMG by <b>{2}</b>.\nWhen the Wearer deals Mental DMG, increases CRIT DMG by <b>{3}</b> for 25s.",
+   "id": "CRIT Rate meningkat <b>{0}</b>.\nMental DMG pemakai meningkat <b>{1}</b> dan Psyche DMG meningkat <b>{2}</b>.\nSaat pemakai memberikan Mental DMG, CRIT DMG meningkat <b>{3}</b> selama 25 detik."
+  },
+  "buff_fork_ellie_effect": {
+   "en": "Increases HP by <b>{0}</b>.\nWhen the Wearer heals, the healed target gains a buff based on the Wearer's Max HP: every <b>1000</b> Max HP grants <b>{1}</b> Universal DMG Bonus and <b>{2}</b> Cycle Intensity, up to <b>50</b> stacks, for <b>20</b>s. Triggering it again resets the duration.",
+   "id": "HP meningkat <b>{0}</b>.\nSaat pemakai menyembuhkan, target yang disembuhkan mendapat buff sesuai Max HP pemakai: setiap <b>1000</b> Max HP memberi <b>{1}</b> Universal DMG Bonus dan <b>{2}</b> Cycle Intensity, maksimal <b>50</b> stack, selama <b>20</b> detik. Pemicuan ulang memperbarui durasinya."
+  }
+ },
+ "ST_Item": {
+  "Characterawaken_Eri_name": {
+   "en": "Mind Shard - Ellie"
+  },
+  "Characterawaken_Eri_usedesc": {
+   "en": "Increases Ellie's Awakening Level.",
+   "id": "Meningkatkan Awakening Level Ellie."
+  },
+  "CharacterCard_1044": {
+   "en": "Character Card - Ellie"
+  },
+  "CharacterCard_1044_usedesc": {
+   "en": "Unlocks Ellie upon obtaining.",
+   "id": "Membuka karakter Ellie setelah didapat."
+  },
+  "Friendship_1_1044_name": {
+   "en": "Acquainted: Ellie"
+  },
+  "Friendship_1_1044_usedesc": {
+   "en": "Unlocks Ellie's passenger seat feature. Used to invite Ellie to compete in Little Sparrow.",
+   "id": "Membuka fitur kursi penumpang untuk Ellie. Bisa mengajak Ellie bertanding di Little Sparrow."
+  },
+  "Friendship_2_1044_name": {
+   "en": "Familiar: Ellie"
+  },
+  "Friendship_2_1044_usedesc": {
+   "en": "Unlocks Ellie's basic interaction actions. Used to invite Ellie to visit your home. Unlocks a City Hangouts event.",
+   "id": "Membuka interaksi dasar Ellie. Bisa mengundang Ellie ke rumahmu. Membuka event City Hangouts."
+  },
+  "Friendship_3_1044_name": {
+   "en": "Close Friends: Ellie"
+  },
+  "Friendship_3_1044_usedesc": {
+   "en": "Unlocks Ellie's special interaction actions. Unlocks a City Hangouts event.",
+   "id": "Membuka interaksi khusus Ellie. Membuka event City Hangouts."
+  },
+  "Friendship_4_1044_name": {
+   "en": "Heartbond: Ellie"
+  },
+  "Friendship_4_1044_usedesc": {
+   "en": "Unlocks Ellie's special City Hangouts event.",
+   "id": "Membuka event City Hangouts khusus Ellie."
+  },
+  "Characterawaken_Nitsa_name": {
+   "en": "Mind Shard - Nitsa"
+  },
+  "Characterawaken_Nitsa_usedesc": {
+   "en": "Increases Nitsa's Awakening Level.",
+   "id": "Meningkatkan Awakening Level Nitsa."
+  },
+  "CharacterCard_1078": {
+   "en": "Character Card - Nitsa"
+  },
+  "CharacterCard_1078_usedesc": {
+   "en": "Unlocks Nitsa upon obtaining.",
+   "id": "Membuka karakter Nitsa setelah didapat."
+  },
+  "Friendship_1_1078_name": {
+   "en": "Acquainted: Nitsa"
+  },
+  "Friendship_1_1078_usedesc": {
+   "en": "Unlocks Nitsa's passenger seat feature. Used to invite Nitsa to compete in Little Sparrow.",
+   "id": "Membuka fitur kursi penumpang untuk Nitsa. Bisa mengajak Nitsa bertanding di Little Sparrow."
+  },
+  "Friendship_2_1078_name": {
+   "en": "Familiar: Nitsa"
+  },
+  "Friendship_2_1078_usedesc": {
+   "en": "Unlocks Nitsa's basic interaction actions. Used to invite Nitsa to visit your home. Unlocks a City Hangouts event.",
+   "id": "Membuka interaksi dasar Nitsa. Bisa mengundang Nitsa ke rumahmu. Membuka event City Hangouts."
+  },
+  "Friendship_3_1078_name": {
+   "en": "Close Friends: Nitsa"
+  },
+  "Friendship_3_1078_usedesc": {
+   "en": "Unlocks Nitsa's special interaction actions. Unlocks a City Hangouts event.",
+   "id": "Membuka interaksi khusus Nitsa. Membuka event City Hangouts."
+  },
+  "Friendship_4_1078_name": {
+   "en": "Heartbond: Nitsa"
+  },
+  "Friendship_4_1078_usedesc": {
+   "en": "Unlocks Nitsa's special City Hangouts event.",
+   "id": "Membuka event City Hangouts khusus Nitsa."
+  },
+  "SpecialGift_1078_name": {
+   "en": "Level 10 Mechanical Puzzle Box"
+  },
+  "SpecialGift_1078_usedesc": {
+   "en": "Can be given to characters as a gift, increasing Affection by 300, or by 1200 when given to Nitsa. (This gift does not count toward the per-visit gift limit.)",
+   "id": "Bisa diberikan sebagai hadiah untuk menambah 300 Affection, atau 1200 bila diberikan ke Nitsa. (Hadiah ini tidak dibatasi jumlah pemberian per kunjungan.)"
+  },
+  "SpecialGift_1078_des": {
+   "en": "A model bomb that looks smooth and seamless. Crack its chain of intricate mechanisms to retrieve the \"fuse\" buried inside. Perhaps a good gift for someone who loves brain teasers and solving riddles?",
+   "id": "Model bom yang tampak mulus tanpa celah. Pecahkan mekanisme rumit yang saling terkait untuk mengambil \"sumbu\" di dalamnya. Mungkin cocok untuk orang yang suka adu otak dan memecahkan teka-teki?"
+  },
+  "SpecialGift_1044_name": {
+   "en": "Miniature Doll House"
+  },
+  "SpecialGift_1044_usedesc": {
+   "en": "Can be given to characters as a gift, increasing Affection by 300, or by 1200 when given to Ellie. (This gift does not count toward the per-visit gift limit.)",
+   "id": "Bisa diberikan sebagai hadiah untuk menambah 300 Affection, atau 1200 bila diberikan ke Ellie. (Hadiah ini tidak dibatasi jumlah pemberian per kunjungan.)"
+  },
+  "SpecialGift_1044_des": {
+   "en": "An exquisitely designed miniature dollhouse. Warm, soft light glows in its windows, as if waiting for its tiny owner to return. Perhaps a good gift for someone who treasures their dolls and prefers elegant design?",
+   "id": "Rumah boneka mini yang dirancang indah dan menggemaskan. Cahaya hangat menyala di jendelanya, seakan menunggu pemilik kecilnya pulang. Mungkin cocok untuk orang yang menyayangi bonekanya dan menyukai desain anggun?"
+  },
+  "Affection_SpecialQuest1_usedesc": {
+   "en": "Increases Affection for Mint, Iroi, and Shinku.",
+   "id": "Menambah Affection Mint, Iroi, dan Shinku."
+  },
+  "Affection_SpecialQuest2_usedesc": {
+   "en": "Increases Affection for Hotori, Daffodill, Adler, Nanally, Sakiri, and Edgar.",
+   "id": "Menambah Affection Hotori, Daffodill, Adler, Nanally, Sakiri, dan Edgar."
+  },
+  "Affection_SpecialQuest3_usedesc": {
+   "en": "Increases Affection for Jiuyuan, Hathor, and Haniel.",
+   "id": "Menambah Affection Jiuyuan, Hathor, dan Haniel."
+  },
+  "Affection_SpecialQuest4_usedesc": {
+   "en": "Increases Affection for Elyms, Exe, Linko, Chaos, and Nitsa.",
+   "id": "Menambah Affection Elyms, Exe, Linko, Chaos, dan Nitsa."
+  },
+  "Affection_SpecialQuest5_usedesc": {
+   "en": "Increases Affection for Akane Rin, Nanally, Haniel, and Jellyfish.",
+   "id": "Menambah Affection Akane Rin, Nanally, Haniel, dan Jellyfish."
+  },
+  "Affection_SpecialQuest6_usedesc": {
+   "en": "Increases Affection for Blackbird and Linko.",
+   "id": "Menambah Affection Blackbird dan Linko."
+  },
+  "Affection_SpecialQuest7_usedesc": {
+   "en": "Increases Affection for Ellie and Chiz.",
+   "id": "Menambah Affection Ellie dan Chiz."
+  },
+  "Universal_avatar1_1044_name": {
+   "en": "Ellie Can't"
+  },
+  "Universal_avatar1_1044_usedesc": {
+   "en": "Avatar: Ellie Can't"
+  },
+  "Universal_frame_1044_name": {
+   "en": "Eternal Fairy Tale"
+  },
+  "Universal_frame_1044_usedesc": {
+   "en": "Frame: Eternal Fairy Tale"
+  },
+  "Universal_stickers_1044_name": {
+   "en": "World Weaver"
+  },
+  "Universal_stickers_1044_usedesc": {
+   "en": "Sticker: World Weaver"
+  },
+  "BusinessCard_1044_name": {
+   "en": "The Next Page"
+  },
+  "BusinessCard_1044_use": {
+   "en": "Namecard: The Next Page"
+  },
+  "Universal_avatar1_1078_name": {
+   "en": "Nitsa in Winter"
+  },
+  "Universal_avatar1_1078_usedesc": {
+   "en": "Avatar: Nitsa in Winter"
+  },
+  "Universal_frame_1078_name": {
+   "en": "Midsummer Bloom"
+  },
+  "Universal_frame_1078_usedesc": {
+   "en": "Frame: Midsummer Bloom"
+  },
+  "Universal_stickers_1078_name": {
+   "en": "Mental Bulwark"
+  },
+  "Universal_stickers_1078_usedesc": {
+   "en": "Sticker: Mental Bulwark"
+  },
+  "BusinessCard_1078_name": {
+   "en": "Universal Puzzle Piece"
+  },
+  "BusinessCard_1078_use": {
+   "en": "Namecard: Universal Puzzle Piece"
+  },
+  "Universal_avatar1_1044_desc": {
+   "en": "There is nothing the perfect Princess Ellie can't do. Really, truly.",
+   "id": "Tidak ada yang tidak bisa dilakukan Putri Ellie yang sempurna. Sungguh, serius."
+  },
+  "Universal_frame_1044_desc": {
+   "en": "Children all grow up, but fairy tales are forever.",
+   "id": "Semua anak akan tumbuh dewasa, tetapi dongeng abadi selamanya."
+  },
+  "Universal_stickers_1044_desc": {
+   "en": "The one who creates and commands everything on stage is the goddess who weaves fate.",
+   "id": "Yang menciptakan dan menguasai segalanya di panggung adalah dewi penenun takdir."
+  },
+  "Universal_avatar1_1078_desc": {
+   "en": "Nitsa's cold jokes may not be funny, but they are certainly cold.",
+   "id": "Lelucon garing Nitsa belum tentu lucu, tapi pasti garing."
+  },
+  "Universal_frame_1078_desc": {
+   "en": "Without hope and regret, it is nothing more than an ornament.",
+   "id": "Tanpa harapan dan penyesalan, ini hanyalah sebuah hiasan."
+  },
+  "Universal_stickers_1078_desc": {
+   "en": "Accept the fear within, and let the walls of your mind stand unbreakable.",
+   "id": "Terima rasa takut di dalam hati, agar benteng pikiran tak tergoyahkan."
+  },
+  "BusinessCard_1044_des": {
+   "en": "Namecard of Ellie Cordelein, Head Puppeteer of Puka Group.\nEllie has always believed that if her puppets can perform a story that moves hearts, the audience will find happiness too. Her childhood games of make-believe gradually moved onto bigger stages, the lights reached more faces, and the applause traveled farther. The end of a show is no cause for regret, because a truly happy ending is not written on paper, but by every smiling person who returns to their own life. And so Ellie always looks forward to the next performance.",
+   "id": "Namecard Ellie Cordelein, Kepala Puppeteer Puka Group.\nEllie selalu percaya bahwa jika bonekanya mampu membawakan cerita yang menyentuh hati, penonton pun akan ikut bahagia. Permainan masa kecilnya perlahan naik ke panggung yang lebih besar, lampu menerangi lebih banyak wajah, dan tepuk tangan terdengar lebih jauh. Akhir pertunjukan pun bukan penyesalan, sebab akhir yang benar-benar indah tidak tertulis di kertas, melainkan dilanjutkan oleh setiap orang yang pulang ke hidupnya sambil tersenyum. Karena itu, Ellie selalu menantikan pertunjukan berikutnya."
+  },
+  "BusinessCard_1078_des": {
+   "en": "Namecard of Nitsa, probationary member of ETD-6 at the Bureau of Anomaly Control.\nShe has always hoped to be of help, always felt she was not doing well enough, and always wanted to do everything perfectly. She still does today, but she has finally found her reason. Not to please anyone, nor to prove her worth: she simply wants to help others through hard times, just as she was once helped.",
+   "id": "Namecard Nitsa, anggota percobaan ETD-6 di Bureau of Anomaly Control.\nIa selalu berharap bisa membantu, selalu merasa usahanya belum cukup, dan selalu ingin melakukan segalanya dengan sempurna. Hingga kini harapan itu tetap sama, tetapi ia akhirnya menemukan alasannya. Bukan untuk menyenangkan siapa pun atau membuktikan nilai dirinya, ia hanya ingin menolong orang lain melewati masa sulit, seperti dulu ia pernah ditolong."
+  },
+  "weeklycloneboss_a05_01_name": {
+   "en": "Unextinguished Branch"
+  },
+  "weeklycloneboss_a05_01_usedesc": {
+   "en": "A burning branch left behind by the Inquisitor. Used to enhance characters' Esper Abilities.",
+   "id": "Ranting membara peninggalan Inquisitor. Dipakai untuk meningkatkan Esper Ability karakter."
+  },
+  "weeklycloneboss_a05_01_desc": {
+   "en": "This fire has burned for centuries. As long as the desire to judge endures, it will keep burning.",
+   "id": "Api ini sudah menyala sejak ratusan tahun lalu. Selama hasrat untuk menghakimi tak padam, ia akan terus menyala."
+  }
+ },
+ "ST_VehicleData": {
+  "Vehicle_054_desc": {
+   "en": "\"Shut out the noise. Where to next?\"\nA versatile motorhome that balances power and comfort. Its cream-white finish is simple and elegant, equally at ease on a city commute or a long journey.",
+   "id": "\"Tinggalkan kebisingan. Ke mana tujuan berikutnya?\"\nMotorhome serbaguna yang memadukan tenaga dan kenyamanan. Warna putih kremnya tampil sederhana dan elegan, cocok untuk perjalanan harian di kota maupun perjalanan jauh."
+  },
+  "Vehicle_027_desc": {
+   "en": "A pioneering high-performance wagon whose bold looks and practicality keep your journey worry-free.",
+   "id": "Pelopor wagon berperforma tinggi dengan tampilan gagah dan fungsi yang praktis, membuat perjalananmu bebas khawatir."
+  },
+  "Vehicle_059_name": {
+   "en": "Miracle Float"
+  },
+  "Vehicle_059_desc": {
+   "en": "Pukaland's parade float, loaded with wild ideas. Whether for a parade or a celebration, they say that riding it can take you to every wonderful place found in storybooks.",
+   "id": "Mobil hias Pukaland yang sarat ide ajaib. Untuk parade ataupun perayaan, konon siapa pun yang menaikinya bisa tiba di semua tempat indah dalam buku dongeng."
+  }
+ },
+ "ST_Clone": {
+  "WeeklyClone_Name_39": {
+   "en": "Inquisitor"
+  }
+ }
+}

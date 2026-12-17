@@ -2724,7 +2724,7 @@
   const RESKEY = { Cosmos: "cosmos", Chaos: "chaos", Lakshana: "lakshana", Incantation: "incantation", Psyche: "psyche", Anima: "nature", Nature: "nature" };
   // "{0}% + {1}% *4 + {2}%" + nilai per level -> total rasio (%) ; null bila format tidak dikenali
   function ratioOf(f, vals) {
-    const e = String(f).split(",")[0].replace(/\{(\d+)\}/g, (_, i) => (vals[+i] ?? "x")).replace(/%/g, "");
+    const e = String(f).split(",")[0].replace(/\s*Max HP/, "").replace(/\{(\d+)\}/g, (_, i) => (vals[+i] ?? "x")).replace(/%/g, "");
     let sum = 0;
     for (const t of e.split("+")) { const m = t.match(/^\s*([\d.]+)\s*(?:\*\s*(\d+))?\s*$/); if (!m) return null; sum += parseFloat(m[1]) * (m[2] ? +m[2] : 1); }
     return sum;
@@ -2821,10 +2821,14 @@
       $c("cG").innerHTML = Object.keys(GROUPS).filter((g) => sk[g] && (sk[g].rows || []).length).map((g) => opt(g, GROUPS[g], g === "redirect")).join("");
       fillRows();
     }
+    let autoHp = false;
     function fillRows() {
       const e = esper($c("cE").value), g = $c("cG").value, rows = ((SD.espers[e.id].skills[g] || {}).rows || []);
       const ok = rows.map((r, i) => [r, i]).filter(([r]) => /DMG|Rasio/i.test(r.l) && ratioOf(r.f, r.v[0]) != null);
       $c("cR").innerHTML = ok.map(([r, i]) => opt(i, r.l)).join("") || opt("", S("(tidak ada rasio yang bisa dihitung)", "(no calculable ratios)"));
+      const hp = ok.length > 0 && / Max HP/.test(ok[0][0].f); // skill berbasis HP (mis. Ellie)
+      if (hp) $c("cB").value = "hp"; else if ($c("cB").value === "hp" && autoHp) $c("cB").value = "atk";
+      autoHp = hp;
     }
     function fillEnemy() {
       const m = enemies[+$c("cM").value];

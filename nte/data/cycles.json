@@ -120,6 +120,9 @@
    },
    {
     "slug": "exe"
+   },
+   {
+    "slug": "nitsa"
    }
   ]
  },
@@ -150,6 +153,9 @@
    },
    {
     "slug": "zankou"
+   },
+   {
+    "slug": "ellie"
    }
   ]
  },

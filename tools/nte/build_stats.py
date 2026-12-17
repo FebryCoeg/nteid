@@ -77,7 +77,7 @@ def skill_icons(prefix):
         "ultimate": first("ultraskill", "ultraskill1", "ultra", "ultraskilla"),
     }
     out = {k: reg(v) for k, v in picks.items()}
-    pas = sorted(n for n in mine if re.fullmatch(r"pas(sive)?\d+", n))
+    pas = sorted((n for n in mine if re.fullmatch(r"(sp_)?pas(sive)?\d+", n)), key=lambda n: n.replace("sp_", ""))
     out["passive"] = [reg(mine[n]) for n in pas]
     out["reflexive"] = B.asset("/Game/UI/UI_Icon/Skill/Icon_Skill_Main_shanbi.x", "skill", 128)
     return {k: v for k, v in out.items() if v}
@@ -85,6 +85,8 @@ def skill_icons(prefix):
 
 SKILL_GROUP = {"melee": "basic", "skill": "redirect", "ultraskill": "ultimate", "qte": "support"}
 LABELS = [
+    (r"Per Instance DMG Ratio of (.+)", lambda m: f"Rasio DMG per Hit {m.group(1)}"),
+    (r"(\d+)(?:st|nd|rd|th) Instance Mental DMG Ratio", lambda m: f"Rasio Mental DMG Hit ke-{m.group(1)}"),
     (r"(\d+)(?:st|nd|rd|th) Instance Ratio", lambda m: f"Rasio Hit ke-{m.group(1)}"),
     (r"Plunge DMG Ratio", lambda m: "Rasio DMG Plunge"),
     (r"Critical Riposte Ratio", lambda m: "Rasio Critical Riposte"),
@@ -105,6 +107,23 @@ def label_id(t):
     return t
 
 
+# Data 1.6.6 belum mengisi DamageGEList Ellie. Angkanya ada di DT_SkillDamageData dan urutannya jelas dari nama baris
+# (jumlahnya sama dengan {0}, {1}, ... pada formatnya). Hanya dipakai selama DamageGEList di sumber masih kosong.
+_E = "GE_Player_Eri044_"
+MISSING_GE = {
+    "GA_Ellie_Melee1_Damage_des": [_E + "Melee1_Damage"],
+    "GA_Ellie_Melee2_Damage_des": [_E + "Melee2_Damage", _E + "Melee2_1_Damage"],
+    "GA_Ellie_Melee3_Damage_des": [_E + "Melee3_Damage"],
+    "GA_Ellie_Melee4_Damage_des": [_E + "Melee4_Damage", _E + "Melee4_baojun_Damage"],
+    "GA_Ellie_Melee5_Damage_des": [_E + "Melee5_Damage"],
+    "GA_Ellie_AirAttack_Damage_des": [_E + "AirAttack_Damage"],
+    "GA_Ellie_PerfectEvadeAtk_Damage_des": [_E + "PerfectEvadeAttack_Damage"],
+    "GA_Ellie_Skill_Damage_des": [_E + "Skill1_Damage", _E + "Skill2_Damage"],
+    "GA_Ellie_UltraSkill_Damage_des": [_E + f"UltraSkill{i}_Damage" for i in range(1, 7)],
+    "GA_Ellie_QTE_Damage_des": [_E + "QTE1_Damage", _E + "QTE2_Damage"],
+}
+
+
 def skill_levels(char_id, cfg, tips, dmg):
     """Material tiap level skill (kumulatif dihitung di browser) dan tabel rasio DMG per level."""
     out = {}
@@ -119,7 +138,7 @@ def skill_levels(char_id, cfg, tips, dmg):
         rows = []
         for g in (tips.get(key, {}).get("GALevelUpArray") or []):
             lu = g.get("LevelUpData") or {}
-            ges = lu.get("DamageGEList") or []
+            ges = lu.get("DamageGEList") or MISSING_GE.get((g.get("Desc") or {}).get("Key")) or []
             if not ges or any(x not in dmg for x in ges):
                 continue
             fmt = (g.get("DescValue") or {}).get("LocalizedString") or "{0}%"
@@ -128,7 +147,9 @@ def skill_levels(char_id, cfg, tips, dmg):
             n = min(len(costs) + 1, *(len(a) for a in arrs)) if all(arrs) else 0
             if not n:
                 continue
-            vals = [[int(a[i] * 100 + 1e-6) if pct else round(a[i], 2) for a in arrs] for i in range(n)]
+            # rasio berbasis Max HP kecil (0,88% dst.), jadi dua angka desimal dipertahankan
+            hp = any(not dmg[x]["AtkRateBaseArray"] and not dmg[x].get("DefRateBaseArray") for x in ges)
+            vals = [[(round(a[i] * 100, 2) if hp else int(a[i] * 100 + 1e-6)) if pct else round(a[i], 2) for a in arrs] for i in range(n)]
             rows.append({"l": label_id((g.get("Desc") or {}).get("LocalizedString")), "f": fmt, "v": vals})
         out[group] = {"cost": costs, "rows": rows}
     return out

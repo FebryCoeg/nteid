@@ -80,12 +80,19 @@ def pick_arcs(e, tags, k):
     cand = [a for a in arcs if a["type"] == e["arcType"] and a["rarity"] >= 4]
     sc = stats["arcs"]
     scored = []
+    # rasio skill berbasis Max HP (mis. Ellie): ATK dan CRIT di Arc hampir tak berguna, HP % yang dicari
+    rows = [r for g in stats["espers"].get(e["id"], {}).get("skills", {}).values() for r in g.get("rows", [])]
+    by_hp = bool(rows) and all("Max HP" in r["f"] for r in rows)
     for a in cand:
         codes = arc_codes(a, e, tags)
         if k in ("heal", "guard", "buff"):
             codes = [c for c in codes if c not in ("crit",)] or codes
-        atk = (sc.get(a["slug"], {}).get("atk") or [0])[-1]
-        score = a["rarity"] * 10 + sum(WEIGHT.get(c, 1) for c in codes) + atk / 100
+        hp_sub = 0
+        if by_hp:
+            codes = [c for c in codes if c not in ("atk", "crit")]
+            hp_sub = 4 if sc.get(a["slug"], {}).get("sub") == "HP %" else 0
+        atk = 0 if by_hp else (sc.get(a["slug"], {}).get("atk") or [0])[-1]
+        score = a["rarity"] * 10 + sum(WEIGHT.get(c, 1) for c in codes) + atk / 100 + hp_sub
         scored.append((score, a, codes))
     scored.sort(key=lambda x: -x[0])
     top = scored[:4]
