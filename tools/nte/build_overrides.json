@@ -1,5 +1,5 @@
 {
-  "_catatan": "Build yang diisi pemilik situs dari videonya (NTE Combat Showcase Exe, Febry Coeg). Menimpa hasil owner_data.txt; digabungkan oleh curated_owner.py.",
+  "_catatan": "Build yang diisi pemilik situs dari videonya (Febry Coeg): Exe dari NTE Combat Showcase Exe, Nitsa dari video panduan Nitsa 1.6. Menimpa hasil owner_data.txt; digabungkan oleh curated_owner.py.",
   "exe": {
     "video": {"url": "https://www.youtube.com/watch?v=fqjASSLXS6c", "by": "Febry Coeg"},
     "arcs": ["dotted-horizon", "ready-ready", "fluff-of-fortitude", "raging-flames"],
@@ -44,6 +44,191 @@
         "roles": [{ "id": "DPS", "en": "DPS" }, { "id": "Sub DPS", "en": "Sub DPS" }, { "id": "Support", "en": "Support" }, { "id": "Support", "en": "Support" }],
         "tag": { "id": "REKOMENDASI", "en": "RECOMMENDED" },
         "why": []
+      }
+    ]
+  },
+  "nitsa": {
+    "arcs": [
+      "e8-q",
+      "marching-beyond-time",
+      "hethereau-s-keeper",
+      "fluff-of-fearlessness"
+    ],
+    "arcPct": {
+      "e8-q": {
+        "m1": 100,
+        "m5": 130
+      },
+      "marching-beyond-time": {
+        "m1": 80
+      },
+      "hethereau-s-keeper": {
+        "m1": 73
+      },
+      "fluff-of-fearlessness": {
+        "m1": 70
+      }
+    },
+    "arcNote": {
+      "id": "Persentase dibandingkan dengan e8=Q# T1 sebagai patokan 100% (M1 = Mixing T1, M5 = Mixing T5). Hethereau's Keeper dihitung dengan efek terisi penuh. Tanpa Arc signature, damage turun sekitar 20–30%.",
+      "en": "Percentages are relative to e8=Q# T1 = 100% (M1 = Mixing T1, M5 = Mixing T5). Hethereau's Keeper assumes its effect at full. Without the signature Arc, damage drops by roughly 20–30%."
+    },
+    "sets": [
+      {
+        "id": "Suit3",
+        "pieces": 4
+      }
+    ],
+    "stats": [
+      "CRIT Rate",
+      "CRIT DMG"
+    ],
+    "sub": [
+      "CRIT Rate",
+      "CRIT DMG",
+      "ATK %",
+      "DMG %",
+      "ATK"
+    ],
+    "minStats": [
+      {
+        "stat": "CRIT Rate",
+        "min": "60%"
+      },
+      {
+        "stat": "ATK",
+        "min": "2000"
+      }
+    ],
+    "skills": [
+      "redirect",
+      "ultimate",
+      "basic",
+      "support"
+    ],
+    "skillNote": {
+      "id": "Naikkan Skill duluan: Checkmate memang keluar dari tahan Basic Attack, tapi kekuatannya ikut level Skill. Buka Pasif 1 lalu Pasif 2.",
+      "en": "Level Skill first: Checkmate comes from holding Basic Attack, but it scales with Skill level. Unlock Passive 1, then Passive 2."
+    },
+    "awks": [
+      1,
+      3,
+      2,
+      4,
+      6,
+      5
+    ],
+    "awkRank": {
+      "1": 1,
+      "3": 2,
+      "2": 3,
+      "4": 3,
+      "6": 4,
+      "5": 5
+    },
+    "awkGain": {
+      "1": 15.4,
+      "2": 10.9,
+      "3": 15.8,
+      "4": 10,
+      "6": 8
+    },
+    "awkNote": {
+      "id": "A2 dan A4 bedanya tipis: ambil A2 dulu kalau CRIT Rate masih di bawah 60%, kalau sudah aman ambil A4. Berhenti setelah 3 Awakening sudah paling worth it (bonus 3 Awakening +20%, bonus 6 Awakening +43%). A5 hanya menambah Healing dan DEF.",
+      "en": "A2 and A4 are very close: take A2 first if CRIT Rate is below 60%, otherwise A4. Stopping at 3 Awakenings is the best value (3-Awakening bonus +20%, 6-Awakening bonus +43%). A5 only adds healing and DEF."
+    },
+    "teams": [
+      {
+        "name": {
+          "id": "Tim Nova Burst",
+          "en": "Nova Burst team"
+        },
+        "members": [
+          "nitsa",
+          "blackbird",
+          "daffodill",
+          "sakiri"
+        ],
+        "roles": [
+          {
+            "id": "DPS",
+            "en": "DPS"
+          },
+          {
+            "id": "Sub DPS",
+            "en": "Sub DPS"
+          },
+          {
+            "id": "Support",
+            "en": "Support"
+          },
+          {
+            "id": "Support",
+            "en": "Support"
+          }
+        ],
+        "tag": {
+          "id": "TERBAIK",
+          "en": "BEST"
+        },
+        "metric": {
+          "id": "Rotasi: Blackbird Skill → Nitsa Skill → Sakiri Ulti + Skill → Daffodill Ulti + Skill → Blackbird Ulti → Daffodill picu Nova → Nitsa Basic Attack 1 set + Skill, Skill 4x (3 Orb), tahan Basic (Checkmate), Ulti → Daffodill Nova lagi → Blackbird Ulti. Ulangi.",
+          "en": "Rotation: Blackbird Skill → Nitsa Skill → Sakiri Ult + Skill → Daffodill Ult + Skill → Blackbird Ult → Daffodill triggers Nova → Nitsa Basic Attack string + Skill, Skill x4 (3 Orbs), hold Basic (Checkmate), Ult → Daffodill Nova again → Blackbird Ult. Repeat."
+        },
+        "why": [
+          {
+            "id": "Daffodill memicu Nova; pasif Nitsa memasang Nova lagi secara gratis.",
+            "en": "Daffodill triggers Nova; Nitsa's passive reapplies it for free."
+          },
+          {
+            "id": "Blackbird menambah damage dengan animasi burst yang cepat.",
+            "en": "Blackbird adds damage with a fast burst animation."
+          },
+          {
+            "id": "Sakiri menopang tim; A6 Nitsa paling terasa bila Sakiri sudah A1.",
+            "en": "Sakiri supports the team; Nitsa's A6 shines most with Sakiri at A1."
+          }
+        ]
+      },
+      {
+        "name": {
+          "id": "Tim cadangan (tanpa Blackbird)",
+          "en": "Alternative team (no Blackbird)"
+        },
+        "members": [
+          "nitsa",
+          "zankou",
+          "daffodill",
+          "linko"
+        ],
+        "roles": [
+          {
+            "id": "DPS",
+            "en": "DPS"
+          },
+          {
+            "id": "Sub DPS",
+            "en": "Sub DPS"
+          },
+          {
+            "id": "Support",
+            "en": "Support"
+          },
+          {
+            "id": "Support",
+            "en": "Support"
+          }
+        ],
+        "tag": {
+          "id": "ALTERNATIF",
+          "en": "ALTERNATIVE"
+        },
+        "why": [
+          {
+            "id": "Fokus membuat musuh cepat kena Stagger.",
+            "en": "Focuses on staggering enemies quickly."
+          }
+        ]
       }
     ]
   }
