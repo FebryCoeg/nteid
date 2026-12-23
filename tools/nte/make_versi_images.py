@@ -1,7 +1,7 @@
 """Gambar untuk halaman Versi & Patch -> nte/img/versi/*.webp
 
 Dua sumber:
-  1. Key visual resmi di nte.perfectworld.com (Elyms, Exe, tema versi 1.5, banner maintenance).
+  1. Key visual resmi di nte.perfectworld.com (Elyms, Exe, Nitsa, tema versi 1.5 dan 1.6, banner maintenance).
   2. Ilustrasi menu event dari data game (NTE_Assets) lewat build.py.
 Jalankan:  python tools/nte/make_versi_images.py   (butuh internet; hasilnya sudah ada di repo)
 """
@@ -20,6 +20,10 @@ OFFICIAL = {  # nama -> url
     "exe-kv": "https://nte.perfectworld.com/en/images/cover261111/slide3.jpg",
     "v15-kv": "https://nte.perfectworld.com/en/images/cover261111/slide6.jpg",
     "v15-maintenance": "https://ntevmg.perfectworld.com/webops/nte/104en.jpg",
+    "v16-kv": "https://nte.perfectworld.com/en/images/cover261223/slide6.jpg",
+    "nitsa-kv": "https://nte.perfectworld.com/en/images/cover261223/slide3.jpg",
+    "v16-carnival": "https://nte.perfectworld.com/en/images/cover261223/slide2.jpg",
+    "v16-maintenance": "https://ntevmg.perfectworld.com/webops/nte/c8c2916b74514354bf07377240de3c75.jpg",
 }
 GAME = {  # nama -> path di NTE_Assets
     "event-logistics": "UI/DeliveryCompany/LogisticsActivity/UI_YH_Kool_Activity_Rewards_Bkg.png",

@@ -11,6 +11,8 @@ from pathlib import Path
 
 OFFICIAL = "https://nte.perfectworld.com/en/article/news/gamenews/20261109/264948.html"
 
+OFFICIAL16 = "https://nte.perfectworld.com/en/article/news/gamenews/20261221/265734.html"
+
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "nte" / "data"
 
@@ -335,7 +337,169 @@ _insert_after("event", "Gold Clash", {
     "t": "Magic Lucky Flip", "img": [K("vid-lucky")], "tag": "Event", "date": "10 Des (04.00 WIB) – 23 Des 2026",
     "d": "Event bertema malam ajaib ketika Hethereau berubah menjadi labu raksasa. Pratinjau hadiahnya menampilkan Annulith, dadu, dan item kartu."})
 
-VERSIONS = [V15]
+V16 = {
+    "id": "1.6",
+    "title": "Crimson Vows and Final Bows",
+    "released": "23 Desember 2026",
+    "end": "3 Februari 2027",
+    "phases": [
+        {"n": "Fase 1", "range": "23 Des 2026 – 13 Jan 2027", "note": "Nitsa debut, Iroi rerun"},
+        {"n": "Fase 2", "range": "13 Jan – 3 Feb 2027", "note": "Ellie debut, Zankou rerun"},
+    ],
+    "art": E("nitsa"),
+    "cover": K("v16-kv"),
+    "published": "23 Desember 2026",
+    "lead": "Update 1.6 membawa episode utama baru \"A Carnival Night to Forget\" di taman hiburan Pukaland, Esper baru Nitsa (lalu Ellie di fase 2), "
+            "Anomaly Pilgrimage \"Inquisitor\", kendaraan camper OFFLINE, event Anomaly Rumble, slot tim jadi 15, dan konversi material upgrade.",
+    "sources": [
+        {"name": "Catatan patch resmi (nte.perfectworld.com)", "url": OFFICIAL16},
+        {"name": "Rangkuman siaran Version 1.6 Showcase (Fextralife)", "url": "https://fextralife.com/neverness-to-everness-everything-revealed-during-the-version-16-showcase/"},
+    ],
+    "sections": [
+        {
+            "id": "esper", "title": "Esper & Banner", "open": True,
+            "items": [
+                {"t": "Jadwal banner 1.6", "img": [K("v16-kv")], "big": True, "tag": "Kalender 1.6",
+                 "d": "Fase 1 (23 Des setelah update – 13 Jan 04.59 WIB): Limited Board \"Theory of Fluidity\" (Nitsa) dan \"The Lifeline\" (Iroi), "
+                      "program Arc Research Endgame Special (e8=Q#) dan Dreamgate Special (The Wrong Gate). "
+                      "Fase 2 (13 Jan – 3 Feb 2027): Limited Board \"The Paradox of Puppetry\" (Ellie) bersama rerun Zankou. Tiap fase berlangsung 21 hari, "
+                      "dan menurut siaran showcase keempat board memakai satu hitungan pity S-Class yang sama."},
+                {"t": "Nitsa", "img": [K("nitsa-kv")], "tag": "Esper baru · S-Class · Limited", "link": "/esper/nitsa",
+                 "date": "23 Des 2026 – 13 Jan 2027",
+                 "d": "Anggota cadangan ETD-6. Esper Psyche dengan tipe Arc Solid. Hadir lewat Limited Board \"Theory of Fluidity\" bersama karakter A-class Mint, Edgar, dan Adler. "
+                      "Board ini membawa glider \"Flights of Fancy\", livery Novus SW01 RS \"Phantom Flame\", dan kostum Nitsa \"Indigo Moon\". "
+                      "Event Flux Perks memberi hadiah di 50, 120, dan 200 total roll. Di luar tempur, Nitsa bisa berayun keliling kota memakai Esper Locks (menguras stamina)."},
+                {"t": "Iroi (rerun)", "img": [E("iroi")], "tag": "Rerun · S-Class · Limited", "link": "/esper/iroi",
+                 "date": "23 Des 2026 – 13 Jan 2027",
+                 "d": "Kembali lewat Limited Board \"The Lifeline\" bersama Mint, Edgar, dan Adler. Ada livery glider \"Sheepcopter\", livery B100 \"Three's Company\", dan kostum \"Archmage\". "
+                      "Hanya roll di board ini yang dihitung untuk Wayfarer Perks; progres terbawa antar board dengan nama yang sama."},
+                {"t": "Ellie", "img": [E("ellie")], "tag": "Esper baru · S-Class · Limited (Fase 2)", "link": "/esper/ellie",
+                 "date": "13 Jan – 3 Feb 2027",
+                 "d": "Idol Pukaland yang bertarung bersama boneka Crimson Knight. Esper Incantation dengan tipe Arc Synthesis. Debut di fase 2 lewat Limited Board \"The Paradox of Puppetry\". "
+                      "Detail board fase 2 belum ada di catatan patch 1.6 dan akan diumumkan menjelang fase 2."},
+                {"t": "Zankou (rerun)", "img": [E("zankou")], "tag": "Rerun · S-Class · Limited (Fase 2)", "link": "/esper/zankou",
+                 "date": "13 Jan – 3 Feb 2027", "d": "Disebut di siaran showcase akan kembali berdampingan dengan banner Ellie."},
+                {"t": "Syarat membuka banner", "tag": "Info",
+                 "d": "Selesaikan quest utama \"Prologue - A New Destination - Head to Eibon Antique Shop\" untuk bisa memakai board karakter dan program Arc Research baru."},
+            ],
+        },
+        {
+            "id": "arc", "title": "Arc", "open": True,
+            "items": [
+                {"t": "e8=Q#", "img": [A("e8-q")], "tag": "Arc S-Class · Limited · tipe Solid", "link": "/arc/e8-q",
+                 "date": "23 Des 2026 – 13 Jan 2027",
+                 "d": "Arc khas Nitsa. Hanya didapat lewat program Arc Research \"Endgame Special\" memakai Tri-Key atau Endgame Key (menu Arc Shop > Arc Research Program)."},
+                {"t": "The Wrong Gate (rerun)", "img": [A("the-wrong-gate")], "tag": "Arc S-Class · Rerun · tipe Liquid", "link": "/arc/the-wrong-gate",
+                 "date": "23 Des 2026 – 13 Jan 2027",
+                 "d": "Arc khas Iroi. Hanya lewat program Arc Research \"Dreamgate Special\" memakai Tri-Key atau Dreamgate Key."},
+                {"t": "Flower Box Theater", "img": [A("flower-box-theater")], "tag": "Arc S-Class · tipe Synthesis", "link": "/arc/flower-box-theater",
+                 "d": "Arc bertipe Synthesis yang di data game terkait dengan Ellie. Jadwal program Arc Research-nya belum diumumkan di catatan patch."},
+            ],
+        },
+        {
+            "id": "cerita", "title": "Cerita & Konten Baru", "open": True,
+            "items": [
+                {"t": "Episode utama: A Carnival Night to Forget", "img": [K("v16-carnival")], "tag": "Cerita utama",
+                 "d": "Terbuka setelah menamatkan episode \"Meet Me in the Data Stream\". Festival Pukaland dan pertunjukan boneka \"Thousand Faces\" milik idol Ellie sedang ramai, "
+                      "tetapi muncul laporan orang hilang dan perubahan kepribadian. Biro Pengendalian Anomali mengirimmu menyelidiki bersama Nitsa, sementara Elyms memberimu tugas lain."},
+                {"t": "Anomaly Pilgrimage: Inquisitor", "tag": "Boss",
+                 "d": "Tantangan Anomaly Pilgrimage baru, terbuka setelah menamatkan \"A Carnival Night to Forget\"."},
+                {"t": "City Hangouts dan Home Time Nitsa", "img": [E("nitsa")], "tag": "Bond",
+                 "d": "Cerita City Hangouts dan mode undangan Home Time dengan Nitsa, terbuka setelah punya Nitsa dan mencapai Bond Level tertentu. "
+                      "Ada juga quest dan interaksi Bond baru, ikut duduk di kursi penumpang kendaraan, dan tutorial tempur Nitsa."},
+            ],
+        },
+        {
+            "id": "fitur", "title": "Fitur & Mode Baru", "open": False,
+            "items": [
+                {"t": "Slot tim jadi 15", "tag": "Kenyamanan", "d": "Jumlah slot susunan tim naik dari 6 menjadi 15."},
+                {"t": "Konversi item", "img": [I("CharacterUpMaterial_lv3"), I("WeaponUpMaterial_lv3")], "tag": "Sistem baru",
+                 "d": "Material upgrade yang dimiliki bisa dikonversi menjadi material yang dibutuhkan dengan rasio tetap."},
+                {"t": "Starborn Tree", "tag": "Item dunia terbuka",
+                 "d": "Pohon yang bisa dipasang maksimal 3 sekaligus dan menyambar musuh di sekitarnya dengan petir. Didapat dari Mystery Box \"Camp & Roam\"."},
+                {"t": "Roadside Assistance", "tag": "City Delivery", "d": "Layanan bantuan jalan baru di City Delivery."},
+                {"t": "Ellie di Going, Going, Gone!", "img": [E("ellie")], "tag": "Mini game", "d": "Ellie bergabung sebagai asisten lelang baru."},
+                {"t": "Minimap lebih luas", "tag": "Kenyamanan",
+                 "d": "Minimap menampilkan area lebih luas, dan peta bisa ikut berputar saat berkendara atau berjalan (Settings > Control > Map Rotation)."},
+                {"t": "File Resource Manager dan Resource Tiers", "tag": "Ukuran game",
+                 "d": "Hapus berkas yang tidak dibutuhkan lewat Settings > Account > File Resource Manager (PC, Android, iOS). "
+                      "Di PC, klik tombol ⇄ di atas Start Game pada launcher untuk memilih tingkat kualitas aset."},
+            ],
+        },
+        {
+            "id": "kosmetik", "title": "Kendaraan, Kostum & Aksesori", "open": False,
+            "items": [
+                {"t": "OFFLINE", "img": [V("OFFLINE")], "tag": "Kendaraan · camper",
+                 "d": "Mobil camper dari Mystery Box \"Camp & Roam\". Bisa membawa penumpang dan punya Camping Mode yang memasang perabot kemah. "
+                      "Mendapatkannya memulai quest \"Operation Tacotea\" yang membuka rangkaian quest \"Time Off Together\"."},
+                {"t": "Miracle Float", "img": [V("Miracle Float")], "tag": "Kendaraan", "d": "Kendaraan berbentuk cangkir teh raksasa dari Mystery Box \"Camp & Roam\"."},
+                {"t": "Novus SW01 RS", "img": [V("SW01 RS")], "tag": "Kendaraan · permanen",
+                 "d": "Dijual di dealer Novus seharga 1.000.000 Fons. Livery \"Phantom Flame\" untuknya ada di board Nitsa."},
+                {"t": "Kostum Nitsa: Stillwater Reverie dan Snowfall's Hush", "tag": "Shop · permanen", "date": "diskon 23 Des 2026 – 3 Feb 2027",
+                 "d": "Stillwater Reverie 2.680 Riftcrystal dari 3.280 (hemat 18%). Snowfall's Hush 1.680 Riftcrystal dari 2.480 (hemat 32%). Harga diskon berlaku selama periode diskon."},
+                {"t": "Kostum Nitsa: Indigo Moon dan Tender Thoughts", "tag": "Kostum",
+                 "d": "Indigo Moon dari board \"Theory of Fluidity\" atau halaman event Flux Perks. Tender Thoughts terbuka di Bond Level 10 bersama Nitsa."},
+            ],
+        },
+        {
+            "id": "event", "title": "Event & Hadiah", "open": True,
+            "items": [
+                {"t": "Camp & Roam (Mystery Box)", "img": [V("OFFLINE"), V("Miracle Float")], "tag": "Event", "date": "23 Des 2026 – 3 Feb 2027",
+                 "d": "15 kotak yang dibayar dengan Fons atau Annulith, harganya naik tiap kotak. Membuka semuanya membuka seluruh hadiah: kendaraan OFFLINE dan Miracle Float, "
+                      "Starborn Tree x3, frame avatar \"Dream Getaway\", namecard \"Leisurely Journey\", Fabricated Dice, A Handwritten Letter, Anomaly Pilgrimage Material Selection Box III, dan lainnya."},
+                {"t": "Circle Gifts", "img": [I("Dicelimite")], "tag": "Login", "date": "23 Des 2026 – 3 Feb 2027", "d": "Login total 7 hari mendapat Solid Dice x10."},
+                {"t": "Anomaly Rumble", "tag": "Event", "date": "23 Des 2026 – 3 Feb 2027",
+                 "d": "Ikut bertanding untuk mata uang \"Dazzling Card\". Menang satu pertandingan tantangan membuka gelar \"Apex Hunter\". "
+                      "Event Shop berisi Annulith, Fabricated Dice, Fons, Floe Cinema Ticket, Elite Hunter Guide, Chaotic Dye, dan lainnya."},
+                {"t": "Shadows of the Past", "tag": "Event", "date": "23 Des 2026 – 3 Feb 2027",
+                 "d": "Selesaikan tantangan dan quest terbatas untuk Annulith, Floe Cinema Ticket, Fons, Elite Hunter Guide, Chaotic Dye, dan lainnya."},
+                {"t": "Zero's Companion", "img": [E("zero-1051")], "tag": "Event", "date": "31 Des 2026 (04.00 WIB) – 3 Feb 2027",
+                 "d": "Selesaikan Companion Quest untuk poin event dan naikkan Companion Level. Hadiah: Annulith, Fons, Elite Hunter Guide, Colorless Dye, Beetle Coin, dan lainnya."},
+                {"t": "Stamina Recharge", "img": [I("Stamina")], "tag": "Event", "date": "28 Des 2026 – 11 Jan 2027",
+                 "d": "City Stamina dipakai dengan efisiensi 2x di aktivitas Hethereau Hobbies."},
+                {"t": "Circle Bounty (panduan versi 1.6)", "img": [I("combat_68")], "tag": "Event", "date": "23 Des 2026 – 2 Feb 2027",
+                 "d": "Butuh quest utama \"Relax Time\". Elite Hunter Supplies memberi Annulith x680, Solid Dice x4, Fabricated Dice x2, Arc-light Trove II, Fons x950.000, dan lainnya. "
+                      "Honor Hunter Supplies menambah avatar \"Play for Keeps\", frame \"Minor Pieces and Major Pieces\", namecard \"Master Stroke\", Fabricated Dice x5, dan Fons x500.000. "
+                      "Arc-light Trove II memberi pilihan salah satu Arc Fluff of ... atau Fons x2.000.000."},
+                {"t": "Pop Toys Selection", "img": [I("SNv14_Frame_Oversea_002")], "tag": "Top-up web", "date": "23 Des 2026 – 3 Feb 2027",
+                 "d": "Beli total 300 Riftcrystal lewat Top-Up Center di situs resmi untuk frame avatar \"Linked Up\". Tiap 300 Riftcrystal memberi satu kesempatan undian hadiah (maksimal 10 kali). "
+                      "Top-up di Mall dalam game dan Riftcrystal bonus tidak dihitung."},
+                {"t": "Event fase 2", "tag": "Segera", "date": "mulai 13 Jan 2027",
+                 "d": "Menurut siaran showcase: balapan motor Dvorak Super Cup (bisa membonceng penumpang) mulai 13 Jan, dan Teatime Treasure Hunt mulai 21 Jan. Detailnya menyusul di pengumuman fase 2."},
+            ],
+        },
+        {
+            "id": "bug", "title": "Perbaikan Bug", "open": False,
+            "items": [
+                {"t": "Exe", "img": [E("exe")], "tag": "Bug",
+                 "d": "Digital Echo kadang tidak muncul setelah pukulan terakhir Basic Attack: Brute-Force Hacking. Pasif Burst Overclock tidak mengurangi cooldown Redirect Skill saat Digital Echo mengenai boss Swallowtail. Keduanya sudah diperbaiki."},
+                {"t": "Elyms", "img": [E("elyms")], "tag": "Bug", "d": "Kadang memakai Redirect Skill: Counting Electric Sheep berulang kali. Sudah diperbaiki."},
+                {"t": "Daffodill", "img": [E("daffodill")], "tag": "Bug", "d": "Basic Attack setelah Support Skill: Crossed Blades kadang salah memicu serangan menukik. Sudah diperbaiki."},
+                {"t": "Linko", "img": [E("linko")], "tag": "Bug", "d": "Ikon pasif tertinggal di Beyond the Rail. Sudah diperbaiki."},
+                {"t": "Adler", "img": [E("adler")], "tag": "Deskripsi", "d": "Deskripsi pasif Temperance diperjelas. Efeknya tidak berubah."},
+                {"t": "Lain-lain", "tag": "Bug",
+                 "d": "Tampilan aksesori Tiny Friend, progres Rewards Overview event Circle lama, masalah Volley Star, beberapa crash, terjemahan, dukungan controller, dan masalah Character Guide diperbaiki."},
+            ],
+        },
+        {
+            "id": "update", "title": "Maintenance, Kompensasi & Cara Update", "open": False,
+            "items": [
+                {"t": "Maintenance", "img": [K("v16-maintenance")], "tag": "Jadwal", "date": "23 Des 2026",
+                 "d": "05.00 – 10.00 WIB, bisa maju atau mundur tergantung progres. Login tidak tersedia selama maintenance, dan \"Pink Paws Heist\" ditutup sementara sejak 04.30 WIB."},
+                {"t": "Kompensasi", "img": [I("Annulith_x300")], "tag": "Hadiah",
+                 "d": "Annulith x300 untuk maintenance dan Annulith x300 untuk perbaikan bug, dikirim lewat surat dalam game. Berlaku untuk Appraiser yang membuat karakter sebelum 23 Des 2026, 05.00 WIB. Klaim sebelum surat kedaluwarsa."},
+                {"t": "Pengingat", "img": [E("exe")], "tag": "Info",
+                 "d": "Limited Board Exe \"Offline Equations\" berakhir 23 Des 2026, 04.59 WIB. Tukarkan hadiah kosmetiknya di halaman event Readout Perks sebelum itu. "
+                      "Sebagian suara Jepang di adegan Encounter dan Bond Nitsa dengan Appraiser pria masih disempurnakan dan menyusul di update berikutnya."},
+                {"t": "Cara update", "tag": "Panduan",
+                 "d": "PC dan Epic: tutup game, buka launcher lagi, klik Update. Steam: tutup game, mulai ulang Steam, Library > NTE > Update. Android: jalankan game dan ikuti petunjuk. "
+                      "iOS dan Mac: lewat App Store. PlayStation: menu sistem > pilih NTE > OPTIONS > Check for Update."},
+            ],
+        },
+    ],
+}
+
+VERSIONS = [V16, V15]
 
 if __name__ == "__main__":
     out = Path(__file__).resolve().parents[2] / "nte" / "data" / "versions.json"
