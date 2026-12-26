@@ -19,6 +19,8 @@ import sys
 from datetime import date
 from pathlib import Path
 
+import embargo
+
 ROOT = Path(__file__).resolve().parents[2]
 D = ROOT / "nte" / "data"
 SITE = "https://nteid.site"
@@ -38,8 +40,11 @@ def bump():
     print("versi aset:", n)
 
 
+EMB = embargo.active()
+
+
 def j(name):
-    return json.loads((D / name).read_text(encoding="utf-8"))
+    return embargo.scrub(json.loads((D / name).read_text(encoding="utf-8")), EMB)
 
 
 def clip(s, n=155):
@@ -120,6 +125,12 @@ def main():
         (d / "index.html").write_text(render(tpl, route, title, desc), encoding="utf-8", newline="\n")
         urls.append(f"{SITE}/{route}/")
         n += 1
+    if EMB:  # halaman konten yang masih disembunyikan dihapus (dibuat lagi setelah tanggalnya lewat)
+        for r in EMB["routes"]:
+            p = ROOT / r.strip("/")
+            if (p / "index.html").exists():
+                shutil.rmtree(p)
+                print("disembunyikan sampai tanggal rilis:", r)
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sm += [f"  <url><loc>{u}</loc><lastmod>{today}</lastmod></url>" for u in urls]
     sm.append("</urlset>")

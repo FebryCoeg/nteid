@@ -1,0 +1,44 @@
+name: Tampilkan konten setelah tanggal rilis
+
+# Konten leak di nte/data/embargo.json disembunyikan dari situs sampai tanggalnya. Situs (app.js) memunculkannya
+# sendiri begitu tanggalnya lewat; workflow ini menyusulkan halaman statis dan sitemap-nya supaya bisa diindeks Google.
+# Hanya membuat commit bila ada halaman baru yang muncul, jadi hari-hari lain tidak ada perubahan.
+
+on:
+  schedule:
+    - cron: "10 17 * * *" # tiap hari 00.10 WIB
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nte-embargo
+  cancel-in-progress: false
+
+jobs:
+  pages:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Buat ulang halaman statis
+        run: python tools/nte/make_pages.py
+
+      - name: Simpan bila ada halaman yang baru tampil
+        run: |
+          baru=$(git status --porcelain --untracked-files=all -- esper arc | grep '^??' || true)
+          if [ -z "$baru" ]; then
+            echo "Belum ada konten yang tanggal rilisnya lewat."
+            exit 0
+          fi
+          echo "$baru"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- esper arc sitemap.xml robots.txt 404.html
+          git commit -m "chore(nte): tampilkan halaman yang tanggal rilisnya sudah lewat"
+          git push origin HEAD:main

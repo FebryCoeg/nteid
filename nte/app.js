@@ -52,13 +52,17 @@
   const ver = DATA_V ? "?v=" + DATA_V : "";
   let enIndex = null;
   const getEnIndex = () => (enIndex ||= fetch(`${BASE}data/en/index.json${ver}`).then((r) => (r.ok ? r.json() : [])).catch(() => []));
+  // konten leak disembunyikan sampai tanggal di data/embargo.json, lalu tampil sendiri (lihat nte/embargo-logic.js)
+  let embargo = null;
+  const getEmbargo = () => (embargo ||= typeof Embargo === "undefined" ? Promise.resolve(null)
+    : fetch(`${BASE}data/embargo.json${ver}`).then((r) => (r.ok ? r.json() : [])).catch(() => []).then((rules) => Embargo.active(rules)));
   const load = async (name) => {
     const en = typeof LANG !== "undefined" && LANG === "en" && (await getEnIndex()).includes(name);
     const key = (en ? "en/" : "") + name;
-    return (cache[key] ||= fetch(`${BASE}data/${key}.json${ver}`).then((r) => {
+    return (cache[key] ||= Promise.all([fetch(`${BASE}data/${key}.json${ver}`).then((r) => {
       if (!r.ok) throw new Error(r.status);
       return r.json();
-    }));
+    }), getEmbargo()]).then(([d, E]) => (E ? Embargo.scrub(d, E) : d)));
   };
 
   // ---------------- header mobile: sembunyi saat scroll turun, muncul saat scroll naik ----------------
