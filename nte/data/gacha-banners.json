@@ -1,7 +1,59 @@
 {
-  "default": "scarborough-fair",
+  "default": "theory-of-fluidity",
   "note": "Satu banner = satu karakter S-Class featured + satu papan. Pity S-Class, Modified, dan Points Gift dipakai bersama antar papan Limited; bonus skin per papan. Tambah banner baru dengan menambah entri di sini (dan berkas papannya bila susunannya berbeda).",
   "banners": [
+    {
+      "id": "theory-of-fluidity",
+      "name": "Theory of Fluidity",
+      "featuredS": "nitsa",
+      "boardFile": "gacha-board",
+      "boardId": "theory-of-fluidity",
+      "accent": "#6c7dff",
+      "boardConfirmed": false,
+      "skins": {
+        "outfit": {
+          "name": "Indigo Moon",
+          "icon": "img/gacha/tile-outfit.svg",
+          "confirmed": true
+        },
+        "livery": {
+          "name": "Phantom Flame",
+          "icon": "img/gacha/tile-livery.svg",
+          "confirmed": true
+        },
+        "glider": {
+          "name": "Flights of Fancy",
+          "icon": "img/gacha/tile-fashion.svg",
+          "confirmed": true
+        }
+      }
+    },
+    {
+      "id": "the-lifeline",
+      "name": "The Lifeline",
+      "featuredS": "iroi",
+      "boardFile": "gacha-board",
+      "boardId": "the-lifeline",
+      "accent": "#b98cff",
+      "boardConfirmed": false,
+      "skins": {
+        "outfit": {
+          "name": "Archmage",
+          "icon": "img/item/fashion_1075_rpg_level2_avatar.webp",
+          "confirmed": true
+        },
+        "livery": {
+          "name": "Three's Company",
+          "icon": "img/item/fashion_vehicle_1075_v006.webp",
+          "confirmed": true
+        },
+        "glider": {
+          "name": "Sheepcopter",
+          "icon": "img/item/fashion_glide_1075.webp",
+          "confirmed": true
+        }
+      }
+    },
     {
       "id": "scarborough-fair",
       "name": "Scarborough Fair",
