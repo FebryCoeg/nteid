@@ -231,7 +231,12 @@ def build_images():
         except Exception:
             missing.append(out)
             return
-        im = Image.open(io.BytesIO(data))
+        try:  # berkas rusak/bukan gambar di sumber: perlakukan seperti gambar yang tidak ada
+            im = Image.open(io.BytesIO(data))
+        except Exception:
+            print("  gambar tidak terbaca:", real or rel)
+            missing.append(out)
+            return
         im = im.convert("RGBA")
         im.thumbnail((size, size), Image.LANCZOS)
         dst = ROOT / "nte" / out

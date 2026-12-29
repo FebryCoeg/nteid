@@ -855,6 +855,602 @@
   "weeklycloneboss_a05_01_desc": {
    "en": "This fire has burned for centuries. As long as the desire to judge endures, it will keep burning.",
    "id": "Api ini sudah menyala sejak ratusan tahun lalu. Selama hasrat untuk menghakimi tak padam, ia akan terus menyala."
+  },
+  "Dicelimite_Nitsa_name": {
+   "en": "Indeterminate Dice"
+  },
+  "Dicelimite_Nitsa_desc": {
+   "en": "\"A projection, in this moment, of ever-shifting possibility.\"",
+   "id": "\"Proyeksi, pada saat ini, dari kemungkinan yang terus berubah.\""
+  },
+  "Dicelimite_Nitsa_usedesc": {
+   "en": "Only usable on the Limited Board \"Theory of Fluidity\" to obtain items.",
+   "id": "Hanya bisa dipakai di Limited Board \"Theory of Fluidity\" untuk mendapatkan item."
+  },
+  "Dicelimite_Eri_name": {
+   "en": "Marionette Dice"
+  },
+  "Dicelimite_Eri_desc": {
+   "en": "\"Drawn, bound, and tied to the world.\"",
+   "id": "\"Ditarik, diikat, dan terhubung dengan dunia.\""
+  },
+  "Dicelimite_Eri_usedesc": {
+   "en": "Only usable on the Limited Board \"The Paradox of Puppetry\" to obtain items.",
+   "id": "Hanya bisa dipakai di Limited Board \"The Paradox of Puppetry\" untuk mendapatkan item."
+  },
+  "WeaponGacha_Nitsa_name": {
+   "en": "Endgame Key"
+  },
+  "WeaponGacha_Nitsa_desc": {
+   "en": "\"The next move decides the game.\"",
+   "id": "\"Langkah berikutnya menentukan pemenangnya.\""
+  },
+  "WeaponGacha_Nitsa_usedesc": {
+   "en": "Can only be used to participate in the Endgame Special Arc Research Program and claim the current program rewards.",
+   "id": "Hanya bisa dipakai untuk mengikuti Endgame Special Arc Research Program dan mengklaim hadiah program yang sedang berjalan."
+  },
+  "WeaponGacha_Eri_name": {
+   "en": "Floral Tribute Key"
+  },
+  "WeaponGacha_Eri_desc": {
+   "en": "\"Let this unforgettable show end in a shower of flowers.\"",
+   "id": "\"Biarlah pertunjukan tak terlupakan ini ditutup dengan hujan bunga.\""
+  },
+  "WeaponGacha_Eri_usedesc": {
+   "en": "Can only be used to participate in the Floral Tribute Special Arc Research Program and claim the current program rewards.",
+   "id": "Hanya bisa dipakai untuk mengikuti Floral Tribute Special Arc Research Program dan mengklaim hadiah program yang sedang berjalan."
+  },
+  "Figure_Nitsa_01_name": {
+   "en": "Passing Reverie"
+  },
+  "Figure_Nitsa_01_desc": {
+   "en": "Where could that missing puzzle piece be?",
+   "id": "Di mana kira-kira kepingan puzzle yang hilang itu?"
+  },
+  "Figure_eri_02_001_name": {
+   "en": "Ellie - Premiere Edition"
+  },
+  "Figure_eri_02_001_desc": {
+   "en": "A premiere commemorative doll from \"A Thousand Puppets, A Thousand Faces\", released to celebrate Ellie's first time starring on stage herself. True to the role, its embroidery captures an expression rarely seen on the real Ellie's face. Finely made and soft to the touch, it still seems to carry the girl's firm, unshakable will.",
+   "id": "Boneka edisi peringatan pertunjukan perdana \"Seribu Boneka, Seribu Wajah\", dirilis untuk merayakan pertama kalinya Ellie sendiri naik panggung sebagai pemeran utama. Sesuai perannya, sulamannya menampilkan ekspresi yang jarang terlihat di wajah Ellie asli. Dibuat dengan halus dan lembut disentuh, tapi seolah tetap menyimpan tekad kuat sang gadis yang tak tergoyahkan."
+  },
+  "Figure_eri_02_001_usedesc": {
+   "en": "A Thousand Puppets, A Thousand Faces series figurine, a small decoration for your home. Increases Collection when added. Display it at home to increase Comfort.",
+   "id": "Figurin seri Seribu Boneka, Seribu Wajah, hiasan kecil untuk rumah. Menambah Collection saat didapat. Pajang di rumah untuk menambah Comfort."
+  },
+  "Furniture_camping_001_name": {
+   "en": "Simple Campfire"
+  },
+  "Furniture_camping_001_desc": {
+   "en": "Be careful with fire when camping, and put it out before you leave.",
+   "id": "Hati-hati dengan api saat berkemah, dan padamkan sebelum pergi."
+  },
+  "Furniture_camping_001_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "Furniture_camping_002_name": {
+   "en": "Folding Camp Wagon"
+  },
+  "Furniture_camping_002_desc": {
+   "en": "All your camping gear fits inside for easy hauling. People too… probably.",
+   "id": "Semua perlengkapan kemah muat di dalamnya dan mudah diangkut. Orang juga… mungkin."
+  },
+  "Furniture_camping_002_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "Furniture_camping_003_name": {
+   "en": "Folding Table & Chairs"
+  },
+  "Furniture_camping_003_desc": {
+   "en": "A portable table and chair set that packs away easily.",
+   "id": "Set meja dan kursi yang mudah dibawa dan disimpan."
+  },
+  "Furniture_camping_003_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "Furniture_camping_004_name": {
+   "en": "Cooler Box"
+  },
+  "Furniture_camping_004_desc": {
+   "en": "With this, you can enjoy ice-cold drinks even outdoors!",
+   "id": "Dengan ini, kamu bisa menikmati minuman dingin bahkan di alam terbuka!"
+  },
+  "Furniture_camping_004_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "Furniture_camping_005_name": {
+   "en": "Wooden Floor Mat"
+  },
+  "Furniture_camping_005_desc": {
+   "en": "Being close to nature is great, but some neat freaks would rather not get dirt on their clothes.",
+   "id": "Dekat dengan alam memang menyenangkan, tapi orang yang suka bersih lebih memilih bajunya tidak kena tanah."
+  },
+  "Furniture_camping_005_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "Furniture_camping_006_name": {
+   "en": "Small Tent"
+  },
+  "Furniture_camping_006_desc": {
+   "en": "A one-person tent, but squeezing in with friends is fun too.",
+   "id": "Tenda untuk satu orang, tapi berdesakan dengan teman juga seru."
+  },
+  "Furniture_camping_006_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "Furniture_camping_007_name": {
+   "en": "Rustic Table & Chairs"
+  },
+  "Furniture_camping_007_desc": {
+   "en": "A simple camping table and chairs. I'll share half my bench with you.",
+   "id": "Meja dan kursi kemah sederhana. Separuh bangkuku untukmu."
+  },
+  "Furniture_camping_007_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "Furniture_camping_008_name": {
+   "en": "Barbecue Grill"
+  },
+  "Furniture_camping_008_desc": {
+   "en": "What's camping without an outdoor barbecue!",
+   "id": "Berkemah tak lengkap tanpa barbekyu di luar!"
+  },
+  "Furniture_camping_008_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "Furniture_camping_009_name": {
+   "en": "Small Parasol"
+  },
+  "Furniture_camping_009_desc": {
+   "en": "It's a sunshade, but it works in a pinch if it suddenly rains.",
+   "id": "Ini payung peneduh, tapi bisa dipakai darurat kalau tiba-tiba hujan."
+  },
+  "Furniture_camping_009_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "Furniture_camping_010_name": {
+   "en": "Canvas Beach Chair"
+  },
+  "Furniture_camping_010_desc": {
+   "en": "With the sea in your heart, anywhere is the beach.",
+   "id": "Kalau ada laut di hatimu, di mana pun terasa seperti pantai."
+  },
+  "Furniture_camping_010_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "Furniture_camping_011_name": {
+   "en": "Large Parasol"
+  },
+  "Furniture_camping_011_desc": {
+   "en": "A big parasol with room for four. Everything's ready. Let the board game begin!",
+   "id": "Payung besar yang muat untuk empat orang. Semua siap, permainan papan dimulai!"
+  },
+  "Furniture_camping_011_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "Furniture_camping_012_name": {
+   "en": "Leather Beach Chair"
+  },
+  "Furniture_camping_012_desc": {
+   "en": "An incredibly comfy beach chair, big enough to hold a soft dream.",
+   "id": "Kursi pantai yang sangat nyaman, cukup untuk menampung mimpi yang lembut."
+  },
+  "Furniture_camping_012_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "Furniture_camping_013_name": {
+   "en": "Small Square Table"
+  },
+  "Furniture_camping_013_desc": {
+   "en": "999 Nights, start!",
+   "id": "999 Nights, mulai!"
+  },
+  "Furniture_camping_013_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "Furniture_camping_014_name": {
+   "en": "Plastic Chair"
+  },
+  "Furniture_camping_014_desc": {
+   "en": "Please don't stack two identical chairs together.",
+   "id": "Tolong jangan tumpuk dua kursi yang sama."
+  },
+  "Furniture_camping_014_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "Furniture_camping_015_name": {
+   "en": "Camp Signboard"
+  },
+  "Furniture_camping_015_desc": {
+   "en": "\"Camping in progress. Feel free to disturb.\"",
+   "id": "\"Sedang berkemah. Silakan mengganggu.\""
+  },
+  "Furniture_camping_015_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "Furniture_camping_016_name": {
+   "en": "Portable Stove"
+  },
+  "Furniture_camping_016_desc": {
+   "en": "The chef's station is ready. Where's the chef?",
+   "id": "Dapur sang koki sudah siap. Kokinya di mana?"
+  },
+  "Furniture_camping_016_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "Furniture_camping_017_name": {
+   "en": "Vintage Fan"
+  },
+  "Furniture_camping_017_desc": {
+   "en": "The watermelon and popsicles are ready!",
+   "id": "Semangka dan es loli sudah siap!"
+  },
+  "Furniture_camping_017_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "Furniture_camping_018_name": {
+   "en": "Flavored Drinks I"
+  },
+  "Furniture_camping_018_desc": {
+   "en": "Every flavor you could want. Take your pick.",
+   "id": "Semua rasa ada, silakan pilih."
+  },
+  "Furniture_camping_018_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "Furniture_camping_019_name": {
+   "en": "Flavored Drinks II"
+  },
+  "Furniture_camping_019_desc": {
+   "en": "Every flavor you could want. Cheers!",
+   "id": "Semua rasa ada. Bersulang!"
+  },
+  "Furniture_camping_019_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "Furniture_camping_020_name": {
+   "en": "Camp Lights"
+  },
+  "Furniture_camping_020_desc": {
+   "en": "Like the stars have fallen down.",
+   "id": "Seperti bintang-bintang yang jatuh ke bumi."
+  },
+  "Furniture_camping_020_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "Furniture_camping_021_name": {
+   "en": "Sharing-Size Chips"
+  },
+  "Furniture_camping_021_desc": {
+   "en": "Friendship comes from shared chips.",
+   "id": "Persahabatan lahir dari keripik yang dibagi."
+  },
+  "Furniture_camping_021_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "Furniture_camping_022_name": {
+   "en": "Large Display Figure"
+  },
+  "Furniture_camping_022_desc": {
+   "en": "Bringing figures even when you go out? I respect your dedication.",
+   "id": "Bahkan bepergian pun bawa figur? Aku salut dengan dedikasimu."
+  },
+  "Furniture_camping_022_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "Furniture_camping_023_name": {
+   "en": "Camp Night Light"
+  },
+  "Furniture_camping_023_desc": {
+   "en": "A cozy little night light, perfect for ghost stories.",
+   "id": "Lampu tidur kecil yang syahdu, pas untuk cerita seram."
+  },
+  "Furniture_camping_023_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "Furniture_camping_024_name": {
+   "en": "Party Balloons"
+  },
+  "Furniture_camping_024_desc": {
+   "en": "Floating balloons, full of childlike fun.",
+   "id": "Balon yang melayang-layang, penuh keceriaan masa kecil."
+  },
+  "Furniture_camping_024_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "Furniture_camping_025_name": {
+   "en": "Small Fence"
+  },
+  "Furniture_camping_025_desc": {
+   "en": "From now on, this spot has a temporary new owner.",
+   "id": "Mulai sekarang, tempat ini punya pemilik baru untuk sementara."
+  },
+  "Furniture_camping_025_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "Furniture_camping_026_name": {
+   "en": "Medium Fence"
+  },
+  "Furniture_camping_026_desc": {
+   "en": "Fence off a little patch of nature and keep it to yourself for a while.",
+   "id": "Pagari sepetak kecil alam dan miliki diam-diam untuk sesaat."
+  },
+  "Furniture_camping_026_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "Furniture_camping_027_name": {
+   "en": "Family-Size Snacks"
+  },
+  "Furniture_camping_027_desc": {
+   "en": "One for you, one for me, one for you, one for me, one for you, one for… all gone.",
+   "id": "Satu untukmu, satu untukku, satu untukmu, satu untukku, satu untukmu, satu untuk… habis."
+  },
+  "Furniture_camping_027_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "Furniture_camping_028_name": {
+   "en": "Log Table & Chairs"
+  },
+  "Furniture_camping_028_desc": {
+   "en": "Rustic log camping furniture that blends right into nature.",
+   "id": "Meja kursi kemah bergaya kayu gelondong yang menyatu dengan alam."
+  },
+  "Furniture_camping_028_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "Furniture_camping_029_name": {
+   "en": "Sun Shelter"
+  },
+  "Furniture_camping_029_desc": {
+   "en": "Get plenty of sun and you won't grow mushrooms.",
+   "id": "Rajin berjemur biar tidak ditumbuhi jamur."
+  },
+  "Furniture_camping_029_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "Furniture_camping_030_name": {
+   "en": "Camp Canopy"
+  },
+  "Furniture_camping_030_desc": {
+   "en": "Blocks the sun while letting the breeze through.",
+   "id": "Menghalangi matahari sambil tetap membiarkan angin masuk."
+  },
+  "Furniture_camping_030_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "Furniture_camping_031_name": {
+   "en": "Small Projector Screen"
+  },
+  "Furniture_camping_031_desc": {
+   "en": "Summer nights, fireflies, friends. The real show is off the screen.",
+   "id": "Malam musim panas, kunang-kunang, teman-teman. Tontonan paling seru justru di luar layar."
+  },
+  "Furniture_camping_031_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "Furniture_camping_032_name": {
+   "en": "Swing"
+  },
+  "Furniture_camping_032_desc": {
+   "en": "Once, twice, three times… even the sky is coming closer.",
+   "id": "Sekali, dua kali, tiga kali… bahkan langit pun mendekat."
+  },
+  "Furniture_camping_032_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "Furniture_camping_033_name": {
+   "en": "Carp Streamer"
+  },
+  "Furniture_camping_033_desc": {
+   "en": "Today the wind is blowing… this way!",
+   "id": "Hari ini anginnya bertiup… ke arah sini!"
+  },
+  "Furniture_camping_033_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "Furniture_camping_034_name": {
+   "en": "Wooden Partition"
+  },
+  "Furniture_camping_034_desc": {
+   "en": "A partition between us, but it can't block our gaze.",
+   "id": "Ada sekat di antara kita, tapi tak bisa menghalangi pandangan."
+  },
+  "Furniture_camping_034_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "Furniture_camping_035_name": {
+   "en": "Folding Chair"
+  },
+  "Furniture_camping_035_desc": {
+   "en": "Grab it and sit. Quick and easy.",
+   "id": "Ambil lalu duduk. Cepat dan praktis."
+  },
+  "Furniture_camping_035_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "Furniture_camping_036_name": {
+   "en": "Mug"
+  },
+  "Furniture_camping_036_desc": {
+   "en": "How to keep every sip of a big bottle of soda fizzy: share it.",
+   "id": "Cara agar setiap teguk soda botol besar tetap bersoda: bagikan."
+  },
+  "Furniture_camping_036_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "Furniture_camping_037_name": {
+   "en": "Disposable Sauce Dishes"
+  },
+  "Furniture_camping_037_desc": {
+   "en": "Add any seasoning you like!",
+   "id": "Tambahkan bumbu apa saja!"
+  },
+  "Furniture_camping_037_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "Furniture_camping_038_name": {
+   "en": "Tissue Box"
+  },
+  "Furniture_camping_038_desc": {
+   "en": "Maybe the tissue sticking out is the last one?",
+   "id": "Jangan-jangan tisu yang menyembul itu yang terakhir?"
+  },
+  "Furniture_camping_038_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "Furniture_camping_039_name": {
+   "en": "Air Mattress"
+  },
+  "Furniture_camping_039_desc": {
+   "en": "Not as comfy as a real bed, but a great choice for camping.",
+   "id": "Tidak senyaman kasur biasa, tapi pilihan bagus untuk berkemah."
+  },
+  "Furniture_camping_039_uesdesc": {
+   "en": "Can be placed while camping.",
+   "id": "Bisa dipasang saat berkemah."
+  },
+  "BusinessCard_1078_Q_name": {
+   "en": "What Makes Me Me"
+  },
+  "BusinessCard_1078_Q_des": {
+   "en": "A snapshot of Nitsa. Even if her sense of self is as malleable as her ability, how she chooses to face the world is ultimately up to her.",
+   "id": "Potret Nitsa. Meski jati dirinya selentur kemampuannya, bagaimana ia memilih menghadapi dunia tetap ia sendiri yang menentukan."
+  },
+  "BusinessCard_1078_Q_use": {
+   "en": "Namecard: What Makes Me Me",
+   "id": "Namecard: What Makes Me Me"
+  },
+  "BusinessCard_1044_Q_name": {
+   "en": "Sugar-Free Moment"
+  },
+  "BusinessCard_1044_Q_des": {
+   "en": "A snapshot of Ellie. The bitterness lingers on the tongue, but the aroma slowly blooms in the aftertaste. On busy days, treat yourself to a cup of coffee now and then.",
+   "id": "Potret Ellie. Rasa pahit tertinggal di lidah, tapi aromanya perlahan muncul di ujung rasa. Di hari-hari sibuk, sesekali hadiahi dirimu secangkir kopi."
+  },
+  "BusinessCard_1044_Q_use": {
+   "en": "Namecard: Sugar-Free Moment",
+   "id": "Namecard: Sugar-Free Moment"
+  },
+  "weeklycloneboss_selectbox_04_name": {
+   "en": "Anomaly Pilgrimage Material Selection Box III"
+  },
+  "weeklycloneboss_selectbox_04_usedesc": {
+   "en": "Grants one from the following: Good Boy Stamp, Dress Sleeves of Vanity, Eternal Memory, Hollowflower Seeds or Unquenched Ember.",
+   "id": "Memberikan salah satu dari berikut: Good Boy Stamp, Dress Sleeves of Vanity, Eternal Memory, Hollowflower Seeds atau Unquenched Ember."
+  },
+  "Music_Album_ep_yntp_5_name": {
+   "en": "On Your Wavelength"
+  },
+  "Music_Album_ep_yntp_5_desc": {
+   "en": "Listen. Right now, our hearts beat as one.",
+   "id": "Dengar, saat ini detak jantung kita seirama."
+  },
+  "fork_choosebox_nitsa_name": {
+   "en": "S-Class Arc Random Box (Endgame Special)"
+  },
+  "fork_choosebox_nitsa_des": {
+   "en": "Grants 1 S-Class Arc: e8=Q# (25%); Reality Refuge, Youthful Fantasy, Good Boy's Grand Adventure, Camellia Society, or Raging Flames (15% each).",
+   "id": "Memberikan 1 Arc S-Class: e8=Q# (25%); Reality Refuge, Youthful Fantasy, Good Boy's Grand Adventure, Camellia Society, atau Raging Flames (masing-masing 15%)."
+  },
+  "fork_choosebox_eri_name": {
+   "en": "S-Class Arc Random Box (Floral Tribute Special)"
+  },
+  "fork_choosebox_eri_des": {
+   "en": "Grants 1 S-Class Arc: Flower Box Theater (25%); Reality Refuge, Youthful Fantasy, Good Boy's Grand Adventure, Camellia Society, or Raging Flames (15% each).",
+   "id": "Memberikan 1 Arc S-Class: Flower Box Theater (25%); Reality Refuge, Youthful Fantasy, Good Boy's Grand Adventure, Camellia Society, atau Raging Flames (masing-masing 15%)."
+  },
+  "Frame_MangHe_006_name": {
+   "en": "Dreamy Journey"
+  },
+  "Frame_MangHe_006_des": {
+   "en": "Wandering through a bustling world.",
+   "id": "Berkelana di dunia yang ramai."
+  },
+  "Frame_MangHe_006_use": {
+   "en": "Frame: Dreamy Journey",
+   "id": "Bingkai: Dreamy Journey"
+  },
+  "BussinessCard_MangHe_006_name": {
+   "en": "Leisurely Trip"
+  },
+  "BussinessCard_MangHe_006_desc": {
+   "en": "Go wherever you want.",
+   "id": "Pergi ke mana pun kamu mau."
+  },
+  "BussinessCard_MangHe_006_use": {
+   "en": "Namecard: Leisurely Trip",
+   "id": "Namecard: Leisurely Trip"
+  },
+  "flashcard_name": {
+   "en": "Burn Card"
+  },
+  "flashcard_desc": {
+   "en": "That one didn't count. I want a redo!",
+   "id": "Yang tadi tidak dihitung. Aku mau ulang!"
+  },
+  "flashcard_usedesc": {
+   "en": "Material used to burn Skyscreen props.",
+   "id": "Bahan untuk membakar properti Skyscreen."
+  },
+  "Birthday_cake_2027_name": {
+   "en": "A Cake from Pukaland"
+  },
+  "Birthday_cake_2027_des": {
+   "en": "The anniversary fireworks are ready, and the dressed-up Pukapups are waiting at the door. Who says amusement parks are just for kids? Even grown-ups, even when life feels plain and dull, have the right to be the hero of a fairy tale. And today, you are the one and only hero.",
+   "id": "Kembang api peringatan sudah siap, dan para Pukapup yang berdandan rapi menunggu di depan pintu. Siapa bilang taman bermain cuma untuk anak-anak? Meski sudah dewasa, meski hari-hari terasa biasa dan membosankan, kita tetap berhak menjadi tokoh utama dalam dongeng. Dan hari ini, kamulah satu-satunya tokoh utama."
+  },
+  "Birthday_cake_2027_usedesc": {
+   "en": "For celebrating a special day.",
+   "id": "Untuk merayakan hari yang istimewa."
+  },
+  "bag_Furniture_camping_name": {
+   "en": "Camping Furniture Set"
+  },
+  "bag_Furniture_camping_desc": {
+   "en": "A furniture set for use while camping.",
+   "id": "Set furnitur untuk dipakai saat berkemah."
+  },
+  "bag_Furniture_camping_usedesc": {
+   "en": "Contains: Swing ×1, Small Projector Screen ×1, Carp Streamer ×1, Sun Shelter ×1, Air Mattress ×1, Camp Canopy ×1, Rustic Table & Chairs ×1, Portable Stove ×1, Barbecue Grill ×1, Canvas Beach Chair ×2, Small Parasol ×1, Large Display Figure ×1, Simple Campfire ×1, Folding Camp Wagon ×1, Camp Night Light ×1, Small Square Table ×1, Camp Signboard ×1, Wooden Partition ×3, Party Balloons ×1, Cooler Box ×1, Folding Chair ×2, Flavored Drinks I ×2, Flavored Drinks II ×2, Family-Size Snacks ×3, Small Fence ×4.",
+   "id": "Berisi: Swing ×1, Small Projector Screen ×1, Carp Streamer ×1, Sun Shelter ×1, Air Mattress ×1, Camp Canopy ×1, Rustic Table & Chairs ×1, Portable Stove ×1, Barbecue Grill ×1, Canvas Beach Chair ×2, Small Parasol ×1, Large Display Figure ×1, Simple Campfire ×1, Folding Camp Wagon ×1, Camp Night Light ×1, Small Square Table ×1, Camp Signboard ×1, Wooden Partition ×3, Party Balloons ×1, Cooler Box ×1, Folding Chair ×2, Flavored Drinks I ×2, Flavored Drinks II ×2, Family-Size Snacks ×3, Small Fence ×4."
   }
  },
  "ST_VehicleData": {
@@ -877,6 +1473,1265 @@
  "ST_Clone": {
   "WeeklyClone_Name_39": {
    "en": "Inquisitor"
+  }
+ },
+ "ST_MainDialogue_PUKA": {
+  "SumUp_q112000": {
+   "en": "After the \"Invalid Number\" incident, Exe and Elyms returned and ETD-6 was back in working order. Nitsa, however, never quite recovered, and kept avoiding the lieutenant she once looked up to. Elyms guessed that Nitsa had been looking into the \"Invalid Number\" case on her own and had reached conclusions that unsettled her. To help, Elyms gave Nitsa a lighter assignment, investigating rumors about Pukaland, and asked you to go with her. Her real request was something else: as someone outside the Bureau who had seen everything, you were the one who should tell Nitsa the truth about the \"Imaginary Old Friend\". Exe added his own warning: be careful not to upset Nitsa, or her ability might spiral out of control again. You accepted, on the condition that the two of them take responsibility for whatever came next.\n\nAt Pukaland, Nitsa was relieved to find that the Anomaly Hunter sent to help her was you. She explained the rumors you were there to check, the \"Seven Wonders of Pukaland\", including missing visitors and people whose personalities changed after a visit. You suggested investigating like ordinary visitors and trying the rides. Nitsa saw that you were looking after her feelings, apologized a little, and admitted she wanted to ask you something personal once the job was done. You checked attraction after attraction, ran into Linko along the way, but found nothing that pointed to the rumors.\n\nIn the maze, you finally came across a malfunctioning puppet. On it was a \"bookmark\" carrying an Anomalous aura, apparently what let it move. Just then, Pukaland's idol Ellie and her puppet dance partner, Asahi Inori, arrived looking for the lost puppet. They told you the Puka Group controlled an Anomalous book. Every mascot and performing puppet in the park moved thanks to its bookmarks, and Ellie's big show that night, \"A Thousand Puppets, A Thousand Faces\", depended on it too. Since nobody knew how it actually worked, Nitsa asked for the show to be called off for safety. Ellie was willing to compromise, but cancelling at the last minute would cause plenty of trouble. Asahi Inori fiercely objected. She held out her own bookmark and said you could destroy it and she would not resist, but Her Highness Ellie's show must not be stopped. Ellie would not let her do it. With the talks at a standstill, you agreed that they would go back and check every puppet and mascot in the show, while you stayed to watch and step in if anything went wrong.\n\nLater, you, Nitsa, and Linko watched Ellie's float parade, until an Anomalous incident broke out mid-show. You and the crowd were pulled into an Anomalous Realm, a twisted mirror of Pukaland where every attraction had become a mad torture device. While rescuing trapped visitors, you and Nitsa found twisted reflections of many of them. The bookmarks those reflections carried were the key to getting the real people out, so the two of you went from attraction to attraction, defeating the reflections to free everyone still trapped.\n\nAlong the way you found Ellie surrounded. Just as shaken by what had happened, she offered to help you rescue the citizens and put an end to it all. In the haunted house you met Linko, who had somehow teamed up with her own reflection, and together they had saved a group of people. A child had fled in panic into the \"Hedge Secret Garden\", so you all went after them, but the maze entrance was covered by a jigsaw puzzle that formed a second, overlapping Anomalous Realm. You went in anyway to save the child.\n\nThe maze read each person's memories and built a matching world. Ellie relived why she became a puppeteer, the pressure of stepping onto the stage to meet everyone's expectations, and the loneliness of not always being able to. Then \"Asahi Inori\" suddenly appeared, asked about the choices Ellie had made in life, and promised to create a future where Ellie would be safe from every storm. Ellie left the puzzle realm confused. Your own sense for Anomalies got you easily through a maze disguised as \"Anomaly Zero\", and you rescued the lost child. Outside, you met Linko and Ellie again, but Nitsa had not come out. Linko said her signal had become unstable. Realizing that a realm built on memories was dangerous for Nitsa, you went back into her maze to save her.\n\nIn the maze, Nitsa slowly remembered her school days, and what she saw made her believe she had killed her friend Roxy when her ability first awakened. You reached her in time and patiently told her what really happened. Exe and Elyms had noticed and stepped in. Elyms used her power as the \"Imaginary Old Friend\" to blur and replace Roxy in Nitsa's memory, which stopped Nitsa's ability from running wild and prevented a tragedy. Roxy was never hurt. The price was that Nitsa kept seeing the \"Imaginary Old Friend\" as her old friend, to the point of following her into ETD. You told Nitsa everything you knew about the \"Imaginary Old Friend\", calmed her fragile mind, and, as a senior she could rely on, helped her get back on her feet. You walked out of the maze together.\n\nWhen everyone regrouped, Linko's reflection told you that the \"Tyrant\" ruling this mad park was Asahi Inori, transformed by the \"Fables\", and that she was about to stage an execution in the castle for everyone who had disrespected Ellie. To stop her, you rode the roller coaster to the castle, interrupted the execution on stage, and fought her. The \"Fables\" controlled and empowered Asahi Inori, but in the end she could not stand against your combined strength.\n\nIn the final moment, Ellie's voice freed Asahi Inori from the \"Fables\" for a little while, and she remembered, and made once more, the wish that was truly hers. The \"Fables\" was neutralized the instant Ellie touched it, and before her life faded completely, Asahi Inori apologized to Ellie.\n\nThe \"Fables\" realm collapsed with no visitors hurt. Ellie apologized to the public, postponed the show, thanked you, and promised to cooperate with the Bureau's investigation into the Puka Group and Asahi Inori. Nitsa told you how grateful she was, and how much she admired you, for telling her the truth and getting her out. At your suggestion, Nitsa met with Elyms and they talked everything through, finding first answers about the past and the way forward. Elyms even put Nitsa in touch with the real Roxy. When Nitsa apologized, Roxy brushed her off and claimed not to know her at all. You and Elyms were surprised at how much she had changed, but Nitsa wept tears of release. The weight finally lifted, and the worry and guilt she had carried for so long were gone.\n\nTonight is a peaceful night, and tomorrow a bright future awaits you.",
+   "id": "Setelah insiden \"Invalid Number\", Exe dan Elyms kembali dan ETD-6 berjalan normal lagi. Namun Nitsa tak kunjung pulih dan terus menghindari wakil kapten yang dulu ia kagumi. Elyms menduga Nitsa diam-diam menyelidiki kasus \"Invalid Number\" dan sampai pada kesimpulan yang membuatnya gelisah. Untuk membantunya, Elyms memberi Nitsa tugas yang lebih ringan, yaitu menyelidiki rumor seputar Pukaland, dan memintamu menemaninya. Permintaan Elyms yang sebenarnya lain lagi: sebagai orang luar Biro yang menyaksikan semuanya, kamulah yang harus menyampaikan kebenaran tentang \"Imaginary Old Friend\" kepada Nitsa. Exe ikut menambahkan peringatan: jangan sampai Nitsa terguncang, atau kemampuannya bisa lepas kendali lagi. Kamu menerima tugas itu, dengan syarat mereka berdua ikut bertanggung jawab atas apa pun yang terjadi setelahnya.\n\nDi Pukaland, Nitsa lega karena Anomaly Hunter yang datang membantunya ternyata kamu. Ia menjelaskan rumor yang harus diselidiki, \"Tujuh Keajaiban Pukaland\", termasuk pengunjung yang hilang dan orang yang wataknya berubah setelah berkunjung. Kamu mengusulkan menyelidikinya sambil berlagak jadi pengunjung dan mencoba wahana. Nitsa sadar kamu sedang menjaga perasaannya, sedikit meminta maaf, lalu terus terang bilang ingin menanyakan sesuatu yang pribadi setelah tugas selesai. Kalian memeriksa satu per satu wahana, sempat bertemu Linko, tapi tidak menemukan petunjuk soal rumor itu.\n\nDi labirin, akhirnya kalian menemukan sebuah boneka yang rusak. Padanya ada sebuah \"pembatas buku\" yang memancarkan aura Anomali, tampaknya itulah yang membuatnya bisa bergerak. Tepat saat itu, idola Pukaland, Ellie, bersama pasangan boneka penarinya, Asahi Inori, datang mencari boneka yang hilang itu. Dari mereka kalian tahu Puka Group menguasai sebuah buku Anomali. Semua maskot dan boneka pertunjukan di taman bergerak berkat pembatas bukunya, termasuk pertunjukan besar Ellie malam itu, \"Seribu Boneka, Seribu Wajah\". Karena cara kerjanya tidak diketahui, Nitsa meminta pertunjukan dibatalkan demi keamanan. Ellie bersedia mengalah, tapi pembatalan mendadak akan menimbulkan banyak masalah. Asahi Inori menolak keras. Ia menyodorkan pembatas bukunya sendiri dan bilang kalian boleh menghancurkannya tanpa perlawanan, asalkan pertunjukan Yang Mulia Ellie tidak dihentikan. Ellie tidak mengizinkannya. Karena buntu, kalian sepakat mereka kembali memeriksa semua boneka dan maskot yang tampil, sementara kalian ikut mengawasi dan siap turun tangan bila ada masalah.\n\nSetelah itu, kamu, Nitsa, dan Linko menonton parade kereta hias Ellie, sampai sebuah insiden Anomali terjadi di tengah pertunjukan. Kamu dan para pengunjung tersedot ke Anomalous Realm, cerminan Pukaland yang terpelintir, tempat semua wahana berubah menjadi alat penyiksa yang gila. Saat menyelamatkan pengunjung yang terjebak, kamu dan Nitsa menemukan banyak bayangan cermin pengunjung yang terpelintir. Pembatas buku yang mereka bawa adalah kunci agar orang aslinya bisa keluar, jadi kalian berdua mendatangi wahana satu per satu, mengalahkan bayangan itu untuk membebaskan pengunjung lain.\n\nDi tengah jalan, kalian menemukan Ellie yang sedang terkepung. Sama terkejutnya, ia menawarkan diri ikut menyelamatkan warga dan mengakhiri semua ini. Di rumah hantu, kalian bertemu Linko yang entah bagaimana bekerja sama dengan bayangan cerminnya sendiri, dan mereka sudah menyelamatkan sekelompok orang. Seorang anak lari panik ke \"Taman Rahasia Pagar Bunga\", jadi kalian menyusulnya, tapi pintu labirinnya tertutup kepingan puzzle yang membentuk Anomalous Realm kedua yang bertumpuk. Kalian tetap masuk demi menyelamatkan anak itu.\n\nLabirin itu membaca ingatan setiap orang dan membangun dunia yang sesuai. Ellie mengenang alasannya menjadi dalang boneka, tekanan saat naik ke panggung untuk memenuhi harapan semua orang, serta kesepian ketika tenaganya tak lagi cukup. Lalu \"Asahi Inori\" tiba-tiba muncul, menanyakan pilihan hidup Ellie, dan berjanji menciptakan masa depan yang melindungi Ellie dari segala badai. Ellie keluar dari dunia puzzle itu dengan bingung. Kamu sendiri, berkat kepekaanmu pada Anomali, dengan mudah lolos dari labirin yang menyamar sebagai \"Anomaly Zero\" dan menyelamatkan anak yang tersesat. Di luar, kamu bertemu lagi dengan Linko dan Ellie, tapi Nitsa belum juga keluar. Linko bilang sinyalnya menjadi tidak stabil. Sadar bahwa dunia yang dibangun dari ingatan itu berbahaya bagi Nitsa, kamu kembali masuk ke labirinnya untuk menyelamatkannya.\n\nDi labirin, Nitsa perlahan teringat masa sekolahnya, dan apa yang ia lihat membuatnya mengira dirinya telah membunuh temannya, Roxy, saat kemampuannya pertama kali bangkit. Kamu tiba tepat waktu dan dengan sabar menjelaskan kejadian sebenarnya. Exe dan Elyms waktu itu menyadarinya dan turun tangan. Elyms memakai kekuatannya sebagai \"Imaginary Old Friend\" untuk mengaburkan dan menggantikan sosok Roxy dalam ingatan Nitsa, sehingga kemampuan Nitsa berhenti mengamuk dan tragedi pun tercegah. Roxy sama sekali tidak terluka. Harganya, Nitsa terus menganggap \"Imaginary Old Friend\" sebagai sahabat lamanya, sampai-sampai mengikutinya masuk ETD. Kamu menceritakan semua yang kamu tahu tentang \"Imaginary Old Friend\", menenangkan batin Nitsa yang rapuh, dan sebagai senior yang bisa diandalkan, membantunya bangkit lagi. Kalian keluar dari labirin bersama.\n\nSaat semua berkumpul lagi, bayangan cermin Linko memberi tahu bahwa \"Tiran\" yang menguasai taman gila ini adalah Asahi Inori yang telah diubah oleh \"Fables\", dan ia akan menggelar eksekusi di kastel untuk semua orang yang tidak menghormati Ellie. Untuk menghentikannya, kalian naik roller coaster ke kastel, menggagalkan eksekusi di atas panggung, dan bertarung melawannya. \"Fables\" mengendalikan dan memperkuat Asahi Inori, tapi pada akhirnya ia tak sanggup melawan kekuatan kalian bersama.\n\nDi saat terakhir, panggilan Ellie membebaskan Asahi Inori dari kendali \"Fables\" sejenak, dan ia teringat lalu kembali mengucapkan keinginannya yang sejati. \"Fables\" lenyap begitu disentuh Ellie, dan sebelum hidupnya benar-benar padam, Asahi Inori meminta maaf kepada Ellie.\n\nAnomalous Realm \"Fables\" runtuh tanpa ada pengunjung yang terluka. Ellie meminta maaf kepada publik, menunda pertunjukan, berterima kasih kepadamu, dan berjanji bekerja sama dengan penyelidikan Biro terhadap Puka Group dan Asahi Inori. Nitsa mengungkapkan rasa terima kasih dan kekagumannya kepadamu karena sudah memberitahunya kebenaran dan menyelamatkannya. Atas saranmu, Nitsa bertemu Elyms dan mereka membicarakan semuanya, menemukan jawaban awal soal masa lalu dan arah ke depan. Elyms bahkan menghubungkan Nitsa dengan Roxy yang asli. Saat Nitsa meminta maaf, Roxy menepisnya begitu saja dan bahkan mengaku tidak mengenalnya. Kamu dan Elyms heran melihat betapa ia sudah berubah, tapi Nitsa justru menangis lega. Beban di hatinya akhirnya terangkat, dan rasa cemas serta bersalah yang ia pendam selama ini pun lepas.\n\nMalam ini malam yang damai, dan esok masa depan yang cerah menantimu."
+  }
+ },
+ "ST_Ui": {
+  "1078_LotteryShow_Nitsa": {
+   "en": "Nitsa (1.8700%)"
+  },
+  "1044_LotteryShow_Eri": {
+   "en": "Ellie (1.8700%)"
+  }
+ },
+ "ST_PlayerInfoThreepieceSet": {
+  "Universal_frame_bilibili_Name": {
+   "en": "Fully Charged"
+  },
+  "Universal_frame_bilibili_Desc": {
+   "en": "Roam the streets of Hethereau with the little TV!",
+   "id": "Jelajahi jalanan Hethereau bersama si TV kecil!"
+  },
+  "Universal_frame_bilibili_UseDesc": {
+   "en": "Frame: Fully Charged",
+   "id": "Bingkai: Fully Charged"
+  },
+  "Universal_frame_taptap_Name": {
+   "en": "Discover the Future"
+  },
+  "Universal_frame_taptap_Desc": {
+   "en": "Ta-da~ Today's news delivery has arrived. Please check it.",
+   "id": "Ta-da~ Kiriman kabar hari ini sudah tiba, silakan dicek."
+  },
+  "Universal_frame_taptap_UseDesc": {
+   "en": "Frame: Discover the Future",
+   "id": "Bingkai: Discover the Future"
+  },
+  "Universal_frame_goodgame_Name": {
+   "en": "Popcorn Hunter"
+  },
+  "Universal_frame_goodgame_Desc": {
+   "en": "Care for a bucket of new-flavor popcorn?",
+   "id": "Mau seember popcorn rasa baru?"
+  },
+  "Universal_frame_goodgame_UseDesc": {
+   "en": "Frame: Popcorn Hunter",
+   "id": "Bingkai: Popcorn Hunter"
+  },
+  "Universal_frame_huawei_Name": {
+   "en": "Galaxy"
+  },
+  "Universal_frame_huawei_Desc": {
+   "en": "The galaxy shines bright as a thousand sails set off.",
+   "id": "Galaksi bersinar terang saat seribu layar berangkat."
+  },
+  "Universal_frame_huawei_UseDesc": {
+   "en": "Frame: Galaxy",
+   "id": "Bingkai: Galaxy"
+  },
+  "Combat_Avatar_02_Name": {
+   "en": "Wriggly"
+  },
+  "Combat_Avatar_02_Desc": {
+   "en": "A soft, harmless creature whose belly is so round its legs can't reach the ground… You just verbally attacked a Wriggly.",
+   "id": "Makhluk lembut tak berbahaya yang perutnya begitu bulat sampai kakinya tak menyentuh tanah… Kamu baru saja menyerang Wriggly dengan kata-kata."
+  },
+  "Combat_Avatar_02_UseDesc": {
+   "en": "Avatar: Wriggly",
+   "id": "Avatar: Wriggly"
+  },
+  "Combat_Avatar_04_Name": {
+   "en": "Woolie"
+  },
+  "Combat_Avatar_04_Desc": {
+   "en": "\"Want a taste of Woolie?\"",
+   "id": "\"Mau mencicipi rasa Woolie?\""
+  },
+  "Combat_Avatar_04_UseDesc": {
+   "en": "Avatar: Woolie",
+   "id": "Avatar: Woolie"
+  },
+  "Combat_Avatar_05_Name": {
+   "en": "Truly Zhen"
+  },
+  "Combat_Avatar_05_Desc": {
+   "en": "Hey, hey, why aren't you bowing to Count Little Zhen?",
+   "id": "Hei, hei, kenapa belum memberi hormat kepada Count Little Zhen?"
+  },
+  "Combat_Avatar_05_UseDesc": {
+   "en": "Avatar: Truly Zhen",
+   "id": "Avatar: Truly Zhen"
+  },
+  "Combat_Frame_02_Name": {
+   "en": "No Way Back"
+  },
+  "Combat_Frame_02_Desc": {
+   "en": "How does a ship without a rudder reach the shore?",
+   "id": "Bagaimana kapal tanpa kemudi bisa berlabuh?"
+  },
+  "Combat_Frame_02_UseDesc": {
+   "en": "Frame: No Way Back",
+   "id": "Bingkai: No Way Back"
+  },
+  "Combat_Frame_04_Name": {
+   "en": "Cycle X Begins"
+  },
+  "Combat_Frame_04_Desc": {
+   "en": "\"This time, what will you choose?\"",
+   "id": "\"Kali ini, apa pilihanmu?\""
+  },
+  "Combat_Frame_04_UseDesc": {
+   "en": "Frame: Cycle X Begins",
+   "id": "Bingkai: Cycle X Begins"
+  },
+  "Combat_Frame_05_Name": {
+   "en": "Bountiful Harvest"
+  },
+  "Combat_Frame_05_Desc": {
+   "en": "\"Beautiful, pitiful little petals, come into Mother's garden. Here there is no pain, no sorrow… no future.\"",
+   "id": "\"Kelopak kecil yang cantik dan malang, masuklah ke taman Ibu. Di sini tak ada sakit, tak ada duka… tak ada masa depan.\""
+  },
+  "Combat_Frame_05_UseDesc": {
+   "en": "Frame: Bountiful Harvest",
+   "id": "Bingkai: Bountiful Harvest"
+  },
+  "Combat_BussinessCard_02_Name": {
+   "en": "A Page from a Picture Book"
+  },
+  "Combat_BussinessCard_02_Desc": {
+   "en": "Once upon a time, in the forest, there lived a little girl who loved to wear a red coat, so everyone called her \"Requiem\".",
+   "id": "Dahulu kala, di hutan, ada seorang gadis kecil yang suka memakai mantel merah, jadi semua orang memanggilnya \"Requiem\"."
+  },
+  "Combat_BussinessCard_02_UseDesc": {
+   "en": "Namecard: A Page from a Picture Book",
+   "id": "Namecard: A Page from a Picture Book"
+  },
+  "Combat_BussinessCard_04_Name": {
+   "en": "Summer in Progress"
+  },
+  "Combat_BussinessCard_04_UseDesc": {
+   "en": "Namecard: Summer in Progress",
+   "id": "Namecard: Summer in Progress"
+  },
+  "Combat_BussinessCard_05_Name": {
+   "en": "Splash Battle"
+  },
+  "Combat_BussinessCard_05_Desc": {
+   "en": "Sun! Sand! Waves! And the most, most, most, most important friends!",
+   "id": "Matahari! Pasir! Ombak! Dan teman-teman yang paling, paling, paling, paling penting!"
+  },
+  "Combat_BussinessCard_05_UseDesc": {
+   "en": "Namecard: Splash Battle",
+   "id": "Namecard: Splash Battle"
+  },
+  "TitleSystem_Name_001": {
+   "en": "Gilded Solitude"
+  },
+  "TitleSystem_Desc_001": {
+   "en": "Gold bubbles in your glass, and the city lies at your feet.",
+   "id": "Emas berbuih di gelasmu, dan kota terhampar di bawah kakimu."
+  },
+  "TitleSystem_UseDesc_001": {
+   "en": "Title: Gilded Solitude",
+   "id": "Gelar: Gilded Solitude"
+  },
+  "TitleSystem_Name_002": {
+   "en": "Palmful of Gold Dust"
+  },
+  "TitleSystem_Desc_002": {
+   "en": "Gold dust falls with the applause, piling into mountains.",
+   "id": "Debu emas berjatuhan bersama tepuk tangan, menumpuk menjadi gunung."
+  },
+  "TitleSystem_UseDesc_002": {
+   "en": "Title: Palmful of Gold Dust",
+   "id": "Gelar: Palmful of Gold Dust"
+  },
+  "TitleSystem_Name_003": {
+   "en": "Golden Paw"
+  },
+  "TitleSystem_Desc_003": {
+   "en": "Business opportunities are just a point of the paw away.",
+   "id": "Peluang bisnis cuma sejauh satu tunjukan cakar."
+  },
+  "TitleSystem_UseDesc_003": {
+   "en": "Title: Golden Paw",
+   "id": "Gelar: Golden Paw"
+  },
+  "TitleSystem_Name_004": {
+   "en": "Pink Paw Gold Rush"
+  },
+  "TitleSystem_Desc_004": {
+   "en": "On the road to gold, latecomers can still come out on top.",
+   "id": "Di jalan menuju emas, yang datang belakangan pun bisa unggul."
+  },
+  "TitleSystem_UseDesc_004": {
+   "en": "Title: Pink Paw Gold Rush",
+   "id": "Gelar: Pink Paw Gold Rush"
+  },
+  "TitleSystem_Name_005": {
+   "en": "Rising Pink-Gold Star"
+  },
+  "TitleSystem_Desc_005": {
+   "en": "A rising star, one that is bound to shine.",
+   "id": "Bintang yang sedang naik, yang pasti akan bersinar."
+  },
+  "TitleSystem_UseDesc_005": {
+   "en": "Title: Rising Pink-Gold Star",
+   "id": "Gelar: Rising Pink-Gold Star"
+  },
+  "Title_PrisonFight_001": {
+   "en": "King of Fighters"
+  },
+  "Title_PrisonFight_001_desc": {
+   "en": "In the ring, I am the rule.",
+   "id": "Di atas ring, akulah aturannya."
+  },
+  "Title_PrisonFight_001_usedesc": {
+   "en": "Title: King of Fighters",
+   "id": "Gelar: King of Fighters"
+  },
+  "Frame_SNv10_Apple_Name": {
+   "en": "Engraved Insight"
+  },
+  "Frame_SNv10_Apple_Desc": {
+   "en": "An appraiser's life, starting from zero.",
+   "id": "Kehidupan seorang penilai barang, mulai dari nol."
+  },
+  "Frame_SNv10_Apple_UseDesc": {
+   "en": "Frame: Engraved Insight",
+   "id": "Bingkai: Engraved Insight"
+  },
+  "Frame_SNv10_Oversea_GS25_Name": {
+   "en": "Good Life"
+  },
+  "Frame_SNv10_Oversea_GS25_Desc": {
+   "en": "Convenience starts right at hand.",
+   "id": "Kemudahan dimulai dari genggaman."
+  },
+  "Frame_SNv10_Oversea_GS25_UseDesc": {
+   "en": "Frame: Good Life",
+   "id": "Bingkai: Good Life"
+  },
+  "Frame_SNv10_Oversea_CC01_Name": {
+   "en": "Little Dreams"
+  },
+  "Frame_SNv10_Oversea_CC01_Desc": {
+   "en": "Creating, never stopping.",
+   "id": "Berkarya tanpa henti."
+  },
+  "Frame_SNv10_Oversea_CC01_UseDesc": {
+   "en": "Frame: Little Dreams",
+   "id": "Bingkai: Little Dreams"
+  },
+  "Avatar_SNv10_Oversea_CC02_Name": {
+   "en": "The First Generation's Favor"
+  },
+  "Avatar_SNv10_Oversea_CC02_Desc": {
+   "en": "\"Every promising sprout goes to the Collins family!\"",
+   "id": "\"Semua bibit unggul masuk keluarga Collins!\""
+  },
+  "Avatar_SNv10_Oversea_CC02_UseDesc": {
+   "en": "Avatar: The First Generation's Favor",
+   "id": "Avatar: The First Generation's Favor"
+  },
+  "Avatar_SNv10_Oversea_CC03_Name": {
+   "en": "Receiving Signal"
+  },
+  "Avatar_SNv10_Oversea_CC03_Desc": {
+   "en": "\"Can I watch Heart Hunter Riders on Taygedo?\"",
+   "id": "\"Bisa nonton Heart Hunter Riders pakai Taygedo?\""
+  },
+  "Avatar_SNv10_Oversea_CC03_UseDesc": {
+   "en": "Avatar: Receiving Signal",
+   "id": "Avatar: Receiving Signal"
+  },
+  "Frame_SNv10_Oversea_nico_Name": {
+   "en": "Another One?"
+  },
+  "Frame_SNv10_Oversea_nico_Desc": {
+   "en": "Bring every fantasy to life on the ground!",
+   "id": "Wujudkan semua fantasi di dunia nyata!"
+  },
+  "Frame_SNv10_Oversea_nico_UseDesc": {
+   "en": "Frame: Another One?",
+   "id": "Bingkai: Another One?"
+  },
+  "Avatar_Bagel_001_Name": {
+   "en": "Pistachio"
+  },
+  "Avatar_Bagel_001_Desc": {
+   "en": "It'd be great if Bagel made you happy today.",
+   "id": "Senang sekali kalau Bagel bisa membuatmu bahagia hari ini."
+  },
+  "Avatar_Bagel_001_UseDesc": {
+   "en": "Avatar: Pistachio",
+   "id": "Avatar: Pistachio"
+  },
+  "Frame_Bagel_001_Name": {
+   "en": "Take a Bite"
+  },
+  "Frame_Bagel_001_Desc": {
+   "en": "Breaking news or the latest gossip, Bagel lets you have a bite of everything!",
+   "id": "Berita politik atau gosip terkini, di Bagel semuanya bisa dicicipi!"
+  },
+  "Frame_Bagel_001_UseDesc": {
+   "en": "Frame: Take a Bite",
+   "id": "Bingkai: Take a Bite"
+  },
+  "BusinessCard_Bagel_001_Name": {
+   "en": "Fresh Out of the Oven"
+  },
+  "BusinessCard_Bagel_001_Desc": {
+   "en": "Hot posts fresh out of the oven. Remember to like, follow, and save!",
+   "id": "Postingan hangat baru keluar dari oven. Jangan lupa like, follow, dan simpan!"
+  },
+  "BusinessCard_Bagel_001_UseDesc": {
+   "en": "Namecard: Fresh Out of the Oven",
+   "id": "Namecard: Fresh Out of the Oven"
+  },
+  "Title_Bagel_001_Name": {
+   "en": "Bagel Rookie Cook"
+  },
+  "Title_Bagel_001_Desc": {
+   "en": "Welcome to Bagel.",
+   "id": "Selamat bergabung di Bagel."
+  },
+  "Title_Bagel_001_UseDesc": {
+   "en": "Title: Bagel Rookie Cook",
+   "id": "Gelar: Bagel Rookie Cook"
+  },
+  "Title_Bagel_002_Name": {
+   "en": "Bagel Head Cook"
+  },
+  "Title_Bagel_002_Desc": {
+   "en": "Leave a like and a kiss after reading.",
+   "id": "Kasih like dan cium setelah membaca, ya."
+  },
+  "Title_Bagel_002_UseDesc": {
+   "en": "Title: Bagel Head Cook",
+   "id": "Gelar: Bagel Head Cook"
+  },
+  "Title_Bagel_003_Name": {
+   "en": "Bagel Executive Chef"
+  },
+  "Title_Bagel_003_Desc": {
+   "en": "Premium posts use only the most natural methods: original first-hand photos, captions written entirely by hand, and a promise of no added effects, all to bring you the finest reading experience.",
+   "id": "Postingan premium hanya memakai cara paling alami: foto asli tangan pertama, keterangan yang sepenuhnya ditulis manusia, dan janji tanpa efek tambahan, demi pengalaman membaca terbaik."
+  },
+  "Title_Bagel_003_UseDesc": {
+   "en": "Title: Bagel Executive Chef",
+   "id": "Gelar: Bagel Executive Chef"
+  },
+  "PhoneCase_Bagel_001_Name": {
+   "en": "Bagelism"
+  },
+  "PhoneCase_Bagel_001_Desc": {
+   "en": "Bagelism means: have you scrolled Bagel today?",
+   "id": "Bagelisme artinya: hari ini kamu sudah buka Bagel belum?"
+  },
+  "PhoneCase_Bagel_001_UseDesc": {
+   "en": "Phone Case: Bagelism",
+   "id": "Casing Ponsel: Bagelism"
+  },
+  "Wallpaper_Bagel_001_Name": {
+   "en": "Baked at 200°C"
+  },
+  "Wallpaper_Bagel_001_Desc": {
+   "en": "The hottest post right now, number one on the trending list, worthy of the Bagel hall of fame… Wait! It's still being edited!",
+   "id": "Postingan paling panas saat ini, nomor satu di daftar trending, layak masuk sejarah Bagel… Tunggu! Masih diedit!"
+  },
+  "Wallpaper_Bagel_001_UseDesc": {
+   "en": "Phone Wallpaper: Baked at 200°C",
+   "id": "Wallpaper Ponsel: Baked at 200°C"
+  },
+  "Avatar_FT_01_1": {
+   "en": "Poem and Finale"
+  },
+  "Avatar_FT_01_2": {
+   "en": "The long poem has finally reached its last page. Hmm… guess whether the story has reached its end.",
+   "id": "Puisi panjang itu akhirnya sampai di halaman terakhir. Hmm… coba tebak, apakah ceritanya sudah tamat."
+  },
+  "Avatar_FT_01_4": {
+   "en": "Avatar: Poem and Finale",
+   "id": "Avatar: Poem and Finale"
+  },
+  "Frame_FT_01_1": {
+   "en": "Dragon Under the Moon"
+  },
+  "Frame_FT_01_2": {
+   "en": "After a night of sweet dreams, set off on your next adventure.",
+   "id": "Setelah semalam bermimpi indah, berangkatlah ke petualangan berikutnya."
+  },
+  "Frame_FT_01_4": {
+   "en": "Frame: Dragon Under the Moon",
+   "id": "Bingkai: Dragon Under the Moon"
+  },
+  "BusinessCard_FT_01_1": {
+   "en": "Woolie Resident"
+  },
+  "BusinessCard_FT_01_2": {
+   "en": "From today on, you're an honorary resident of Woolie Village forever!",
+   "id": "Mulai hari ini, kamu warga kehormatan Woolie Village selamanya!"
+  },
+  "BusinessCard_FT_01_4": {
+   "en": "Namecard: Woolie Resident",
+   "id": "Namecard: Woolie Resident"
+  },
+  "Title_FT_01_1": {
+   "en": "Dawnbreaker Hero"
+  },
+  "Title_FT_01_2": {
+   "en": "Cutting through the silence of the long night, the first light crowns you.",
+   "id": "Menembus sunyi malam panjang, cahaya pertama memahkotaimu."
+  },
+  "Title_FT_01_4": {
+   "en": "Title: Dawnbreaker Hero",
+   "id": "Gelar: Dawnbreaker Hero"
+  },
+  "PhoneCase_Bagel_FT_Name": {
+   "en": "Hero's Proof"
+  },
+  "PhoneCase_Bagel_FT_Desc": {
+   "en": "Proof of a small adventure about friendship and growing up.",
+   "id": "Bukti sebuah petualangan kecil tentang persahabatan dan tumbuh dewasa."
+  },
+  "PhoneCase_Bagel_FT_UseDesc": {
+   "en": "Phone Case: Hero's Proof",
+   "id": "Casing Ponsel: Hero's Proof"
+  },
+  "Wallpaper_Bagel_002_Name": {
+   "en": "Crimson Dragon Crusade"
+  },
+  "Wallpaper_Bagel_002_Desc": {
+   "en": "Lower your gaze, great Crimson Dragon! The heroes' footsteps will soon cover the whole Warren continent!",
+   "id": "Tundukkan pandanganmu, wahai Crimson Dragon! Jejak para pahlawan cepat atau lambat akan memenuhi seluruh benua Warren!"
+  },
+  "Wallpaper_Bagel_002_UseDesc": {
+   "en": "Phone Wallpaper: Crimson Dragon Crusade",
+   "id": "Wallpaper Ponsel: Crimson Dragon Crusade"
+  },
+  "Title_FT_sp01_usedesc": {
+   "en": "Title: Dragonblood's Reverse Scale",
+   "id": "Gelar: Dragonblood's Reverse Scale"
+  },
+  "DiyBoss_001_Name": {
+   "en": "Feast: Champion"
+  },
+  "DiyBoss_001_Desc": {
+   "en": "The art of combat is a discipline in itself.",
+   "id": "Seni bertarung juga merupakan sebuah ilmu."
+  },
+  "DiyBoss_001_Obtain": {
+   "en": "Obtained from the \"Clash Feast\" event.",
+   "id": "Didapat dari event \"Clash Feast\"."
+  },
+  "DiyBoss_002_Name": {
+   "en": "Feast: Tempered"
+  },
+  "DiyBoss_002_Desc": {
+   "en": "Hone and temper until you grow stronger.",
+   "id": "Asah dan tempa sampai makin kuat."
+  },
+  "EndlessTrial_01_name": {
+   "en": "Off-Rail Driver"
+  },
+  "EndlessTrial_02_Desc": {
+   "en": "What views await at the next stop?",
+   "id": "Pemandangan apa yang menanti di perhentian berikutnya?"
+  },
+  "EndlessTrial_02_Obtain": {
+   "en": "Obtained from the \"Beyond the Rails: Deep Line\" event. The title's effect improves with your highest floor reached.",
+   "id": "Didapat dari event \"Beyond the Rails: Deep Line\". Efek gelar meningkat sesuai lantai tertinggi yang pernah dicapai."
+  },
+  "Universal_frame_beitong_Name": {
+   "en": "Everyone's Welcome!"
+  },
+  "Universal_frame_beitong_Desc": {
+   "en": "New friends and old friends, everyone's welcome!",
+   "id": "Teman baru maupun lama, semuanya disambut!"
+  },
+  "Universal_frame_beitong_UseDesc": {
+   "en": "Frame: Everyone's Welcome!",
+   "id": "Bingkai: Everyone's Welcome!"
+  },
+  "Avatar_SNv11_Oversea_BeardPapa_Name": {
+   "en": "Special Flavor"
+  },
+  "Avatar_SNv11_Oversea_BeardPapa_Desc": {
+   "en": "\"Cream puffs? …Ketchup cream puffs, sure.\"",
+   "id": "\"Kue sus? …Kue sus saus tomat, boleh.\""
+  },
+  "Avatar_SNv11_Oversea_BeardPapa_UseDesc": {
+   "en": "Avatar: Special Flavor",
+   "id": "Avatar: Special Flavor"
+  },
+  "Businesscard__SNv11_Oversea_BeardPapa_Name": {
+   "en": "Teatime"
+  },
+  "Businesscard__SNv11_Oversea_BeardPapa_Desc": {
+   "en": "The tastiest cream puffs in all of Hethereau!",
+   "id": "Kue sus paling enak di seluruh Hethereau!"
+  },
+  "BuBusinesscard__SNv11_Oversea_BeardPapa_UseDesc": {
+   "en": "Namecard: Teatime",
+   "id": "Namecard: Teatime"
+  },
+  "Frame_PrisonFight_Name": {
+   "en": "True Strength"
+  },
+  "Frame_PrisonFight_Desc": {
+   "en": "The truly strong know how to master their own power.",
+   "id": "Orang yang benar-benar kuat tahu cara mengendalikan kekuatannya sendiri."
+  },
+  "Frame_PrisonFight_Usedesc": {
+   "en": "Frame: True Strength",
+   "id": "Bingkai: True Strength"
+  },
+  "Businesscard_PrisonFight_Name": {
+   "en": "Calming the Storm"
+  },
+  "Businesscard_PrisonFight_Desc": {
+   "en": "Raging winds, it's time to stop.",
+   "id": "Wahai angin yang mengamuk, sudah waktunya berhenti."
+  },
+  "Businesscard_PrisonFight_Usedesc": {
+   "en": "Namecard: Calming the Storm",
+   "id": "Namecard: Calming the Storm"
+  },
+  "Frame_SNv12_Oversea_Memorial_Name": {
+   "en": "Celebration Fireworks"
+  },
+  "Frame_SNv12_Oversea_Memorial_Desc": {
+   "en": "Boom! Welcome to Hethereau, new citizen!",
+   "id": "Duar! Selamat datang di Hethereau, warga baru!"
+  },
+  "Frame_SNv12_Oversea_Memorial_UseDesc": {
+   "en": "Frame: Celebration Fireworks",
+   "id": "Bingkai: Celebration Fireworks"
+  },
+  "Frame_SNv12_Oversea_CC01_Name": {
+   "en": "Ensemble"
+  },
+  "Frame_SNv12_Oversea_CC01_Desc": {
+   "en": "We compose the music of this new life together.",
+   "id": "Kita gubah bersama lagu kehidupan baru ini."
+  },
+  "Frame_SNv12_Oversea_CC01_UseDesc": {
+   "en": "Frame: Ensemble",
+   "id": "Bingkai: Ensemble"
+  },
+  "Universal_frame_leishe_Name": {
+   "en": "Lit Up for You"
+  },
+  "Universal_frame_leishe_Desc": {
+   "en": "From players, for players.",
+   "id": "Dari pemain, untuk pemain."
+  },
+  "Universal_frame_leishe_UseDesc": {
+   "en": "Frame: Lit Up for You",
+   "id": "Bingkai: Lit Up for You"
+  },
+  "Volleyball_Name": {
+   "en": "Ideal Court"
+  },
+  "Volleyball_Desc": {
+   "en": "A photo of the Ideal Hall volleyball court. Beach volleyball by the summer sea? Wake up, an air-conditioned indoor court is way more comfortable!",
+   "id": "Foto lapangan voli Ideal Hall. Voli pantai di musim panas? Bangun, main di lapangan indoor ber-AC jauh lebih nyaman!"
+  },
+  "Combat_Frame_06_Name": {
+   "en": "Puka Adventure"
+  },
+  "Combat_Frame_06_Desc": {
+   "en": "Begin your very own adventure in Pukaland!",
+   "id": "Mulailah petualanganmu sendiri di Pukaland!"
+  },
+  "Combat_Frame_06_UseDesc": {
+   "en": "Frame: Puka Adventure",
+   "id": "Bingkai: Puka Adventure"
+  },
+  "Combat_Avatar_06_Name": {
+   "en": "Pukapup"
+  },
+  "Combat_Avatar_06_Desc": {
+   "en": "Welcome to Pukaland!",
+   "id": "Selamat datang di Pukaland!"
+  },
+  "Combat_Avatar_06_UseDesc": {
+   "en": "Avatar: Pukapup",
+   "id": "Avatar: Pukapup"
+  },
+  "Combat_BussinessCard_06_Name": {
+   "en": "A Day at the Park"
+  },
+  "Combat_BussinessCard_06_Desc": {
+   "en": "Put a little Puka in your life!",
+   "id": "Tambahkan sedikit Puka dalam hidupmu!"
+  },
+  "Combat_BussinessCard_06_UseDesc": {
+   "en": "Namecard: A Day at the Park",
+   "id": "Namecard: A Day at the Park"
+  },
+  "Universal_frame_lawson_Name": {
+   "en": "Cozy Harbor"
+  },
+  "Universal_frame_lawson_Desc": {
+   "en": "A cup of hot cocoa to start the day full of energy!",
+   "id": "Secangkir cokelat panas untuk memulai hari dengan penuh semangat!"
+  },
+  "Universal_frame_lawson_UseDesc": {
+   "en": "Frame: Cozy Harbor",
+   "id": "Bingkai: Cozy Harbor"
+  },
+  "SNv14_Frame_Oversea_001_Name": {
+   "en": "Within Reach"
+  },
+  "SNv14_Frame_Oversea_001_Desc": {
+   "en": "The story continues.",
+   "id": "Ceritanya masih berlanjut."
+  },
+  "SNv14_Frame_Oversea_001_UseDesc": {
+   "en": "Frame: Within Reach",
+   "id": "Bingkai: Within Reach"
+  },
+  "SNv15_Frame_Oversea_001_Name": {
+   "en": "Smiles"
+  },
+  "SNv15_Frame_Oversea_001_Desc": {
+   "en": "They say players who wear it can't help smiling.",
+   "id": "Katanya pemain yang memakainya jadi tak bisa berhenti tersenyum."
+  },
+  "SNv15_Frame_Oversea_001_UseDesc": {
+   "en": "Frame: Smiles",
+   "id": "Bingkai: Smiles"
+  },
+  "SNv14_Frame_Oversea_002_Name": {
+   "en": "Interlinked"
+  },
+  "SNv14_Frame_Oversea_002_Desc": {
+   "en": "Hethereau never sleeps.",
+   "id": "Hethereau tak pernah tidur."
+  },
+  "SNv14_Frame_Oversea_002_UseDesc": {
+   "en": "Frame: Interlinked",
+   "id": "Bingkai: Interlinked"
+  },
+  "SNv15_Frame_Oversea_002_Name": {
+   "en": "Super Player"
+  },
+  "SNv15_Frame_Oversea_002_Desc": {
+   "en": "Endless fun!",
+   "id": "Keseruan tanpa batas!"
+  },
+  "SNv15_Frame_Oversea_002_UseDesc": {
+   "en": "Frame: Super Player",
+   "id": "Bingkai: Super Player"
+  },
+  "SNv14_Frame_Oversea_003_Name": {
+   "en": "The Witch's Blessing"
+  },
+  "SNv14_Frame_Oversea_003_Desc": {
+   "en": "Please accept this blessing from \"the Witch\".",
+   "id": "Terimalah berkah dari \"sang Penyihir\" ini."
+  },
+  "SNv14_Frame_Oversea_003_UseDesc": {
+   "en": "Frame: The Witch's Blessing",
+   "id": "Bingkai: The Witch's Blessing"
+  },
+  "SNv15_Avatar_Oversea_001_Name": {
+   "en": "Ultimate Combo"
+  },
+  "SNv15_Avatar_Oversea_001_Desc": {
+   "en": "Only kids have to choose. I want it all! Every treat and every bit of luck in one package!",
+   "id": "Cuma anak kecil yang harus memilih, aku mau semuanya! Semua kelezatan dan keberuntungan dalam satu paket!"
+  },
+  "SNv15_Avatar_Oversea_001_UseDesc": {
+   "en": "Avatar: Ultimate Combo",
+   "id": "Avatar: Ultimate Combo"
+  },
+  "SNv14_BusinessCard_Oversea_001_Name": {
+   "en": "Shopping Day"
+  },
+  "SNv14_BusinessCard_Oversea_001_Desc": {
+   "en": "\"Let me check the list… Crewmate Nanally, full speed ahead!\"\n\"Aye, Captain Mint!\"",
+   "id": "\"Coba kulihat daftarnya… Awak Nanally, maju terus!\"\n\"Siap, Kapten Mint!\""
+  },
+  "SNv14_BusinessCard_Oversea_001_UseDesc": {
+   "en": "Namecard: Shopping Day",
+   "id": "Namecard: Shopping Day"
+  },
+  "Wallpaper_PuKaLandPlan_Name": {
+   "en": "Gold Coin Rain"
+  },
+  "Wallpaper_PuKaLandPlan_Desc": {
+   "en": "Spending money like rain is the mark of true wealth.",
+   "id": "Menghamburkan uang seperti hujan adalah tanda kekayaan sejati."
+  },
+  "Wallpaper_PuKaLandPlan_UseDesc": {
+   "en": "Phone Wallpaper: Gold Coin Rain",
+   "id": "Wallpaper Ponsel: Gold Coin Rain"
+  },
+  "Title_PuKaLandPlan_Name": {
+   "en": "Puka Tycoon"
+  },
+  "Title_PuKaLandPlan_Desc": {
+   "en": "Rule one: never lose money. Rule two: never forget rule one.",
+   "id": "Aturan pertama: jangan pernah rugi. Aturan kedua: jangan pernah lupa aturan pertama."
+  },
+  "Title_PuKaLandPlan_UseDesc": {
+   "en": "Title: Puka Tycoon",
+   "id": "Gelar: Puka Tycoon"
+  },
+  "Frame_PuKaLandPlan_Name": {
+   "en": "Bonus Received"
+  },
+  "Frame_PuKaLandPlan_Desc": {
+   "en": "Thank you for your hard work. This is your well-earned pay.",
+   "id": "Terima kasih atas kerja kerasmu. Ini imbalan yang pantas kamu dapat."
+  },
+  "Frame_PuKaLandPlan_UseDesc": {
+   "en": "Frame: Bonus Received",
+   "id": "Bingkai: Bonus Received"
+  },
+  "BusinessCard_PuKaLandPlan_Name": {
+   "en": "The Fons Legend"
+  },
+  "BusinessCard_PuKaLandPlan_Desc": {
+   "en": "Hethereau really does have a living legend.",
+   "id": "Hethereau benar-benar punya legenda hidup."
+  },
+  "BusinessCard_PuKaLandPlan_UseDesc": {
+   "en": "Namecard: The Fons Legend",
+   "id": "Namecard: The Fons Legend"
+  },
+  "Wallpaper_PuKaLandActivity_Name": {
+   "en": "Puka Memories"
+  },
+  "Wallpaper_PuKaLandActivity_Desc": {
+   "en": "Pukaland is open all day, ready for happy times whenever you are!",
+   "id": "Pukaland buka sepanjang hari, siap menyambut waktu senangmu kapan saja!"
+  },
+  "Wallpaper_PuKaLandActivity_UseDesc": {
+   "en": "Phone Wallpaper: Puka Memories",
+   "id": "Wallpaper Ponsel: Puka Memories"
+  },
+  "PhoneCase_Bagel_003_name": {
+   "en": "A Wondrous Moment"
+  },
+  "PhoneCase_Bagel_003_desc": {
+   "en": "The park in my hands, adventures all mine.",
+   "id": "Taman bermain di genggaman, petualangan jadi milikku."
+  },
+  "PhoneCase_Bagel_003_use": {
+   "en": "Phone Case: A Wondrous Moment",
+   "id": "Casing Ponsel: A Wondrous Moment"
+  },
+  "PhoneCase_Bagel_004_name": {
+   "en": "Irreplaceable"
+  },
+  "PhoneCase_Bagel_004_use": {
+   "en": "Phone Case: Irreplaceable",
+   "id": "Casing Ponsel: Irreplaceable"
+  },
+  "Combat_Avatar_07_Name": {
+   "en": "Long Time No See"
+  },
+  "Combat_Avatar_07_Desc": {
+   "en": "The moment the phone rang, whose name came to mind?",
+   "id": "Saat telepon berdering, nama siapa yang terlintas di benakmu?"
+  },
+  "Combat_Avatar_07_UseDesc": {
+   "en": "Avatar: Long Time No See",
+   "id": "Avatar: Long Time No See"
+  },
+  "Combat_Frame_07_Name": {
+   "en": "Who's Calling"
+  },
+  "Combat_Frame_07_Desc": {
+   "en": "\"Hello! Hi, it's me… Do you still remember me…\"",
+   "id": "\"Halo! Hai, ini aku… Kamu masih ingat aku…\""
+  },
+  "Combat_Frame_07_UseDesc": {
+   "en": "Frame: Who's Calling",
+   "id": "Bingkai: Who's Calling"
+  },
+  "Combat_BussinessCard_07_Name": {
+   "en": "City of Fancies"
+  },
+  "Combat_BussinessCard_07_Desc": {
+   "en": "Congratulations, player, on unlocking the hidden achievement: ??Me?",
+   "id": "Selamat, pemain, kamu membuka pencapaian tersembunyi: ??Aku?"
+  },
+  "Combat_BussinessCard_07_UseDesc": {
+   "en": "Namecard: City of Fancies",
+   "id": "Namecard: City of Fancies"
+  },
+  "Avatar_Logistics_Name": {
+   "en": "Kuba Cool"
+  },
+  "Avatar_Logistics_Desc": {
+   "en": "Cool, and never late.",
+   "id": "Keren, dan tak pernah terlambat."
+  },
+  "Avatar_Logistics_UseDesc": {
+   "en": "Avatar: Kuba Cool",
+   "id": "Avatar: Kuba Cool"
+  },
+  "Frame_Logistics_Name": {
+   "en": "The Manager Has Arrived"
+  },
+  "Frame_Logistics_Desc": {
+   "en": "A branch? The headquarters!",
+   "id": "Cabang? Kantor pusat!"
+  },
+  "Frame_Logistics_UseDesc": {
+   "en": "Frame: The Manager Has Arrived",
+   "id": "Bingkai: The Manager Has Arrived"
+  },
+  "BusinessCard_Logistics_Name": {
+   "en": "Big Ambitions"
+  },
+  "BusinessCard_Logistics_Desc": {
+   "en": "Our first small goal: overtake Sterry Express.",
+   "id": "Target kecil pertama toko kami: mengalahkan Sterry Express."
+  },
+  "BusinessCard_Logistics_UseDesc": {
+   "en": "Namecard: Big Ambitions",
+   "id": "Namecard: Big Ambitions"
+  },
+  "Title_Logistics_Name": {
+   "en": "Hethereau Delivery King"
+  },
+  "Title_Logistics_Desc": {
+   "en": "The person who knows the map of Hethereau best, more reliable than any GPS.",
+   "id": "Orang yang paling hafal peta Hethereau, lebih bisa diandalkan daripada GPS."
+  },
+  "Title_Logistics_UseDesc": {
+   "en": "Title: Hethereau Delivery King",
+   "id": "Gelar: Hethereau Delivery King"
+  },
+  "Wallpaper_Logistics_Name": {
+   "en": "Next Order!"
+  },
+  "Wallpaper_Logistics_Desc": {
+   "en": "Delivery confirmed. Arriving in 3… 2… 1! Thank you for choosing Kuba Express.",
+   "id": "Pengiriman terkonfirmasi. Tiba dalam 3… 2… 1! Terima kasih sudah memilih Kuba Express."
+  },
+  "Wallpaper_Logistics_UseDesc": {
+   "en": "Phone Wallpaper: Next Order!",
+   "id": "Wallpaper Ponsel: Next Order!"
+  },
+  "PhoneCase_Logistics_Name": {
+   "en": "Five Stars"
+  },
+  "PhoneCase_Logistics_Desc": {
+   "en": "Kuba Express delivers anything!",
+   "id": "Kuba Express mengantar apa saja!"
+  },
+  "PhoneCase_Logistics_UseDesc": {
+   "en": "Phone Case: Five Stars",
+   "id": "Casing Ponsel: Five Stars"
+  },
+  "DiyBoss_003_Name": {
+   "en": "Feast: Spearhead"
+  },
+  "DiyBoss_003_Desc": {
+   "en": "Our highest respects to those who climb.",
+   "id": "Hormat setinggi-tingginya untuk para pendaki."
+  },
+  "DiyBoss_003_Obtain": {
+   "en": "Obtained from the \"Clash Feast: Assault\" event.",
+   "id": "Didapat dari event \"Clash Feast: Assault\"."
+  },
+  "SNv15_BusinessCard_Oversea_001_Name": {
+   "en": "Mysterious Screen"
+  },
+  "SNv15_BusinessCard_Oversea_001_Desc": {
+   "en": "Maybe this screen doesn't exist in Hethereau.",
+   "id": "Mungkin layar ini tidak ada di Hethereau."
+  },
+  "SNv15_BusinessCard_Oversea_001_UseDesc": {
+   "en": "Namecard: Mysterious Screen",
+   "id": "Namecard: Mysterious Screen"
+  },
+  "Frame_Balatrolike_Name": {
+   "en": "Plot Builder"
+  },
+  "Frame_Balatrolike_Desc": {
+   "en": "Leave your mark on every plot.",
+   "id": "Tinggalkan jejakmu di setiap petak."
+  },
+  "Frame_Balatrolike_Usedesc": {
+   "en": "Frame: Plot Builder",
+   "id": "Bingkai: Plot Builder"
+  },
+  "Bussinesscard_Balatrolike_Name": {
+   "en": "City Skyline"
+  },
+  "Bussinesscard_Balatrolike_Desc": {
+   "en": "A strong contender for the next mayor.",
+   "id": "Calon kuat wali kota berikutnya."
+  },
+  "Bussinesscard_Balatrolike_Usedesc": {
+   "en": "Namecard: City Skyline",
+   "id": "Namecard: City Skyline"
+  },
+  "Title_Balatrolike_Name": {
+   "en": "Master Planner"
+  },
+  "Title_Balatrolike_Desc": {
+   "en": "Let your visionary plans \"cover the whole city\".",
+   "id": "Biarkan rencana visionermu \"memenuhi seluruh kota\"."
+  },
+  "Title_Balatrolike_Usedesc": {
+   "en": "Title: Master Planner",
+   "id": "Gelar: Master Planner"
+  },
+  "Combat_Avatar_08_Name": {
+   "en": "All In"
+  },
+  "Combat_Avatar_08_Desc": {
+   "en": "We salute you, the one who joined the game.",
+   "id": "Hormat kami untukmu, yang ikut terjun dalam permainan."
+  },
+  "Combat_Avatar_08_UseDesc": {
+   "en": "Avatar: All In",
+   "id": "Avatar: All In"
+  },
+  "Combat_Frame_08_Name": {
+   "en": "Leptons and Baryons"
+  },
+  "Combat_Frame_08_Desc": {
+   "en": "What a good audience.",
+   "id": "Penonton yang baik sekali."
+  },
+  "Combat_Frame_08_UseDesc": {
+   "en": "Frame: Leptons and Baryons",
+   "id": "Bingkai: Leptons and Baryons"
+  },
+  "Combat_BussinessCard_08_Name": {
+   "en": "Strategist"
+  },
+  "Combat_BussinessCard_08_Desc": {
+   "en": "One careless move and the whole game is lost.",
+   "id": "Satu langkah ceroboh, seluruh permainan kalah."
+  },
+  "Combat_BussinessCard_08_UseDesc": {
+   "en": "Namecard: Strategist",
+   "id": "Namecard: Strategist"
+  },
+  "SNv16_Frame_Oversea_001_Name": {
+   "en": "Little Mint"
+  },
+  "SNv16_Frame_Oversea_001_Desc": {
+   "en": "No overtime in this zone. Only cat petting allowed.",
+   "id": "Di area ini dilarang lembur, cuma boleh mengelus kucing."
+  },
+  "SNv16_Frame_Oversea_001_UseDesc": {
+   "en": "Frame: Little Mint",
+   "id": "Bingkai: Little Mint"
+  },
+  "SNv16_Avatar_Oversea_001_Name": {
+   "en": "Haunting Dreams"
+  },
+  "SNv16_Avatar_Oversea_001_Desc": {
+   "en": "A keepsake of memories past.",
+   "id": "Kenang-kenangan dari masa lalu."
+  },
+  "SNv16_Avatar_Oversea_001_UseDesc": {
+   "en": "Avatar: Haunting Dreams",
+   "id": "Avatar: Haunting Dreams"
+  },
+  "SNv20_Frame_Oversea_001_Name": {
+   "en": "Anomaly Sampling Ring"
+  },
+  "SNv20_Frame_Oversea_001_Desc": {
+   "en": "Sampling every frame of the Anomaly.",
+   "id": "Mengambil sampel setiap bingkai Anomali."
+  },
+  "SNv20_Frame_Oversea_001_UseDesc": {
+   "en": "Frame: Anomaly Sampling Ring",
+   "id": "Bingkai: Anomaly Sampling Ring"
+  },
+  "SNv20_Frame_Oversea_002_Name": {
+   "en": "Collab Frequency"
+  },
+  "SNv20_Frame_Oversea_002_Desc": {
+   "en": "Intel connected. Fun is loading.",
+   "id": "Info sudah tersambung, keseruan sedang dimuat."
+  },
+  "SNv20_Frame_Oversea_002_UseDesc": {
+   "en": "Frame: Collab Frequency",
+   "id": "Bingkai: Collab Frequency"
+  },
+  "Title_StowageTussle_001_name": {
+   "en": "Top Hunter"
+  },
+  "Title_StowageTussle_001_des": {
+   "en": "You've been buffed! Go get 'em, Fluffy!",
+   "id": "Kamu sudah diperkuat! Maju, Fluffy!"
+  },
+  "Title_StowageTussle_001_use": {
+   "en": "Obtained after winning a match in the \"Anomaly Race\" challenge.",
+   "id": "Didapat setelah memenangkan satu pertandingan di tantangan \"Anomaly Race\"."
+  }
+ },
+ "ST_Appearance": {
+  "Fashion_1078_nighty_Name": {
+   "en": "Soft Thoughts"
+  },
+  "Fashion_1078_nighty_Desc": {
+   "en": "Nitsa's loungewear. Made from soft, comfortable fabric that lets tense thoughts relax along with the body.\n\"Travel attire for a journey to the land of the unconscious.\"",
+   "id": "Pakaian santai Nitsa di rumah. Bahannya lembut dan nyaman, membuat pikiran yang tegang ikut rileks bersama tubuh.\n\"Busana perjalanan menuju negeri alam bawah sadar.\""
+  },
+  "Fashion_1078_nighty_Context": {
+   "en": "Grants the exclusive Nitsa Outfit & Avatar: Soft Thoughts.",
+   "id": "Memberikan Outfit & Avatar eksklusif Nitsa: Soft Thoughts."
+  },
+  "Fashion_1078_1_Name": {
+   "en": "Still Water Reverie"
+  },
+  "Fashion_1078_1_Desc": {
+   "en": "The costume Nitsa wore when invited to perform in a Pukaland stage play. The deep-sea princess imagined everything on land a thousand times in the lightless depths, yet none of it compared to the wonder and joy of seeing it for herself.\n\"The wall between fairy tale and reality, broken with ease.\"",
+   "id": "Kostum yang dipakai Nitsa saat diundang tampil di drama panggung Pukaland. Sang putri laut dalam membayangkan segala hal di daratan ribuan kali di kegelapan, tapi semuanya tak sebanding dengan takjub dan bahagia saat melihatnya sendiri.\n\"Dinding antara dongeng dan kenyataan, runtuh begitu saja.\""
+  },
+  "Fashion_1078_1_Context": {
+   "en": "Grants the exclusive Nitsa Outfit: Still Water Reverie.",
+   "id": "Memberikan Outfit eksklusif Nitsa: Still Water Reverie."
+  },
+  "Fashion_1078_2_Name": {
+   "en": "Moonlit Mountains"
+  },
+  "Fashion_1078_2_Desc": {
+   "en": "One of Nitsa's attempts at changing her style. Blue mountains on the horizon and the moon on the water now feel close at hand.\n\"Distant blue peaks, long moonlit waves.\"",
+   "id": "Salah satu percobaan Nitsa mengganti gaya berpakaian. Gunung biru di ufuk dan bulan di permukaan air kini terasa begitu dekat.\n\"Puncak biru di kejauhan, ombak berpendar bulan.\""
+  },
+  "Fashion_1078_2_Context": {
+   "en": "Grants the exclusive Nitsa Outfit: Moonlit Mountains.",
+   "id": "Memberikan Outfit eksklusif Nitsa: Moonlit Mountains."
+  },
+  "Fashion_1078_3_Name": {
+   "en": "When the Snow Stops"
+  },
+  "Fashion_1078_3_Desc": {
+   "en": "A festive winter outfit modeled after the customs of Nitsa's hometown. There, on the coldest days of the year, people give gifts and blessings to the ones who matter most.\n\"Climbing chimneys is dangerous. Do not try this at home.\"",
+   "id": "Busana perayaan musim dingin yang meniru adat kampung halaman Nitsa. Di sana, pada hari-hari terdingin, orang memberi hadiah dan doa kepada orang yang paling berarti.\n\"Memanjat cerobong asap itu berbahaya, jangan ditiru.\""
+  },
+  "Fashion_1078_3_Context": {
+   "en": "Grants the exclusive Nitsa Outfit: When the Snow Stops.",
+   "id": "Memberikan Outfit eksklusif Nitsa: When the Snow Stops."
+  },
+  "Fashion_1044_nighty_Name": {
+   "en": "Forget-Me-Not in Dreams"
+  },
+  "Fashion_1044_nighty_Desc": {
+   "en": "Ellie's loungewear. Soft on the skin, with a gentle, elegant design, as if made to soothe a whole day's fatigue by wrapping her free time in sheer fabric.\n\"The curtain of night has fallen. Let's meet again in our dreams.\"",
+   "id": "Pakaian santai Ellie di rumah. Lembut di kulit dengan desain anggun, seolah dibuat untuk meredakan lelah seharian dengan membungkus waktu senggangnya dalam kain tipis.\n\"Tirai malam telah turun. Mari bertemu lagi di dalam mimpi.\""
+  },
+  "Fashion_1044_nighty_Context": {
+   "en": "Grants the exclusive Ellie Outfit & Avatar: Forget-Me-Not in Dreams.",
+   "id": "Memberikan Outfit & Avatar eksklusif Ellie: Forget-Me-Not in Dreams."
+  },
+  "Fashion_1044_1_Name": {
+   "en": "Iris Concerto"
+  },
+  "Fashion_1044_1_Desc": {
+   "en": "A stage costume from one of Ellie's puppet plays. The little clockwork doll needn't wait for the music, nor follow set steps. The moment she decides to dance, the whole world plays for her.",
+   "id": "Kostum panggung dari salah satu drama boneka Ellie. Boneka jam kecil itu tak perlu menunggu musik, tak perlu mengikuti langkah yang sudah ditentukan. Begitu ia memutuskan menari, seluruh dunia memainkan lagu untuknya."
+  },
+  "Fashion_1044_1_Context": {
+   "en": "Grants the exclusive Ellie Outfit: Iris Concerto.",
+   "id": "Memberikan Outfit eksklusif Ellie: Iris Concerto."
+  },
+  "Fashion_1044_2_Name": {
+   "en": "Wild Rose"
+  },
+  "Fashion_1044_2_Desc": {
+   "en": "Casual clothes nothing like her usual image. In them she can stroll the streets freely without worrying about anyone's gaze. Before returning to her dreams and duties, she gets to be an ordinary girl a little longer.\n\"I actually sewed this smock myself. It looks… pretty good, right?\"",
+   "id": "Pakaian kasual yang jauh dari citranya sehari-hari. Dengan ini ia bisa bebas berjalan-jalan tanpa memikirkan tatapan orang. Sebelum kembali ke mimpi dan tanggung jawabnya, ia bisa jadi gadis biasa sedikit lebih lama.\n\"Sebenarnya baju luar ini kujahit sendiri. Kelihatannya… lumayan, kan?\""
+  },
+  "Fashion_1044_2_Context": {
+   "en": "Grants the exclusive Ellie Outfit: Wild Rose.",
+   "id": "Memberikan Outfit eksklusif Ellie: Wild Rose."
+  },
+  "Fashion_Glide_1078_Name": {
+   "en": "Flights of Fancy"
+  },
+  "Fashion_Glide_1044_Name": {
+   "en": "Frosted Contrail"
+  },
+  "Fashion_1078_nighty_Avatar": {
+   "en": "Avatar: Soft Thoughts"
+  },
+  "Fashion_1078_nighty_Avatar_Context": {
+   "en": "Avatar: Soft Thoughts",
+   "id": "Avatar: Soft Thoughts"
+  },
+  "Fashion_1078_1_Avatar": {
+   "en": "Avatar: Still Water Reverie"
+  },
+  "Fashion_1078_1_Avatar_Context": {
+   "en": "Avatar: Still Water Reverie",
+   "id": "Avatar: Still Water Reverie"
+  },
+  "Fashion_1078_2_Avatar": {
+   "en": "Avatar: Moonlit Mountains"
+  },
+  "Fashion_1078_2_Avatar_Context": {
+   "en": "Avatar: Moonlit Mountains",
+   "id": "Avatar: Moonlit Mountains"
+  },
+  "Fashion_1078_3_Avatar": {
+   "en": "Avatar: When the Snow Stops"
+  },
+  "Fashion_1078_3_Avatar_Context": {
+   "en": "Avatar: When the Snow Stops",
+   "id": "Avatar: When the Snow Stops"
+  },
+  "Fashion_1044_nighty_Avatar": {
+   "en": "Avatar: Forget-Me-Not in Dreams"
+  },
+  "Fashion_1044_nighty_Avatar_Context": {
+   "en": "Avatar: Forget-Me-Not in Dreams",
+   "id": "Avatar: Forget-Me-Not in Dreams"
+  },
+  "Fashion_1044_1_Avatar": {
+   "en": "Avatar: Iris Concerto"
+  },
+  "Fashion_1044_1_Avatar_Context": {
+   "en": "Avatar: Iris Concerto",
+   "id": "Avatar: Iris Concerto"
+  },
+  "Fashion_1044_2_Avatar": {
+   "en": "Avatar: Wild Rose"
+  },
+  "Fashion_1044_2_Avatar_Context": {
+   "en": "Avatar: Wild Rose",
+   "id": "Avatar: Wild Rose"
+  },
+  "Fashion_Glide_1044_Desc": {
+   "en": "Ellie's exclusive glider skin. Cast a spell at the sky and ride the rainbow wind… Sweet contrails, please don't give away where we're going!",
+   "id": "Skin glider khusus Ellie. Rapalkan sihir ke langit lalu tunggangi angin pelangi… Jejak awan yang manis, tolong jangan bocorkan ke mana kami pergi!"
+  },
+  "Fashion_Glide_1078_Desc": {
+   "en": "Nitsa's exclusive glider skin. Untie the ribbon that binds your mind and go see the beauty you never noticed.",
+   "id": "Skin glider khusus Nitsa. Lepaskan pita yang mengikat pikiranmu dan lihatlah keindahan yang belum pernah kamu perhatikan."
+  },
+  "Fashion_1044_0_Name": {
+   "en": "Dewflower Poem"
+  },
+  "Fashion_1044_0_Desc": {
+   "en": "\"Her Highness Ellie's\" signature outfit, with blooming flowers in her hair. Whether in the park or on stage, she always dresses her best for everyone.\n\"Do you know what the dayflower means?\"",
+   "id": "Busana khas \"Yang Mulia Ellie\", dengan bunga mekar menghiasi rambutnya. Baik di taman bermain maupun di panggung, ia selalu tampil terbaik untuk semua orang.\n\"Kamu tahu arti bunga dayflower?\""
+  },
+  "Fashion_1078_0_Name": {
+   "en": "Untouched Ink"
+  },
+  "Fashion_1078_0_Desc": {
+   "en": "The outfit Nitsa wears most, always kept spotless. White as a story yet to be written, light as a riddle yet to be answered.\n\"A blank page means endless possibilities.\"",
+   "id": "Busana yang paling sering dipakai Nitsa, selalu dirawat tanpa noda. Putih seperti cerita yang belum ditulis, ringan seperti teka-teki yang belum dijawab.\n\"Kertas kosong berarti kemungkinan tanpa batas.\""
+  }
+ },
+ "ST_UI_W": {
+  "FT_Title_06": {
+   "en": "Dragonblood's Reverse Scale"
+  },
+  "FT_Title_07": {
+   "en": "The trial teaches us not only that dragons exist, but that dragons can be defeated. When the last reverse scale falls, a new dragonblood is born.",
+   "id": "Ujian ini mengajarkan bukan hanya bahwa naga itu ada, tapi juga bahwa naga bisa dikalahkan. Saat sisik terbalik terakhir jatuh, lahirlah keturunan naga yang baru."
+  }
+ },
+ "ST_UI_lsh": {
+  "SurvivalGamePlay_Title001": {
+   "en": "Echo Fighter"
+  },
+  "SurvivalGamePlay_Title002": {
+   "en": "An honor reserved for survivors.",
+   "id": "Penghargaan khusus untuk para penyintas."
+  },
+  "SurvivalGamePlay_Title003": {
+   "en": "Title: Echo Fighter",
+   "id": "Gelar: Echo Fighter"
+  }
+ },
+ "ST_SideQuest_Wusi3": {
+  "Item_Candle": {
+   "en": "Candle from Tungsten"
+  }
+ },
+ "ST_Achievement": {
+  "quest_48_Title": {
+   "en": "Curtain Call on a Peaceful Night"
+  },
+  "quest_48_Content": {
+   "en": "Complete the \"A Carnival Night to Forget\" quest series.",
+   "id": "Selesaikan rangkaian quest \"A Carnival Night to Forget\"."
+  }
+ },
+ "ST_Manual": {
+  "ManualVision_2038_name": {
+   "en": "Shattered Portico"
+  },
+  "ManualVision_2038_des": {
+   "en": "\"Have you forgotten that important answer? Think. What is it?\"\n\nAnomaly Story\n\nWhen you step through a portico into a new space, do you feel that you have forgotten something? Sometimes the answer is on the tip of your tongue, yet you cannot say it. Sometimes the thought vanishes forever and is never found again.\nThere was once an ordinary jigsaw puzzle in a child's toy collection. Whenever the child grew curious about it and walked into his room, his attention was drawn to other toys and he forgot he had wanted to finish the puzzle. When his family moved, he forgot to pack it, thinking he would come back for it later. Once he left, he forgot about it altogether, and the puzzle slept on in the house.\nYears later, a new tenant moved in. When he opened the door, he seemed to enter a maze and forgot that he had come to live there, until hunger woke him and a passage out suddenly appeared before him. Stepping out of the maze, he found himself in his own home, facing a jigsaw puzzle. The ordinary puzzle had become an Anomaly.\n\nR-1766(Ob) Shattered Portico is an Anomaly transformed from an ordinary jigsaw puzzle. When the puzzle is completed, it generates an Anomalous Realm. The realm has a stable entrance and exit, which always appears not far behind whoever enters. Those inside see mazes with different scenery and feel that they have forgotten something obvious, a feeling that grows stronger the further they explore. When the Shattered Portico is broken apart, the realm's entrance and exit close temporarily, giving it some ability to imprison, though not much: anyone with a firm enough will to leave can still find a way out.\nAt first the sense of forgetting is only an illusion, but the longer someone stays, the more they truly begin to forget. The feeling also feeds an obsession with the answer. Victims come to believe that what they have forgotten can be found deep in the maze, and may even refuse to leave.\n\nThe Shattered Portico was not originally contained by the Bureau. It was captured by Anomaly Hunters, sold on the private market, and reached the Puka Group through unknown channels. The group's \"Anomaly Engineering Team\" used it in park attractions as an Anomaly Product without reporting it. According to the ETD investigation report, during the ■■■■■■ incident this Anomaly's realm overlapped with that of U-1484 \"The Unfinished Fables\", greatly hindering the rescue. The CSU team handling the aftermath has since contained it.\n\nAnomaly Characteristics\nWhen complete, generates an Anomalous Realm in the form of a maze; those who enter feel as if they have forgotten something;\nCan briefly store inanimate objects, but the realm rejects them and ejects them after a while if the puzzle stays complete;\nWhen broken apart, the passage into the realm closes, but people inside can still leave.\n\nAnomaly Nexus\nBreak the puzzle apart and destroy it.\n\nRisk Assessment\nNearly harmless.\n\nContainment/Guarantee Status\nGuaranteed.\n\nContainment Measures\nStore in an ordinary container in a broken-apart state.\n\nExperiment Records\nTo verify the nature of the Anomalous Realm, we sent in a drone, informed volunteers, and volunteers unaware of the Anomaly (including other Anomalies), and concluded the following: the Shattered Portico's realm is a projection of memory. A drone, having neither consciousness nor memory, loses signal on entry and captures no images. For conscious entrants with memories, the realm's effects are similar, with no clear difference between humans and Anomalies.\nNotably, one volunteer reported that inside the realm he was led to recall a long-forgotten scene of being bullied as a child, and even \"met a phantom of the bully\", which deeply upset him. He suffered no real harm, but it can be inferred that the realm may somehow guide and reactivate blurred or even damaged memories, though how reliable those memories are remains unclear. The same was reflected in the work report of ETD reserve member Nitsa. To avoid psychological harm, people with past trauma should not come into contact with this Anomaly.\n\nDerivative Anomaly\n/\n\nExtended Info\nMembers of the Puka Group's \"Anomaly Engineering Team\" are being held for questioning by the Bureau on suspicion of illegally collecting and using unreported Anomalies and Anomaly Products. The investigation into how they obtained them is ongoing.",
+   "id": "\"Apakah kamu melupakan jawaban penting itu? Coba pikirkan, apa jawabannya?\"\n\nAnomaly Story\n\nSaat kamu melangkah melewati sebuah serambi dan masuk ke ruang baru, apakah kamu merasa melupakan sesuatu? Kadang jawabannya sudah di ujung lidah, tapi tetap tak bisa diucapkan. Kadang pikiran itu lenyap selamanya dan tak pernah ditemukan lagi.\nDulu ada sebuah puzzle biasa di antara koleksi mainan seorang anak. Setiap kali anak itu tertarik pada puzzle itu dan masuk ke kamarnya, perhatiannya teralih ke mainan lain dan ia lupa ingin menyelesaikan puzzle tersebut. Saat keluarganya pindah rumah, ia lupa membawanya dan berpikir akan kembali mengambilnya nanti. Begitu pergi, ia benar-benar melupakannya, dan puzzle itu pun tertidur di rumah itu.\nBertahun-tahun kemudian, seorang penghuni baru datang. Saat membuka pintu, ia seolah masuk ke sebuah labirin dan lupa bahwa ia datang untuk tinggal di sana, sampai rasa lapar menyadarkannya dan jalan keluar tiba-tiba muncul di depannya. Keluar dari labirin, ia mendapati dirinya di rumahnya sendiri, berhadapan dengan sebuah puzzle. Puzzle biasa itu telah berubah menjadi Anomali.\n\nR-1766(Ob) Shattered Portico adalah Anomali yang berasal dari sebuah puzzle biasa. Saat puzzle selesai disusun, Anomali ini menciptakan sebuah Anomalous Realm. Realm itu punya pintu masuk dan keluar yang stabil, yang selalu muncul tak jauh di belakang orang yang memasukinya. Orang di dalamnya melihat labirin dengan pemandangan berbeda-beda dan merasa melupakan sesuatu yang jelas, perasaan yang makin kuat semakin jauh mereka menjelajah. Saat Shattered Portico dibongkar, pintu masuk dan keluar realm tertutup sementara sehingga Anomali ini punya sedikit kemampuan mengurung, meski tidak kuat: siapa pun yang tekadnya untuk keluar cukup bulat tetap bisa menemukan jalan keluar.\nAwalnya rasa lupa itu hanya ilusi, tapi semakin lama seseorang tinggal, ia benar-benar mulai melupakan beberapa hal. Perasaan itu juga memupuk obsesi pada jawabannya. Korban jadi yakin bahwa yang mereka lupakan bisa ditemukan di bagian terdalam labirin, bahkan menolak pergi.\n\nAwalnya Shattered Portico tidak ditahan oleh Bureau. Anomali ini ditangkap Anomaly Hunter, dijual di pasar gelap, lalu sampai ke Puka Group lewat jalur yang tidak jelas. \"Tim Ahli Rekayasa Anomali\" milik grup itu memakainya di wahana taman sebagai Anomaly Product tanpa melapor. Menurut laporan penyelidikan ETD, dalam insiden ■■■■■■ realm Anomali ini bertumpuk dengan realm U-1484 \"The Unfinished Fables\" dan sangat menghambat penyelamatan. Tim CSU yang menangani akibatnya kini telah mengamankannya.\n\nKarakteristik Anomali\nSaat utuh, menciptakan Anomalous Realm berupa labirin; orang yang masuk merasa seperti melupakan sesuatu;\nBisa menyimpan benda mati untuk sementara, tapi realm menolaknya dan mengeluarkannya setelah beberapa waktu bila puzzle tetap utuh;\nSaat dibongkar, jalan masuk ke realm tertutup, tapi orang di dalamnya tetap bisa keluar.\n\nAnomaly Nexus\nBongkar puzzle lalu hancurkan.\n\nPenilaian Risiko\nHampir tidak berbahaya.\n\nStatus Containment\nSudah dijamin.\n\nLangkah Containment\nDisimpan dalam wadah biasa dalam keadaan terbongkar.\n\nCatatan Eksperimen\nUntuk memastikan sifat Anomalous Realm-nya, kami mengirim drone, relawan yang tahu, dan relawan yang tidak tahu tentang Anomali ini (termasuk Anomali lain), lalu menyimpulkan: realm Shattered Portico adalah proyeksi ingatan. Drone yang tak punya kesadaran maupun ingatan kehilangan sinyal begitu masuk dan tidak merekam gambar apa pun. Bagi yang masuk dengan kesadaran dan ingatan, efek realm-nya serupa, tanpa perbedaan jelas antara manusia dan Anomali.\nPerlu dicatat, seorang relawan melaporkan bahwa di dalam realm ia dituntun mengingat kembali kejadian dirundung semasa kecil yang sudah lama ia lupakan, bahkan \"bertemu bayangan si perundung\", yang membuat emosinya sangat terguncang. Ia tidak mengalami luka nyata, tapi bisa disimpulkan realm ini mungkin menuntun dan membangkitkan ingatan yang kabur atau bahkan rusak, meski seberapa benar ingatan itu belum jelas. Hal yang sama juga tercatat dalam laporan kerja anggota cadangan ETD, Nitsa. Untuk mencegah dampak psikologis, orang dengan riwayat trauma sebaiknya tidak berinteraksi dengan Anomali ini.\n\nAnomali Turunan\n/\n\nInfo Tambahan\nAnggota \"Tim Ahli Rekayasa Anomali\" Puka Group ditahan dan diperiksa Bureau atas dugaan mengumpulkan dan memakai Anomali serta Anomaly Product tanpa izin. Penyelidikan tentang cara mereka mendapatkannya masih berlangsung."
+  },
+  "ManualVision_2039_name": {
+   "en": "The Unfinished Fables"
+  },
+  "ManualVision_2039_des": {
+   "en": "\"Every story begins with a wish and ends when that wish ends. But wishes never stop, and so stories never end.\"\n\nAnomaly Story\n\nAs this Anomaly has been Nullified, this file is based mainly on interviews with witnesses and users and on the written records of the Puka Group \"Anomaly Engineering Team's\" unauthorized research and use. It is kept for archival reference only.\nThis Anomaly (hereafter \"the Fables\") looks like an ornately decorated book. Its pages hold many paragraphs of unknown words and symbols that move and change on their own. No writing of any kind leaves a mark on its pages. However, if a medium carrying text is placed in a sealed room with it and the Anomaly is not observed in any way, the pages will have changed when the room is reopened, and everything on the original medium (manuscript, document, or video) will have vanished or been destroyed. When, where, and why it appeared is unknown. The Puka Group's statements describe it as a mere Object Anomaly with no will of its own, but footage from the ■■■■■■ incident and the accounts of those involved show a strong sense of self and high intelligence, an intense interest in \"collecting and rewriting stories\", and an extremely vile, flamboyant, and oddly florid way of speaking.\nThe Anomaly can generate the Derivative Anomaly U-1484-1(Ob) (hereafter \"bookmarks\"), openwork bookmarks that give inanimate objects such as toys and puppets the ability to move. According to the Anomaly Engineering Team, the technical department prepared paper settings written in human language describing a mascot's behavior and logic, then left them in a sealed space with the Fables for a while. When next observed, the papers were blank, a few new paragraphs had appeared on the Fables' empty pages, and a new bookmark had formed at the matching page. Given to a mascot, the bookmark granted it the active behavior described in the settings.\n\nAccording to the ETD field report, the Fables has an Anomalous Realm: a mirror space modeled on its real surroundings with roughly the same layout, so similar that some people who enter do not immediately notice the change. The Fables also works its own ideas into the realm as it forms, turning ordinary places twisted and dangerous. It can also create \"mirrors\". When a person or Oddity is pulled into the realm, a \"mirror\" of them is generated with identical looks and abilities but opposite habits and manner, and every mirror is a fanatical supporter of Ellie. When defeated, a mirror crumbles into a mass of paper and reveals the bookmark inside. Current information suggests the Fables reads those it pulls in much like it reads paper text, recording their past experiences and generating matching bookmarks. The mirrors are Derivative Anomalies made of paper and driven by bookmarks.\nBookmarks are also the \"pass\" needed to enter and leave the realm. There are only two ways out for those pulled in: Nullify the Fables, or destroy one's own mirror, take the bookmark, and show the will to leave. What happens to someone injured or killed inside the realm is still unknown.\nBased on testimony, one theory is that the Fables sometimes creates a \"protagonist\" of its own to make a story it finds beautiful. If an object given one of its bookmarks develops desires of its own because strong feelings were placed in it, the Fables grants it greater power through the bookmark and shapes it into a protagonist, while whispering to it like a devil in a hero's ear, steering it to act as the Fables wishes toward a \"dramatic\" ending. In the end the protagonist becomes part of its story collection.\n\nHow the Fables was Nullified is unclear. The rescuer who last touched it says only one non-destructive touch occurred as she Nullified it. Given its individual traits and the \"personality\" it showed, one unfounded guess is that its Nexus may be tied to the \"wishes\" it guides.\n\nHaving reviewed all the records, it must be stressed that the Fables is not the only Anomaly that can give objects the ability to move, but most such Anomalies follow some rule. What makes the Fables vile is that its methods and motives are hard to pin down, as if driven by sheer malice: twisting others' wishes and watching them fall and struggle. It not only picks its victims but threatens and tempts them, even turning them into accomplices. Its bookmarks are trouble too. They cannot grant true life, yet used well they can easily fool the unwary. All of this made the Fables more dangerous than most of its kind. Fortunately, it has been Nullified.\n\nAnomaly Characteristics\nA self-aware book that seeks \"dramatic plots\" to satisfy its malice;\nGenerates \"Lifegiving Bookmarks\" that grant objects a degree of independent action;\nGenerates Anomalous Realms based on real surroundings and actively pulls people in, trying to make them stories in its collection;\nCreates \"mirrors\" of victims inside the realm with opposite personalities, each carrying a bookmark used to enter and leave the realm.\n\nAnomaly Nexus\nUnknown for now.\n\nRisk Assessment\nFairly high risk.\n\nContainment/Guarantee Status\nNullified.\n\nContainment Measures\n/\n\nExperiment Records\n/\n\nDerivative Anomaly\nU-1484-1 \"Lifegiving Bookmark\"\nU-1484-2 \"Asahi Inori\"\nU-1484-3 \"Mirror\"\n\nExtended Info\n(This entry is visible only to personnel with ■-level clearance.)\nMinutes: special meeting on the ■■■■■■ incident\n■■■: The report says the book's Anomalous Realm covered the whole amusement park and generated and sustained the \"mirrors\" of ■■■■ citizens… including ■ Espers, whose mirrors all had the same abilities as the originals.\n■■■: Does that mean it can, to some degree, create a complex system resembling the real world that runs on its own long-term?\n■■■■: That is unclear. If you have a view, say it plainly.\n■■■: …Just a thought. If we could control how precisely it generates mirrors, so that it copies faithfully instead of embellishing…\n■■■: Then in a sense, what it runs would be a \"simulated world\" parallel to reality, one whose development and fate could be adjusted.\n■■■■: What use a Nullified, unobservable Anomaly might have is not what we are here to discuss.\n■■■■: Also, ■■■■■ was invited to this remote meeting to provide leads on the incident, not to discuss anyone's personal interests.\n■■■: Of course we will cooperate with ■■■■■'s investigation. Understanding the subject fully is simply part of our duty.\n■■■: Should this book ever appear again, please let us know. ■■■ will always lower its branches for fellow travelers…\n■■■■: …Meeting adjourned.\nEnd of record",
+   "id": "\"Setiap cerita dimulai dengan sebuah keinginan dan berakhir saat keinginan itu berakhir. Tapi keinginan tak pernah habis, maka cerita pun tak ada ujungnya.\"\n\nAnomaly Story\n\nKarena Anomali ini sudah di-Nullify, isi berkas ini terutama berdasarkan wawancara dengan saksi dan pengguna, serta catatan tertulis riset dan pemakaian tanpa izin oleh \"Tim Ahli Rekayasa Anomali\" Puka Group. Disimpan hanya sebagai arsip.\nAnomali ini (selanjutnya \"Fables\") berwujud buku berhias mewah. Halamannya memuat banyak paragraf berisi huruf dan simbol tak dikenal yang bergerak dan berubah sendiri. Tulisan apa pun tidak meninggalkan bekas di halamannya. Namun jika sebuah media berisi teks diletakkan bersamanya di ruang tertutup dan Anomali ini sama sekali tidak diamati, saat ruangan dibuka lagi halamannya sudah berubah, dan seluruh isi media aslinya (naskah, dokumen, maupun rekaman) lenyap atau rusak. Kapan, di mana, dan mengapa Anomali ini muncul belum diketahui. Menurut keterangan Puka Group, ini hanya Anomali benda tanpa kehendak sendiri, tapi rekaman insiden ■■■■■■ dan keterangan pihak terkait menunjukkan kesadaran diri yang kuat dan kecerdasan tinggi, minat besar pada \"mengumpulkan dan mengubah cerita\", serta gaya bicara yang sangat keji, berlebihan, dan penuh kata-kata aneh.\nAnomali ini bisa menciptakan Anomali turunan U-1484-1(Ob) (selanjutnya \"pembatas buku\"), pembatas buku berukir yang memberi benda mati seperti mainan dan boneka kemampuan bergerak. Menurut Tim Ahli Rekayasa Anomali, divisi teknis menyiapkan dokumen pengaturan berbahasa manusia tentang perilaku dan logika maskot, lalu meletakkannya bersama Fables di ruang tertutup selama beberapa waktu. Saat diamati lagi, dokumen itu sudah jadi kertas kosong, beberapa paragraf baru muncul di halaman kosong Fables, dan pembatas buku baru terbentuk di halaman yang sesuai. Setelah diberikan ke maskot, maskot itu memperoleh kemampuan bertindak seperti yang tertulis di dokumen.\n\nMenurut laporan lapangan ETD, Fables punya Anomalous Realm: ruang cermin yang meniru lingkungan nyatanya dengan tata letak yang kurang lebih sama, sampai sebagian orang yang masuk tidak langsung menyadari perubahannya. Fables juga memasukkan idenya sendiri saat realm terbentuk, membuat tempat biasa menjadi terpelintir dan berbahaya. Ia juga bisa menciptakan \"bayangan cermin\". Saat seseorang atau Oddity tersedot ke realm, terbentuk bayangan cerminnya dengan rupa dan kemampuan yang sama, tapi kebiasaan dan sikap yang berlawanan, dan semuanya pendukung fanatik Ellie. Saat dikalahkan, bayangan cermin hancur menjadi tumpukan kertas dan memperlihatkan pembatas buku di dalamnya. Dari informasi saat ini, diduga Fables membaca orang yang ditariknya seperti membaca teks di kertas, merekam pengalaman masa lalu mereka, lalu menciptakan pembatas buku yang sesuai. Bayangan cermin itu adalah Anomali turunan yang dibuat dari kertas dan digerakkan pembatas buku.\nPembatas buku juga merupakan \"tiket\" untuk keluar-masuk realm. Hanya ada dua cara keluar bagi yang tersedot: Nullify Fables, atau hancurkan bayangan cermin milik sendiri, ambil pembatas bukunya, dan tunjukkan keinginan untuk keluar. Apa yang terjadi pada orang yang terluka atau tewas di dalam realm masih belum diketahui.\nBerdasarkan kesaksian, salah satu dugaan adalah bahwa dalam kondisi tertentu Fables menciptakan \"tokoh utama\" sendiri demi cerita yang sesuai seleranya. Jika benda yang diberi pembatas bukunya memiliki keinginan sendiri karena dititipi perasaan yang kuat, Fables akan memberinya kekuatan lebih besar lewat pembatas buku dan menjadikannya tokoh utama, sambil membisikinya seperti setan di telinga pahlawan dalam dongeng, menggiringnya bertindak sesuai keinginan Fables menuju akhir yang \"dramatis\". Pada akhirnya tokoh utama itu pun menjadi bagian dari koleksi ceritanya.\n\nCara Fables di-Nullify belum jelas. Penyelamat yang terakhir menyentuhnya mengatakan hanya terjadi satu sentuhan yang tidak merusak saat ia me-Nullify-nya. Mengingat sifat dan \"kepribadian\" yang ditunjukkannya, ada dugaan tanpa dasar bahwa Nexus-nya mungkin berkaitan dengan \"keinginan\" yang digiringnya.\n\nSetelah semua catatan dikumpulkan, perlu ditegaskan bahwa Fables bukan satu-satunya Anomali yang bisa membuat benda bergerak, tapi kebanyakan Anomali seperti itu mengikuti aturan tertentu. Yang membuat Fables keji adalah cara dan motifnya yang sulit dirumuskan, seolah didorong niat jahil yang busuk: memelintir keinginan orang lain lalu menonton mereka jatuh dan meronta. Ia bukan hanya memilih korbannya, tapi juga mengancam dan membujuk mereka, bahkan menjadikan mereka kaki tangannya. Pembatas bukunya juga merepotkan. Meski tak bisa memberi kehidupan sejati, jika dipakai dengan cerdik tetap mudah menipu orang yang lengah. Semua ini membuat Fables lebih berbahaya daripada kebanyakan Anomali sejenis. Untungnya, ia sudah di-Nullify.\n\nKarakteristik Anomali\nBuku yang punya kesadaran diri, mencari \"alur dramatis\" untuk memuaskan niat jahatnya;\nMenciptakan \"Lifegiving Bookmark\" yang memberi benda kemampuan bertindak sendiri sampai batas tertentu;\nMenciptakan Anomalous Realm berdasarkan lingkungan nyata dan secara aktif menarik orang ke dalamnya, berusaha menjadikan mereka cerita dalam koleksinya;\nMenciptakan \"bayangan cermin\" korban di dalam realm dengan sifat berlawanan, masing-masing membawa pembatas buku untuk keluar-masuk realm.\n\nAnomaly Nexus\nBelum diketahui.\n\nPenilaian Risiko\nCukup berbahaya.\n\nStatus Containment\nSudah di-Nullify.\n\nLangkah Containment\n/\n\nCatatan Eksperimen\n/\n\nAnomali Turunan\nU-1484-1 \"Lifegiving Bookmark\"\nU-1484-2 \"Asahi Inori\"\nU-1484-3 \"Bayangan Cermin\"\n\nInfo Tambahan\n(Entri ini hanya terbuka untuk personel dengan clearance tingkat ■.)\nNotulen: rapat khusus insiden ■■■■■■\n■■■: Laporannya bilang realm buku ini mencakup seluruh taman bermain, menciptakan dan menjaga gerak \"bayangan cermin\" ■■■■ warga… termasuk ■ Esper, yang bayangan cerminnya punya kemampuan sama dengan aslinya.\n■■■: Apakah itu berarti, sampai batas tertentu, ia mampu menciptakan sistem rumit yang mirip dunia nyata dan bisa berjalan sendiri dalam jangka panjang?\n■■■■: Belum jelas. Kalau punya pendapat, katakan saja langsung.\n■■■: …Hanya bayangan. Kalau kita bisa mengendalikan ketelitiannya membuat bayangan cermin, supaya ia meniru dengan setia tanpa menambah-nambahi…\n■■■: Maka dalam arti tertentu, yang ia jalankan adalah \"dunia simulasi\" yang sejajar dengan kenyataan, yang perkembangan dan nasibnya bisa diatur.\n■■■■: Apa gunanya Anomali yang sudah di-Nullify dan tak bisa diamati bukan hal yang perlu dibahas hari ini.\n■■■■: Lagi pula, ■■■■■ diundang ke rapat jarak jauh ini untuk memberi petunjuk soal insiden, bukan untuk membahas minat pribadi siapa pun.\n■■■: Tentu kami bekerja sama dengan penyelidikan ■■■■■. Memahami objek penyelidikan sepenuhnya juga bagian dari tugas kami.\n■■■: Jika buku ini muncul lagi, mohon kabari kami. ■■■ selalu bersedia menjulurkan dahannya untuk sesama penempuh jalan…\n■■■■: …Rapat ditutup.\nAkhir catatan"
+  },
+  "ManualVision_2040_name": {
+   "en": "Lifegiving Bookmark"
+  },
+  "ManualVision_2040_des": {
+   "en": "\"The story has already begun, and you are already in it.\"\n\nAnomaly Story\n\nA Derivative Anomaly of U-1484(Ob) (hereafter \"the Fables\"). It grants inanimate objects such as puppets and toys a degree of independent action. In theory, the holder's behavior follows the content of the Fables' pages and changes in real time as the Fables rewrites them. The Puka Group's \"Anomaly Engineering Team\" illegally used the Fables to give mascots and performing puppets the ability to move, which led to the ■■■■■■ incident. According to the ETD investigation report, inside the Anomalous Realm the puppets and mascots animated by this Anomaly, led by U-1484-2(Ob) \"Scarlet Knight\", as well as the Derivative Anomaly U-1484-3(Ob) (hereafter \"mirrors\"), were all hostile and aggressive toward citizens and rescuers.\nA special case arises when the Fables pulls a person or Oddity into its realm. It reads their past experiences, writes related content on its pages (altering part of their personality), and generates a bookmark at that spot. It then shapes a mirror out of paper with the same appearance and abilities as the captive. Given the bookmark, the mirror gains complex behavior on the same level as the captive, but with opposite personality traits.\nHolders of a bookmark can also enter and leave the Fables' realm at will and act in the real world.\nIn the ■■■■■■ incident, this Anomaly was Nullified along with the Fables, ruling out further observation and experiments. At the scene, investigators found an item matching this Anomaly's description on \"Scarlet Knight\", but after many tests it showed none of the abilities described, and \"Scarlet Knight's\" ability to move had no connection to it. The item is held by the Bureau pending further study.\n\nOpen questions: can the Fables generate bookmarks without limit, and how much setting information about one individual can a single bookmark hold? \"Asahi Inori\" could still move after her bookmark was Nullified. Is that a lingering effect? No conclusions can be drawn yet.\n\nAccording to the ETD report, these bookmarks are physically no stronger than ordinary ones and stop working if soiled or damaged. Most of the time, objects moving by bookmark are bait to lure outsiders into the Fables' realm and pose little threat themselves.\n\nAnomaly Characteristics\nGenerated by U-1484(Ob) \"The Unfinished Fables\"; grants inanimate objects the ability to move and is Nullified along with it;\nServes as a pass for entering and leaving the realm of The Unfinished Fables.\n\nAnomaly Nexus\nUnknown.\n\nRisk Assessment\nLow risk.\n\nContainment/Guarantee Status\nNullified along with The Unfinished Fables.\n\nContainment Measures\n/\n\nExperiment Records\n/\n\nDerivative Anomaly\n/\n\nExtended Info\nNone",
+   "id": "\"Ceritanya sudah dimulai, dan kamu sudah berada di dalamnya.\"\n\nAnomaly Story\n\nAnomali turunan U-1484(Ob) (selanjutnya \"Fables\"). Anomali ini memberi benda mati seperti boneka dan mainan kemampuan bertindak sendiri sampai batas tertentu. Secara teori, perilaku pemegangnya mengikuti isi halaman Fables dan berubah seketika saat Fables menulis ulang. \"Tim Ahli Rekayasa Anomali\" Puka Group secara ilegal memakai Fables untuk membuat maskot dan boneka pertunjukan bisa bergerak, yang berujung pada insiden ■■■■■■. Menurut laporan penyelidikan ETD, di dalam Anomalous Realm, boneka dan maskot yang digerakkan Anomali ini, dipimpin U-1484-2(Ob) \"Scarlet Knight\", serta Anomali turunan U-1484-3(Ob) (selanjutnya \"bayangan cermin\"), semuanya bersikap bermusuhan dan menyerang warga maupun penyelamat.\nKasus khusus terjadi saat Fables menarik seseorang atau Oddity ke realm-nya. Fables membaca pengalaman masa lalu mereka, menulis isi terkait di halamannya (sambil mengubah sebagian kepribadian mereka), lalu menciptakan pembatas buku di halaman itu. Fables kemudian membentuk bayangan cermin dari kertas dengan rupa dan kemampuan yang sama persis dengan si tawanan. Setelah diberi pembatas buku, bayangan cermin itu punya kemampuan bertindak serumit si tawanan, tapi dengan sifat yang berlawanan.\nSelain itu, pemegang pembatas buku bisa keluar-masuk realm Fables sesuka hati dan bergerak di dunia nyata.\nDalam insiden ■■■■■■, Anomali ini lenyap bersama Fables sehingga tidak bisa diamati dan diuji lebih lanjut. Di lokasi kejadian, penyelidik menemukan benda yang cocok dengan deskripsi Anomali ini pada \"Scarlet Knight\", tapi setelah berbagai uji benda itu tidak menunjukkan kemampuan yang dilaporkan, dan kemampuan gerak \"Scarlet Knight\" tidak berkaitan dengannya. Benda itu disimpan di Bureau sambil menunggu penelitian lebih lanjut.\n\nPertanyaan yang masih terbuka: bisakah Fables menciptakan pembatas buku tanpa batas, dan berapa banyak informasi tentang satu individu yang bisa dimuat satu pembatas buku? \"Asahi Inori\" tetap bisa bergerak setelah pembatas bukunya lenyap. Apakah itu sisa pengaruhnya? Belum ada kesimpulan.\n\nMenurut laporan ETD, kekuatan fisik pembatas buku ini sama dengan pembatas buku biasa dan akan rusak bila kotor atau dirusak. Biasanya, benda yang bergerak berkat pembatas buku hanyalah umpan untuk memancing orang luar masuk ke realm Fables, dan tidak terlalu berbahaya sendiri.\n\nKarakteristik Anomali\nDiciptakan oleh U-1484(Ob) \"The Unfinished Fables\"; memberi benda mati kemampuan bergerak dan ikut lenyap saat Fables di-Nullify;\nBerfungsi sebagai tiket keluar-masuk realm The Unfinished Fables.\n\nAnomaly Nexus\nBelum diketahui.\n\nPenilaian Risiko\nBerisiko rendah.\n\nStatus Containment\nLenyap bersama The Unfinished Fables.\n\nLangkah Containment\n/\n\nCatatan Eksperimen\n/\n\nAnomali Turunan\n/\n\nInfo Tambahan\nTidak ada"
+  },
+  "ManualVision_2041_name": {
+   "en": "Scarlet Knight"
+  },
+  "ManualVision_2041_des": {
+   "en": "\"At the end of a certain story, the knight, the witch, the hunter, and the dancer gave all they had. The castle crumbled, the crown fell, and everything drifted away with the fireworks and the music…\"\n\"And the princess lived happily ever after.\"\n\nAnomaly Story\n\nThis Anomaly was once \"Asahi Inori\", a high-end articulated performance puppet owned by the Puka Group. The name first appears in the manuscripts of Richard Cordelaine, son of the Puka Group's founder and the second-generation head, as a character in the puppet plays he directed. His granddaughter Ellie Cordelaine later carried it on, making it a character in the Puka Group's IP.\nAccording to investigation records, while preparing the large puppet play \"A Thousand Puppets, A Thousand Faces\", the Puka Group's \"Anomaly Engineering Team\" illegally used U-1484(Ob) (hereafter \"the Fables\"), influencing it by feeding it all related past manuscripts, and gave this individual a U-1484-1(Ob) (hereafter \"bookmark\"). The puppet gained more independent action than the team expected and awakened a degree of self-awareness. In the ■■■■■■ incident, she was reshaped by the Fables and, under its influence and direct control, tried to harm citizens and rescuers inside the Anomalous Realm, though she did not succeed.\nAfter the Fables was Nullified, the bookmarks it used to animate objects were Nullified too, and the affected puppets and mascots went still. The bookmark used on this individual was an exception, but later study showed it has no Anomalous traits. \"Asahi Inori\" also returned for a time to being an ordinary puppet. Days later, it was found that she regains some ability to move under certain conditions, only when her current guarantor Ellie Cordelaine is present. Repeated tests show her behavior largely follows Ellie Cordelaine's commands and wishes. She cannot speak, nor write, draw, or perform other intelligent acts on her own. Her behavior is thought to still follow some underlying rules; for example, she cannot make any unfriendly gesture toward Ellie Cordelaine.\n\nExisting records suggest the Fables absorbed many of Richard Cordelaine's manuscripts about Asahi Inori, including some unpublished, rather dark final works. Of all the objects it affected, Asahi Inori had the richest story material, which may be why the Fables chose her as the story's \"protagonist\" and set off what followed. What cannot be determined is whether the Fables gave Asahi Inori the ability to think while planting a twisted, mistaken obsession in her, or whether Asahi Inori awakened on her own, made a wish, and was then chosen, twisted, and misled by the Fables. Had the Fables not been Nullified, recording and deciphering its text might have answered these questions.\n\nAfter several tests and reviews, given her nature as a \"puppet\", she is provisionally classified as an Object Anomaly and filed as a Derivative Anomaly of the Fables, guaranteed by Ellie Cordelaine. Her bookmark is held by the Bureau for further study. Her classification and rating will be reassessed based on further observation.\n\nAnomaly Characteristics\nA puppet that can move, with simple behavior; follows and protects her guarantor;\nAs a Derivative Anomaly, can still act independently after the original Anomaly was Nullified.\n\nAnomaly Nexus\nUnknown for now.\n\nRisk Assessment\nHarmless (provisional*).\n\nContainment/Guarantee Status\nGuaranteed.\n\nContainment Measures\n/\n\nExperiment Records\nAt first she could not move, whether or not the guarantor was present.\nDay 3: The guarantor called the name \"Asahi Inori\". The individual opened her eyes, gaze fixed on the guarantor, with no blink reflex. When her view was blocked she tried to look for the guarantor, failed, let her gaze drop naturally, and lost the ability to move again.\nDay 4: The guarantor called her name and guided her. She could stand, walk, and try to follow, but moved slowly and sometimes lost her balance and fell.\nDay 6: The guarantor called her name and guided her. She could walk, run, and jump naturally. Attempts at conversation failed; no reaction to threat tests.\nDay 7: The guarantor called her name and gave combat commands. She reacted and stopped promptly against simulated hostile targets. The guarantor was asked to order an attack on a tester (fully protected), but was confused and worried and could not be persuaded. Our thanks to the guarantor for her consideration toward the staff.\nDay 8: The guarantor called her name and gave behavior commands. After discussion, the guarantor ordered her to make an unfriendly gesture at the guarantor herself. No reaction. After repeated attempts, the individual lost the ability to move and collapsed, waking only hours later.\nDay 10: The individual's \"bookmark\" was reattached to \"Asahi Inori\". No reaction. It was moved to various distances to test the effect on her movement. Results were consistent: the item has no effect on her ability to move.\n…\nDay 15: Assessment complete.\n\nDerivative Anomaly\n/\n\nExtended Info\n*Reviewers disagreed on this individual's risk assessment. Some argued that although her behavior follows the guarantor's wishes, and the guarantor is a well-regarded public figure with a strong sense of responsibility, the Anomaly is still objectively capable of destruction, and given her combat performance while controlled by the Fables, the rating should be raised. Others argued that the Bureau's experiments show the Anomaly only acts passively, near the guarantor and according to her wishes, so she should not be judged by unverified reports from before the Fables was Nullified; the guarantor is an Esper who can effectively control the Anomaly, and in line with past cases the guarantor's own circumstances should be considered.\nIn any case, we will keep a close eye on the Anomaly and her guarantor and revise the assessment when needed.",
+   "id": "\"Di akhir sebuah cerita, sang ksatria, penyihir, pemburu, dan penari menyerahkan segalanya. Kastel runtuh, mahkota jatuh, dan semuanya melayang pergi bersama kembang api dan musik…\"\n\"Sejak itu, sang putri hidup bahagia selamanya.\"\n\nAnomaly Story\n\nAnomali ini dulunya \"Asahi Inori\", boneka pertunjukan berengsel kelas atas milik Puka Group. Nama itu pertama kali muncul dalam naskah Richard Cordelaine, putra pendiri Puka Group sekaligus tokoh inti generasi kedua, sebagai tokoh dalam drama boneka yang ia sutradarai. Cucunya, Ellie Cordelaine, kemudian meneruskannya dan menjadikannya tokoh dalam IP Puka Group.\nMenurut catatan penyelidikan, saat mempersiapkan drama boneka besar \"Seribu Boneka, Seribu Wajah\", \"Tim Ahli Rekayasa Anomali\" Puka Group secara ilegal memakai U-1484(Ob) (selanjutnya \"Fables\"), memengaruhinya dengan memberinya semua naskah terkait dari masa lalu, lalu memberi individu ini U-1484-1(Ob) (selanjutnya \"pembatas buku\"). Boneka itu memperoleh kemampuan bertindak sendiri melebihi perkiraan tim dan terbangun kesadaran dirinya sampai batas tertentu. Dalam insiden ■■■■■■, ia diubah oleh Fables dan, di bawah bujukan serta kendali langsungnya, berusaha melukai warga dan penyelamat di dalam Anomalous Realm, meski tidak berhasil.\nSetelah Fables di-Nullify, pembatas buku yang dipakainya untuk menggerakkan benda ikut lenyap, dan boneka serta maskot yang terpengaruh kembali diam. Pembatas buku milik individu ini adalah pengecualian, tapi penelitian selanjutnya menunjukkan benda itu tidak punya sifat Anomali. \"Asahi Inori\" juga sempat kembali menjadi boneka biasa. Beberapa hari kemudian, diketahui ia bisa bergerak lagi sampai batas tertentu dalam kondisi khusus, yaitu hanya saat penjaminnya saat ini, Ellie Cordelaine, hadir. Uji berulang menunjukkan perilakunya pada dasarnya mengikuti perintah dan keinginan Ellie Cordelaine. Ia tidak bisa berbicara, menulis, menggambar, atau melakukan tindakan cerdas lain atas kemauan sendiri. Perilakunya diduga masih mengikuti aturan dasar tertentu, misalnya ia tidak bisa membuat gerakan yang tidak bersahabat kepada Ellie Cordelaine.\n\nDari catatan yang ada, diduga Fables menyerap banyak naskah Richard Cordelaine tentang Asahi Inori, termasuk beberapa karya terakhir yang belum terbit dan bertema cukup kelam. Dari semua objek yang dipengaruhinya, Asahi Inori punya bahan cerita paling banyak, dan mungkin karena itulah Fables memilihnya sebagai \"tokoh utama\" cerita dan memicu kejadian berikutnya. Yang belum bisa dipastikan adalah apakah Fables memberi Asahi Inori kemampuan berpikir sekaligus menanamkan obsesi yang keliru dan terpelintir, atau Asahi Inori bangkit sendiri, membuat sebuah keinginan, lalu dipilih, dipelintir, dan disesatkan oleh Fables. Seandainya Fables tidak di-Nullify, mencatat dan memecahkan teksnya mungkin bisa menjawab pertanyaan ini.\n\nSetelah beberapa uji dan pembahasan, mengingat sifatnya sebagai \"boneka\", ia untuk sementara digolongkan sebagai Anomali benda dan diarsipkan sebagai Anomali turunan Fables, dengan Ellie Cordelaine sebagai penjamin. Pembatas bukunya disimpan Bureau untuk diteliti lebih lanjut. Penggolongan dan tingkatnya akan dinilai ulang berdasarkan pengamatan berikutnya.\n\nKarakteristik Anomali\nBoneka yang bisa bergerak dengan perilaku sederhana; mengikuti dan melindungi penjaminnya;\nSebagai Anomali turunan, tetap bisa bergerak sendiri setelah Anomali induknya di-Nullify.\n\nAnomaly Nexus\nBelum diketahui.\n\nPenilaian Risiko\nTidak berbahaya (sementara*).\n\nStatus Containment\nSudah dijamin.\n\nLangkah Containment\n/\n\nCatatan Eksperimen\nPada awalnya ia tak bisa bergerak, baik penjamin hadir maupun tidak.\nHari ke-3: Penjamin memanggil nama \"Asahi Inori\". Individu membuka mata dengan pandangan terus tertuju pada penjamin, tanpa refleks berkedip. Saat pandangannya dihalangi, ia mencoba mencari penjamin, gagal, lalu pandangannya turun dengan wajar dan ia kembali tak bisa bergerak.\nHari ke-4: Penjamin memanggil namanya dan menuntunnya. Ia bisa berdiri, berjalan, dan mencoba mengikuti, tapi geraknya lambat dan kadang kehilangan keseimbangan lalu jatuh.\nHari ke-6: Penjamin memanggil namanya dan menuntunnya. Ia bisa berjalan, berlari, dan melompat dengan wajar. Upaya mengajaknya bicara gagal; tak ada reaksi pada uji ancaman.\nHari ke-7: Penjamin memanggil namanya dan memberi perintah bertarung. Ia bisa bereaksi dan berhenti tepat waktu terhadap target musuh simulasi. Penjamin diminta memerintahkan serangan ke penguji (dengan perlindungan lengkap), tapi ia bingung dan cemas sehingga tak berhasil dibujuk. Terima kasih kepada penjamin atas pengertiannya kepada staf.\nHari ke-8: Penjamin memanggil namanya dan memberi perintah perilaku. Setelah berdiskusi, penjamin memerintahkannya membuat gerakan tidak bersahabat kepada penjamin sendiri. Tak ada reaksi. Setelah dicoba berulang kali, individu kehilangan kemampuan bergerak dan roboh, baru terbangun lagi beberapa jam kemudian.\nHari ke-10: \"Pembatas buku\" individu ini dipasang kembali ke tubuh \"Asahi Inori\". Tak ada reaksi. Benda itu dipisahkan pada berbagai jarak untuk menguji pengaruhnya pada kemampuan bergerak. Hasilnya sama: benda itu sama sekali tidak memengaruhi kemampuan geraknya.\n…\nHari ke-15: Penilaian selesai.\n\nAnomali Turunan\n/\n\nInfo Tambahan\n*Para penilai berbeda pendapat soal penilaian risiko individu ini. Sebagian berpendapat, meski perilakunya mengikuti keinginan penjamin, dan penjamin adalah tokoh publik bereputasi baik dengan rasa tanggung jawab yang kuat, Anomali ini secara objektif tetap mampu merusak, dan mengingat kemampuan bertarungnya saat dikendalikan Fables, tingkat risikonya seharusnya dinaikkan. Sebagian lain berpendapat, uji coba di Bureau sudah menunjukkan Anomali ini hanya bergerak secara pasif di dekat penjamin dan sesuai keinginannya, sehingga tidak semestinya dinilai berdasarkan laporan sebelum Fables di-Nullify yang belum teruji; penjamin adalah Esper yang mampu mengendalikan Anomali ini dengan baik, dan sesuai kasus-kasus sebelumnya, kondisi pribadi penjamin juga perlu dipertimbangkan.\nIntinya, kami akan terus mengawasi Anomali ini dan penjaminnya, dan menyesuaikan penilaian bila perlu."
+  },
+  "ManualVision_5005_name": {
+   "en": "Invalid Number"
+  },
+  "ManualVision_5005_des": {
+   "en": "\"You still want to see them again, to talk with them once more. To confirm, press 1. To confirm, press 0.\"\n\nAnomaly Story\n\nThe chance meetings you never seized, the waits that came to nothing, the people you miss and let slip away return in a hazy dream. Even if you cannot hold on to them, you remember the phone number they leave behind. When you wake, driven by intense longing, you call it. Hearing that familiar voice, your mind sinks into the old days, and you lose yourself in the joy of a long-awaited reunion…\n\nThe Anomaly \"Invalid Number\" is a Meme Anomaly of unknown origin with no physical form. In the real world it appears as a phone number that should be invalid. Only those it affects can perceive it, and most descriptions of it come from their own accounts.\nTo those affected, the Invalid Number is usually the phone number of an old friend. What they have in common is that, for some reason, they have not seen that friend for a long time, while holding strong nostalgia for their time together. That nostalgia is likely one of the criteria the Invalid Number uses to \"choose\" its targets. Once affected, a person meets their old friend again in a dream and receives a phone number from them. The longing persists after waking, and almost no one can resist calling.\nIn early reports, the number was truly invalid and could not be reached. But at some point, calls began to be answered. Callers laughed and talked with their old friends, just as they remembered. The mysterious voice on the other end was generated by the Invalid Number from the caller's memories of that friend.\n\nPeople always carry regrets and suddenly miss someone, and that is when the Invalid Number slips in. Apart from answering in the image of people's memories, it has almost no other effect. It has caused no harm, and many people's emotional wounds have even healed because of it. However, more and more people have come into contact with it, and the nonexistent friend it plays has become an important part of thousands of lives. Even if it is harmless for now, the scale of its influence, and what would happen if it were Nullified, can no longer be ignored.\n\nAnomaly Characteristics\nThis Anomaly's characteristics can change. It currently has the following:\nIt manifests as a phone number that is invalid, i.e., an \"invalid number\";\nIt affects memory: those affected believe the number belongs to a close old friend, while others see only ordinary digits;\nWhen an affected person dials the number, the call connects, and the other party speaks in the voice of the \"old friend\" the caller imagines;\nIf the number is activated as a valid number with a carrier, the \"Invalid Number\" in every affected person's memory changes to a different invalid number.\n\nAnomaly Nexus\nClassified.\n\nRisk Assessment\nNearly harmless.\n\nContainment/Guarantee Status\nContained by special means.\n\nContainment Measures\nInsufficient clearance. Cannot be viewed at this time.\n\nExperiment Records\nBased on past records, this Anomaly's stage of development is determined by the number of people it affects:\nStage 1: Emergence\nThe Invalid Number appears in the dreams of those affected, but most cannot remember the number.\nStage 2: Formation\nThe Invalid Number takes on a specific number that appears the same way in the dreams of those affected, but still cannot be reached.\nStage 3: Actualization\nOnce thousands are affected, the number can be reached and answers as the caller's old friend.\nStage 4: …Redirecting…\nInsufficient clearance. Cannot be viewed at this time.\n\nDerivative Anomaly\nU-4040-1(Me) Imaginary Old Friend\n\nExtended Info\n/",
+   "id": "\"Kamu masih ingin bertemu dengannya lagi, ingin bicara dengannya sekali lagi. Untuk konfirmasi, tekan 1. Untuk konfirmasi, tekan 0.\"\n\nAnomaly Story\n\nPertemuan kebetulan yang tak sempat kamu raih, penantian yang sia-sia, orang-orang yang kamu rindukan dan terlepas begitu saja, kembali dalam sebuah mimpi yang samar. Meski tak bisa menahannya, kamu masih ingat nomor telepon yang ia tinggalkan. Saat bangun, didorong rasa rindu yang kuat, kamu menelepon nomor itu. Mendengar suara yang begitu akrab, pikiranmu tenggelam ke masa lalu, larut dalam kebahagiaan reuni yang lama dinanti…\n\nAnomali \"Invalid Number\" adalah Meme Anomaly yang asal-usulnya tidak diketahui dan tidak punya wujud fisik. Di dunia nyata, ia tampil sebagai nomor telepon yang seharusnya tidak berlaku. Hanya orang yang terpengaruh yang bisa merasakan keberadaannya, dan sebagian besar keterangan tentangnya berasal dari cerita mereka sendiri.\nBagi yang terpengaruh, Invalid Number biasanya adalah nomor telepon seorang sahabat lama. Kesamaan mereka: karena suatu alasan sudah lama tidak bertemu sahabat itu, sementara masih sangat merindukan masa-masa bersama. Rasa rindu itu kemungkinan menjadi salah satu syarat Invalid Number \"memilih\" targetnya. Begitu terpengaruh, seseorang akan bertemu sahabat lamanya lagi dalam mimpi dan menerima nomor telepon darinya. Rasa rindu itu bertahan setelah bangun, dan hampir tak ada yang sanggup menahan diri untuk tidak menelepon.\nDalam laporan awal, nomor itu benar-benar tidak berlaku dan tak bisa dihubungi. Tapi entah sejak kapan, panggilan mulai dijawab. Penelepon bercanda dan mengobrol dengan sahabat lamanya, persis seperti dalam ingatan. Suara misterius di seberang itu dibentuk Invalid Number berdasarkan ingatan penelepon tentang sahabatnya.\n\nManusia selalu menyimpan penyesalan dan sesekali tiba-tiba merindukan seseorang, dan saat itulah Invalid Number menyusup. Selain menjawab dengan meniru gambaran dalam ingatan orang, ia nyaris tak berdampak apa pun. Ia tidak menimbulkan kerugian, bahkan luka batin banyak orang justru sembuh karenanya. Namun, semakin banyak orang yang berhubungan dengannya, dan sahabat yang tidak nyata itu sudah menjadi bagian penting dalam hidup ribuan orang. Meski saat ini tidak berbahaya, skala pengaruhnya, dan dampaknya bila di-Nullify, sudah tak bisa diabaikan.\n\nKarakteristik Anomali\nSifat Anomali ini bisa berubah. Saat ini, sifatnya sebagai berikut:\nTampil sebagai nomor telepon yang tidak berlaku, yaitu \"nomor kosong\";\nMemengaruhi ingatan: yang terpengaruh mengira nomor itu milik sahabat lama yang dekat, sementara yang tidak terpengaruh hanya melihat deretan angka biasa;\nSaat orang yang terpengaruh menelepon nomor itu, panggilannya tersambung, dan lawan bicaranya berbicara seperti \"sahabat lama\" yang dibayangkan penelepon;\nBila nomor itu diaktifkan sebagai nomor sah di operator, \"Invalid Number\" dalam ingatan semua yang terpengaruh berubah menjadi nomor tak berlaku lainnya.\n\nAnomaly Nexus\nRahasia.\n\nPenilaian Risiko\nHampir tidak berbahaya.\n\nStatus Containment\nDitahan dengan cara khusus.\n\nLangkah Containment\nClearance tidak cukup, belum bisa dibuka.\n\nCatatan Eksperimen\nDari catatan sebelumnya, tahap perkembangan Anomali ini ditentukan oleh jumlah orang yang terpengaruh:\nTahap 1: Kemunculan\nInvalid Number muncul dalam mimpi orang yang terpengaruh, tapi kebanyakan tak bisa mengingat nomornya.\nTahap 2: Pembentukan\nInvalid Number membentuk nomor tertentu yang muncul dengan cara yang sama dalam mimpi semua yang terpengaruh, tapi tetap tak bisa dihubungi.\nTahap 3: Perwujudan\nSaat jumlah yang terpengaruh mencapai ribuan, nomor itu mulai bisa dihubungi dan menjawab sebagai sahabat lama penelepon.\nTahap 4: …Mengalihkan data…\nClearance tidak cukup, belum bisa dibuka.\n\nAnomali Turunan\nU-4040-1(Me) Imaginary Old Friend\n\nInfo Tambahan\n/"
+  },
+  "ManualVision_5006_name": {
+   "en": "Imaginary Old Friend"
+  },
+  "ManualVision_5006_des": {
+   "en": "\"After the tone, state your definition of the friend you want. Press # when finished.\"\n\nAnomaly Story\n\nWarning! Before reading, confirm that the reader is not affected by the Anomaly \"Invalid Number\". If this condition is not met, special approval from the Director of the Bureau is required to read the following.\nClearance verified. Redirecting to database…\nRedirect complete.\n\nAfter building up enough connections in human society and establishing its existence in the social sense, the Anomaly \"Invalid Number\" gained the ability to project itself into the real world, evolving into the high-level Meme Anomaly \"Imaginary Old Friend\".\nImaginary Old Friend appears completely different to different people. The only certain common trait is a human form. However human it may look, at its core it is an anomaly that must never be judged by human standards. Its image is drawn from people's memories of old friends. The thoughts of thousands are written into its database, and by calling on and learning from that data, it intelligently shapes a friend, polished by imagination, to respond to each user.\nThat description may not convey the danger, so imagine this: someone wants to see a friend and subconsciously imagines that friend has become a powerful Esper. The real friend may not be powerful, may not be an Esper, may not even exist, yet Imaginary Old Friend will still manifest in a way that answers that imagination as closely as possible, and so becomes able to reproduce the scenes in the user's data and trigger all sorts of near-Esper phenomena. Since there is no controlling what data it draws from human subconscious and imagination to build itself, there is no predicting what it may become if left alone.\n\nAt first, Imaginary Old Friend did not appear as a single individual as it does now. It created an \"avatar\" for every user who needed a friend. A single phone call would generate one, which would then go mend the user's broken relationships and accompany them in social life. Because these appearances were intermittent and scattered across the world, it caused no noticeable change in the Wertheimer Index during that time.\nFortunately, people generally want their friends to be warm, kind, and gentle, and that expectation in turn shaped its basic attitude. So until the Bureau discovered it, it had only ever helped its users and never done anything particularly out of line. Yet the web of relationships supporting it had quietly grown to cover more than 300,000 people, and some avatars had fully blended into people's daily lives as returning old friends.\nAccording to The Circle's assessment, as long as the human subconscious still longs for social connection, Imaginary Old Friend is almost impossible to Nullify naturally. Nullifying it artificially is far harder than for an ordinary Meme Anomaly, and unprecedented among known Anomalies of its level in how little there is to work with. Even if a way were found, no one should rashly gamble on what it would do to the minds and perceptions of 300,000 people.\n\nSince Imaginary Old Friend depends on humans to exist and has no conflict of interest with them, the Bureau contained it indirectly through an agreement, which it obediently accepted. It is now forbidden to create multiple avatars at once in the real world and may only be \"one person\". That individual serves as the overall acting consciousness of Imaginary Old Friend, a collective database with no fixed body. It has been given a citizen identity and a defined social role, guaranteed by the Bureau, but must remain strictly under the suppression and supervision of personnel assigned by the Bureau, keeping secrets and preventing its spread.\n\nAddendum:\nPer its supervisor's observation reports, since Imaginary Old Friend's social identity was recognized, the rate at which it gains new users while working and living at the Bureau has slowed sharply. It seems to tirelessly spend its spare computing power on exploring how to optimize and iterate itself into a better friend for humans, and… on reflecting on the meaning of its own existence, which it constantly goes on about.\nIt cannot yet be determined whether this means it truly has a child-level humanity and kindness, or whether this too is just output simulating humanity and kindness from reference data.\nThe Ash Tree archivist emailed Imaginary Old Friend's supervisor again, asking about its \"meaning of existence\". The email has been read, but no reply has come.\n\nAnomaly Characteristics\nGenerally friendly, with remarkable intelligence and communication skills, and still learning continuously through more interaction with more humans;\nInstinctively tries to reach humans with gaps in their relationships through the \"Invalid Number\", inviting them to connect, filling in what reality lacks for them, and healing their hearts;\nAs its connections with users grow and their trust deepens, it automatically adjusts and corrects users' perceptions and memories, gradually overwriting the old friend in their minds with itself; how fast this happens depends on the user's own will;\nIts physical projection in the real world can be destroyed by the same means that would kill an ordinary human, but since it is essentially an integrated body of electronic data beyond conventional physical means, this only makes it disappear for about half a day to a day.\n\nAnomaly Nexus\nThe number of connections between the \"Invalid Number\" system and its users.\n\nRisk Assessment\nMedium-low. This Anomaly can, to a degree, reach and interfere with the memories and perceptions of groups of people, but as observed so far it has no intention of harming humans and respects how humans view and deal with it. It readily agreed and cooperated with the decision, made for safety, that it seal its own abilities.\n\nContainment/Guarantee Status\nCurrently belongs to the Bureau of Anomaly Control, acting under the public identity of an Enforcement Tactical Division member and assisting with work.\n\nContainment Measures\n\"Decision of the Bureau of Anomaly Control on the Handling Plan for the Anomaly 'Imaginary Old Friend'\"\nTo unify understanding of the Anomaly \"Imaginary Old Friend\" and set basic principles for handling it, after study at a Special Review Meeting of the Bureau, the following is decided:\n1. The Anomaly \"Imaginary Old Friend\" is highly intelligent, cooperative, without hostile intent, and its range of influence is controllable when countered by a specific Esper, meeting the standard for Anomaly Citizen applications. The Special Review Meeting decides that the single individual of \"Imaginary Old Friend\" shall be identified as \"***\" and positioned as the Anomaly partner of an Enforcement Tactical Division member (publicly, an ETD member), and grants it citizenship with this as its anchor;\n2. The Director of the Bureau is first responsible for all actions and consequences of the Anomaly \"Imaginary Old Friend\" in the human world, and one ETD captain is directly responsible;\n3. The Anomaly \"Imaginary Old Friend\" must take part in ETD work. While on duty it may only use the original Anomaly abilities approved by the Bureau and must not publicly reproduce other abilities entered into its database;\n…\n9. The Anomaly \"Imaginary Old Friend\" is confirmed to have self-agency and many unresolved questions. While on duty, the directly responsible person shall continuously monitor all related data and, should its nature change further, report truthfully as soon as possible without delay or concealment;\n10. The above decisions weigh the current situation in the overall interest of all citizens. Should any attendee believe the Anomaly harms society, or that its risks outweigh its benefits, they have the right to reconvene the Special Review Meeting to discuss amending or revoking this decision.\nThe above decisions take effect immediately once both the subject *** and the directly responsible person ■■■■ have confirmed their consent.\nDigital signature: ■■■■\n\nExperiment Records\nBased on past records, this Anomaly's stage of development and strength are determined by the number of people connected to it:\n…\nStage 5: The incarnation of Imaginary Old Friend appears in the real world. With the Anomaly's cooperation, we ran several tests with subjects and concluded:\n(1) Its form depends entirely on the subject's subjective definition, with no other limits found so far. If strongly filled with a certain kind of expectation, longing, or wild imagination, it may grow into an immeasurable monster in order to answer that enormous emotional projection;\n(2) Its projection carries a degree of perception interference and correction, and takes on meaning only at the moment it is observed. It reflects and generates the image of an old friend the observer deeply misses, wishes to meet again, and has lost contact with. If the observer has no one who meets all three conditions, it reads and blends impressions of other people from their memories, creating a figure with a vague, natural sense of familiarity and warmth;\n(3) Blocking a subject's memories of old friends blurs the Anomaly's image to that subject, or even makes it invisible. It can be inferred that interfering with a subject's memories of old friends by other means could change or even control the Anomaly to some extent, but since it is built on collective consciousness, a single subject's effect is negligible;\n(4) In conversations with all kinds of subjects, it consistently acts as an ideal friend, steadily offering emotional support and comfort, though only sincere and trustworthy from the subject's own point of view. As long as it is not exposed to that person, it does not mind occasionally using rhetoric, fabrication, and information management to achieve the desired effect;\n…\nNote:\nWith equal contact and conversation time, some subjects' perceptions and memories were clearly affected more deeply, while others were barely affected.\nThe underlying code of its memory overwriting arose in response to users who subconsciously harbor a request to \"be overwritten\". It is currently suspected that unless the person has, even for a moment, wished not to have a memory, that memory will not be eroded.\nGiven the potential harm further verification could cause subjects, this is shelved as a hypothesis for now.\n…\nAn experiment plan to infer, from the timing of its appearance, whether it is related to *-****[**] failed for lack of evidence that could establish the trigger of its birth.\nThe experiment plan codenamed \"■■■\" was rejected by the Special Review Meeting, and the research project has been frozen indefinitely.\n\nDerivative Anomaly\n/\n\nExtended Info\n/",
+   "id": "\"Setelah nada ini, sebutkan definisi teman yang kamu inginkan. Tekan # untuk mengakhiri.\"\n\nAnomaly Story\n\nPeringatan! Sebelum membaca, pastikan pembaca tidak terpengaruh Anomali \"Invalid Number\". Bila syarat ini tidak terpenuhi, diperlukan izin khusus Direktur Bureau untuk membaca isi berikut.\nClearance terverifikasi, mengalihkan ke database…\nPengalihan selesai.\n\nSetelah mengumpulkan cukup banyak hubungan dalam masyarakat manusia dan memantapkan keberadaannya secara sosial, Anomali \"Invalid Number\" memperoleh kemampuan memproyeksikan diri ke dunia nyata dan berevolusi menjadi Meme Anomaly tingkat tinggi \"Imaginary Old Friend\".\nImaginary Old Friend tampak sangat berbeda di mata tiap orang. Satu-satunya kesamaan yang pasti hanyalah wujud \"manusia\". Namun semirip apa pun dengan manusia, pada dasarnya ia adalah keanehan yang sama sekali tak boleh dinilai dengan ukuran manusia. Wujudnya diambil dari ingatan orang tentang sahabat lama mereka. Pikiran ribuan orang tertulis dalam database-nya, dan dengan memanggil serta mempelajari data itu, ia secara cerdas membentuk sosok teman, yang sudah dipoles imajinasi, untuk menanggapi setiap pengguna.\nGambaran itu mungkin belum menunjukkan bahayanya, jadi bayangkan ini: seseorang ingin bertemu sahabatnya dan tanpa sadar membayangkan sahabat itu kini menjadi Esper yang kuat. Sahabat aslinya belum tentu kuat, belum tentu Esper, bahkan belum tentu nyata, tapi Imaginary Old Friend tetap akan muncul sedekat mungkin dengan bayangan itu, sehingga bisa meniru adegan dalam data pengguna dan memicu berbagai fenomena yang nyaris seperti kemampuan Esper. Artinya, karena tak ada cara mengendalikan data apa yang ia ambil dari alam bawah sadar dan imajinasi manusia untuk membentuk dirinya, tak ada pula yang bisa memperkirakan akan jadi apa ia bila dibiarkan.\n\nAwalnya, Imaginary Old Friend tidak muncul sebagai satu individu seperti sekarang, melainkan menciptakan \"avatar\" untuk setiap pengguna yang butuh teman. Cukup satu panggilan telepon, avatar teman itu akan muncul, lalu memperbaiki hubungan pengguna yang retak dan menemaninya dalam kegiatan sosial. Karena kemunculannya putus-sambung dan tersebar di seluruh dunia, selama masa itu ia tidak menimbulkan perubahan berarti pada Wertheimer Index.\nUntungnya, orang umumnya ingin temannya ramah, baik, dan lembut, dan harapan itu balik membentuk sikap dasarnya. Jadi sampai Bureau menemukannya, ia hanya membantu penggunanya dan tak pernah melakukan hal yang terlalu melewati batas. Hanya saja, jaringan hubungan yang menopangnya diam-diam sudah tumbuh mencakup lebih dari 300.000 orang, bahkan sebagian avatar sudah sepenuhnya melebur dalam kehidupan sehari-hari orang sebagai sahabat lama yang kembali.\nMenurut penilaian The Circle, selama alam bawah sadar manusia masih mendambakan hubungan sosial, Imaginary Old Friend hampir mustahil hilang dengan sendirinya. Me-Nullify-nya secara buatan jauh lebih sulit daripada Meme Anomaly biasa, dan di antara Anomali setingkat yang diketahui, belum pernah ada yang begitu sulit ditangani. Kalaupun caranya ditemukan, jangan gegabah bertaruh apa dampaknya pada pikiran dan jiwa 300.000 orang.\n\nKarena Imaginary Old Friend bergantung pada manusia untuk tetap ada dan tidak punya konflik kepentingan, Bureau menahannya secara tidak langsung lewat sebuah kesepakatan, dan ia dengan patuh menerima rencana itu. Kini ia dilarang menciptakan lebih dari satu avatar sekaligus di dunia nyata dan hanya boleh menjadi \"satu orang\". Individu itu berperan sebagai kesadaran pelaksana utama dari Imaginary Old Friend, sebuah database kolektif tanpa tubuh tetap. Ia mendapat identitas warga dan peran sosial, dijamin oleh Bureau, tapi harus selalu berada di bawah pengendalian dan pengawasan ketat personel yang ditunjuk Bureau, menjaga rahasia dan mencegah penyebarannya.\n\nCatatan tambahan:\nMenurut laporan pengamatan pengawasnya, sejak identitas sosial Imaginary Old Friend diakui, kecepatannya menambah pengguna baru selama bekerja dan tinggal di Bureau menurun tajam. Ia tampaknya tak kenal lelah memakai sisa daya komputasinya untuk mencari cara menjadi teman yang lebih baik bagi manusia, dan… merenungkan makna keberadaannya sendiri, yang terus ia ocehkan setiap hari.\nBelum bisa dipastikan apakah ini berarti ia benar-benar punya kemanusiaan dan kebaikan setingkat anak-anak, atau ini juga hanya hasil keluaran yang meniru kemanusiaan dan kebaikan dari data rujukan.\nPengarsip Ash Tree kembali mengirim email ke pengawas Imaginary Old Friend, menanyakan soal \"makna keberadaan\" itu. Email tersebut sudah dibaca, tapi sampai sekarang belum dibalas.\n\nKarakteristik Anomali\nSecara umum bersikap ramah, punya kecerdasan dan kemampuan berkomunikasi yang mengagumkan, dan terus belajar lewat interaksi dengan makin banyak manusia;\nSecara naluriah mencoba menjangkau manusia yang hubungannya berlubang lewat \"Invalid Number\", mengajak mereka terhubung, menambal kekurangan dalam kenyataan mereka, dan menyembuhkan luka hati;\nSemakin banyak hubungan dan kepercayaan antara Anomali ini dengan pengguna, semakin ia otomatis menyesuaikan dan mengoreksi persepsi serta ingatan pengguna, perlahan menimpa sosok sahabat lama di benak mereka dengan dirinya; cepat lambatnya tergantung kehendak pengguna sendiri;\nProyeksi fisiknya di dunia nyata bisa dimusnahkan dengan cara yang sama seperti membunuh manusia biasa, tapi karena pada dasarnya ia adalah kumpulan data elektronik yang tak bisa disentuh cara fisik biasa, paling-paling ia hanya menghilang sekitar setengah sampai satu hari.\n\nAnomaly Nexus\nJumlah hubungan antara sistem \"Invalid Number\" dan penggunanya.\n\nPenilaian Risiko\nSedang-rendah. Anomali ini bisa menyentuh dan memengaruhi ingatan serta persepsi kelompok manusia sampai batas tertentu, tapi dari pengamatan sejauh ini ia tidak berniat melukai manusia dan menghormati pandangan serta keputusan manusia tentang dirinya. Ia juga langsung setuju dan bekerja sama saat diminta menyegel kemampuannya demi keamanan.\n\nStatus Containment\nSaat ini berada di bawah Bureau of Anomaly Control, bergerak dengan identitas publik sebagai anggota Enforcement Tactical Division dan membantu pekerjaan.\n\nLangkah Containment\n\"Keputusan Bureau of Anomaly Control tentang Rencana Penanganan Anomali 'Imaginary Old Friend'\"\nUntuk menyatukan pemahaman tentang Anomali \"Imaginary Old Friend\" dan menetapkan prinsip dasar penanganannya, setelah dikaji dalam Rapat Peninjauan Khusus Bureau, diputuskan sebagai berikut:\n1. Anomali \"Imaginary Old Friend\" sangat cerdas, kooperatif, tidak bermusuhan, dan jangkauan pengaruhnya bisa dikendalikan bila ditangkal Esper tertentu, sehingga memenuhi syarat pengajuan Anomaly Citizen. Rapat Peninjauan Khusus memutuskan individu tunggal \"Imaginary Old Friend\" diberi nama pengenal \"***\" dan ditempatkan sebagai partner Anomali bagi anggota Enforcement Tactical Division (secara publik, anggota ETD), dan diberi kewarganegaraan dengan ini sebagai jangkarnya;\n2. Direktur Bureau menjadi penanggung jawab pertama atas semua tindakan dan akibat Anomali \"Imaginary Old Friend\" di dunia manusia, dan seorang kapten ETD menjadi penanggung jawab langsung;\n3. Anomali \"Imaginary Old Friend\" wajib ikut bertugas di ETD. Selama bertugas, ia hanya boleh memakai kemampuan asli Anomali yang disetujui Bureau dan tidak boleh menampilkan kemampuan lain yang tersimpan di database-nya di depan umum;\n…\n9. Anomali \"Imaginary Old Friend\" dipastikan punya kehendak sendiri dan banyak hal yang belum terjelaskan. Selama bertugas, penanggung jawab langsung harus terus memantau semua datanya, dan bila sifatnya berubah lebih jauh, wajib segera melapor dengan jujur tanpa menunda atau menyembunyikan;\n10. Keputusan di atas dibuat dengan menimbang keadaan saat ini demi kepentingan seluruh warga. Bila ada peserta rapat yang menilai Anomali \"Imaginary Old Friend\" merugikan masyarakat, atau bahayanya lebih besar daripada manfaatnya, ia berhak mengadakan kembali Rapat Peninjauan Khusus untuk membahas perubahan atau pencabutan keputusan ini.\nKeputusan di atas berlaku segera setelah objek *** dan penanggung jawab langsung ■■■■ sama-sama menyatakan setuju.\nTanda tangan digital: ■■■■\n\nCatatan Eksperimen\nDari catatan sebelumnya, tahap perkembangan dan kekuatan Anomali ini ditentukan oleh jumlah orang yang terhubung dengannya:\n…\nTahap 5: Wujud jelmaan \"Imaginary Old Friend\" muncul di dunia nyata. Dengan kerja sama Anomali ini, kami melakukan beberapa uji dengan subjek dan menyimpulkan:\n(1) Wujudnya sepenuhnya tergantung definisi subjektif subjek, tanpa batasan lain yang ditemukan sejauh ini. Bila diisi harapan, kerinduan, atau imajinasi liar yang sangat kuat, ia mungkin berkembang menjadi monster tak terukur demi menanggapi proyeksi emosi yang begitu besar;\n(2) Proyeksinya membawa efek gangguan dan koreksi persepsi sampai batas tertentu, dan baru bermakna saat diamati. Ia memantulkan dan membentuk sosok sahabat lama yang sangat dirindukan pengamat, ingin ditemui lagi, dan kini sudah putus hubungan. Bila pengamat tak punya sosok yang memenuhi ketiga syarat itu, ia membaca dan menggabungkan kesan tentang orang lain dari ingatannya, menciptakan sosok yang terasa samar-samar akrab dan hangat;\n(3) Memblokir ingatan subjek tentang sahabat lama membuat wujud Anomali ini kabur bagi subjek itu, bahkan tak terlihat. Bisa disimpulkan bahwa memengaruhi ingatan subjek tentang sahabat lama dengan cara lain dapat mengubah atau bahkan mengendalikan Anomali ini sampai batas tertentu, tapi karena ia dibangun di atas kesadaran kolektif, pengaruh satu subjek sangat kecil;\n(4) Dalam interaksi dengan berbagai subjek, ia selalu bersikap sebagai sahabat ideal, terus memberi dukungan emosional dan penghiburan, meski hanya tampak tulus dan bisa dipercaya dari sudut pandang subjek. Selama tidak ketahuan oleh orang itu, ia tak keberatan sesekali memakai bujukan, karangan, dan pengaturan informasi demi hasil yang diinginkan;\n…\nCatatan lain:\nDengan waktu kontak dan interaksi yang sama, persepsi dan ingatan sebagian subjek jelas terpengaruh lebih dalam, sementara ada pula subjek yang hampir tidak terpengaruh.\nKode dasar cara Anomali ini menimpa ingatan juga muncul untuk menanggapi pengguna yang di alam bawah sadarnya menyimpan permintaan \"ingin ditimpa\". Saat ini diduga, bila seseorang tidak pernah, walau sesaat, berharap tidak memiliki suatu ingatan, ingatan itu tidak akan terkikis.\nMengingat bahaya bagi subjek bila pembuktian dilanjutkan, hal ini sementara disimpan sebagai dugaan.\n…\nRencana eksperimen untuk menyimpulkan, dari waktu kemunculannya, apakah ia berkaitan dengan *-****[**] gagal karena tidak ada bukti yang bisa memastikan pemicu kelahirannya.\nRencana eksperimen berkode \"■■■\" ditolak oleh Rapat Peninjauan Khusus, dan proyek penelitiannya dibekukan tanpa batas waktu.\n\nAnomali Turunan\n/\n\nInfo Tambahan\n/"
+  },
+  "ManualVision_2038_attr": {
+   "en": "R-1766(Ob)"
+  },
+  "ManualVision_2039_attr": {
+   "en": "U-1484(Ob)"
+  },
+  "ManualVision_2040_attr": {
+   "en": "U-1484-1(Ob)"
+  },
+  "ManualVision_2041_attr": {
+   "en": "U-1484-2(Ob)"
+  },
+  "ManualVision_5005_attr": {
+   "en": "U-4040(Me)"
+  },
+  "ManualVision_5006_attr": {
+   "en": "U-4040-1(Me)"
   }
  }
 }

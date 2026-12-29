@@ -3,7 +3,7 @@
     "why": "Ellie dan Arc khasnya masih leak (rilis fase 2 versi 1.6). Disembunyikan dari situs sampai tanggal ini, lalu tampil sendiri.",
     "until": "2027-01-13T00:00:00+07:00",
     "keys": ["ellie", "1044", "flower-box-theater", "fork_ellie"],
-    "idPattern": "(^|_)(1044|ellie)($|_)",
+    "idPattern": "(^|_)(1044|[Ee]llie|Eri)($|_)|^(fork_choosebox_eri|Figure_eri_02_\\d+)$",
     "names": ["Ellie", "Flower Box Theater"],
     "routes": ["esper/ellie", "arc/flower-box-theater"]
   }

@@ -83,13 +83,22 @@ def build_story():
             "chapter": txt(ns, f"Main_{m.group(2).split('_')[0]}") if m.group(1) == "Main" else "",
             "title": name(title), "summary": pair(B.clean(v), "ringkasan-cerita"),
         })
-    # bab 1.9 ada di tabel terpisah (ST_Main_Exe01)
-    exe_t, exe_d = txt("ST_Main_Exe01", "Main_1_9"), txt("ST_Main_Exe01", "Main_1_9_des")
-    if exe_t and exe_d:
-        out.append({"id": "Main_1_9", "group": "utama", "chapter": txt(ns, "Main_1"), "title": name(exe_t), "summary": pair(exe_d, "ringkasan-cerita")})
-    out.sort(key=lambda x: (x["group"] != "utama", [int(p) if p.isdigit() else 0 for p in re.findall(r"\d+", x["id"])] or [0], x["id"]))
-    # gambar bab dari menu "Plot Review" di game
+    # bab baru (1.9, 1.10, ...) teksnya ada di tabel lain (ST_Main_Exe01, ST_Chapter, ST_MainDialogue_*):
+    # ikuti TableId/Key dari menu "Plot Review" di game
     main_dt = B.table("DataTable/ReviewQuest/DT_MainReviewQuestData.json")
+    have = {x["id"] for x in out}
+
+    def ref(r):
+        return txt((r.get("TableId") or "").rsplit(".", 1)[-1], r.get("Key") or "") if isinstance(r, dict) else ""
+
+    for rid, row in main_dt.items():
+        if rid in have:
+            continue
+        t, d = ref(row.get("TitleDes")), ref(row.get("PlotDes"))
+        if t and d:
+            out.append({"id": rid, "group": "utama", "chapter": ref(row.get("Section")) or txt(ns, "Main_" + rid.split("_")[1]),
+                        "title": name(t), "summary": pair(d, "ringkasan-cerita")})
+    out.sort(key=lambda x: (x["group"] != "utama", [int(p) if p.isdigit() else 0 for p in re.findall(r"\d+", x["id"])] or [0], x["id"]))
     sub_dt = B.table("DataTable/ReviewQuest/DT_SubRoleReviewQuestDataTable.json")
     roles = B.table("DataTable/ReviewQuest/DT_RoleReviewQuestDataTable.json")
     by_title = {B.loc_text(v["TitleDes"]).strip().lower(): v for v in sub_dt.values()}

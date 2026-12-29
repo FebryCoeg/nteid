@@ -35,3 +35,10 @@ test("setelah tanggalnya data tidak diubah", () => {
   const d = [{ slug: "ellie" }];
   assert.equal(Em.scrub(d, Em.active(rules, after)), d);
 });
+
+test("item Ellie bernama internal Eri ikut tersembunyi, figur Asahi Inori yang sudah rilis tetap tampil", () => {
+  const E = Em.active(rules, before);
+  const ids = ["Dicelimite_Eri", "WeaponGacha_Eri", "1044_LotteryShow_Eri", "Figure_eri_02_001", "fork_choosebox_eri",
+    "BusinessCard_Characterawaken_Eri", "Fashion_glide_1044", "Figure_eri_01_001", "Dicelimite_Nitsa", "fork_choosebox_elyms"];
+  assert.deepEqual(Em.scrub(ids.map((id) => ({ id })), E).map((x) => x.id), ["Figure_eri_01_001", "Dicelimite_Nitsa", "fork_choosebox_elyms"]);
+});
