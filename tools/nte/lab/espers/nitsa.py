@@ -8,8 +8,9 @@ from ..engine import Effect, Hit
 SLUG = "nitsa"
 SIGNATURE = "e8-q"
 TEAM = {"ally_redirect_support": 3, "ally_support": 1, "boss": True}
-# Total stat dari cassette (main + sub + set), di luar stat dasar karakter dan Arc. Asumsi build standar.
-PANEL = {"atk_pct": 0.35, "atk_flat": 200, "cr": 0.25, "cd": 0.60, "dmg": {"psyche": 0.10, "all": 0.18}}
+# Total stat dari cassette (main + sub + set), di luar stat dasar karakter dan Arc. Disetel supaya panel memenuhi
+# syarat minimal build video di builds_curated (ATK 2000, CRIT Rate 60%); CRIT DMG 170% adalah asumsi.
+PANEL = {"atk_pct": 0.75, "atk_flat": 200, "cr": 0.31, "cd": 1.20, "dmg": {"psyche": 0.10, "all": 0.18}}
 ASSUMPTIONS = [
     "Satu rotasi dari awal pertarungan, ~29 detik: [Induce Fear → Blockade 1-5] → Hyper-Empathy → Fear Form 1-3 → "
     "Check (3 stack) → Blockade 1-5 → Induce Fear → Hyper-Empathy → Fear Form 1-3 → keluar medan → 3 aksi rekan "
@@ -17,8 +18,8 @@ ASSUMPTIONS = [
     "Durasi aksi (detik, perkiraan): Induce Fear 1,0 · Blockade 1-5 3,5 · Hyper-Empathy 1,5 · Fear Form 1-3 2,4 · "
     "Check 1,6 · aksi rekan 2,0 · The Final Piece 1,0 · Ultimate 3,0.",
     "Scattered Thoughts penuh setelah Induce Fear + Blockade 1-5. Ultimate Energy penuh sekali per rotasi.",
-    "Cassette: Devil's Blood: Curse 4 keping (Psyche DMG +10%, DMG +18%), total sub/main: ATK +35%, ATK +200, "
-    "CRIT Rate +25%, CRIT DMG +60%.",
+    "Cassette: Devil's Blood: Curse 4 keping (Psyche DMG +10%, DMG +18%), total sub/main: ATK +75%, ATK +200, "
+    "CRIT Rate +31%, CRIT DMG +120% (panel dengan e8=Q#: ATK ~1900, CRIT 60%/170%, mengikuti syarat minimal build video).",
     "Tim: rekan melakukan 3 Redirect/Support saat Nitsa di luar medan (1 di antaranya Support). Buff dari rekan tidak dihitung.",
     "Musuh: boss Abyss terbaru, satu target. Mental RES = Psyche RES.",
 ]

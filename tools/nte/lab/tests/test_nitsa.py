@@ -30,6 +30,15 @@ class T(unittest.TestCase):
         self.assertEqual(set(self.res["skills"]), {"basic", "redirect", "ultimate", "support"})
         self.assertTrue(all(v > 0 for v in self.res["substats"].values()))
 
+    def test_benchmark_order(self):
+        # Patokan video (builds_curated): e8=Q# 100, Marching 80, Hethereau's Keeper 73, Fluff 70
+        a = self.res["arcs"]
+        self.assertGreater(a["e8-q@1"], a["marching-beyond-time@1"])
+        self.assertGreater(a["marching-beyond-time@1"], a["hethereau-s-keeper@1"])
+        self.assertGreater(a["hethereau-s-keeper@1"], a["fluff-of-fearlessness@1"])
+        for slug, video in (("marching-beyond-time", 80), ("hethereau-s-keeper", 73), ("fluff-of-fearlessness", 70)):
+            self.assertLess(abs(a[slug + "@1"] - video), 10, slug)
+
 
 if __name__ == "__main__":
     unittest.main()

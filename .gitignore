@@ -6,3 +6,4 @@ tools/nte/.cache/
 
 # cache Python
 __pycache__/
+tools/nte/lab/out/

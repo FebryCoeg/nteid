@@ -106,7 +106,9 @@ def report(res):
         L.append(f"  {v:6.1f}%  {name(slug)} T{t}")
     L += ["", "Awakening (dipasang sendiri, kenaikan DPS):"]
     L += [f"  A{a}: +{v:.1f}%" for a, v in res["awakening"]["single"].items()]
-    L.append("  Urutan terbaik: " + " → ".join(f"A{x['awakening']} (+{x['gain_pct']:.1f}%)" for x in res["awakening"]["steps"]))
+    bonus = {3: ", termasuk bonus 3 Awakening", 6: ", termasuk bonus 6 Awakening"}
+    L.append("  Urutan terbaik: " + " → ".join(f"A{x['awakening']} (+{x['gain_pct']:.1f}%{bonus.get(i + 1, '')})"
+                                               for i, x in enumerate(res["awakening"]["steps"])))
     L += ["", "Naik skill Lv9→10 (kenaikan DPS):"] + [f"  {g}: +{v:.1f}%" for g, v in res["skills"].items()]
     L += ["", "Sub-stat (per satuan):"] + [f"  {k}: +{v:.2f}%" for k, v in res["substats"].items()]
     L += ["", "Porsi damage rotasi patokan:"] + [f"  {k}: {v}%" for k, v in list(res["reference"]["by_name"].items())[:10]]
