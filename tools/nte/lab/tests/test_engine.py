@@ -60,6 +60,13 @@ class T(unittest.TestCase):
         r = one(Hit(15, 1, "psyche"), eff, [(0, "redirect"), (10, "redirect")])
         self.assertAlmostEqual(r / one(Hit(0, 1, "psyche")), 1.1, 6)
 
+    def test_reset_on(self):
+        def dmg(s, n, h):
+            s.dmg["all"] = s.dmg.get("all", 0) + 0.1 * n
+        eff = [Effect("tick", dmg, duration=99, max_stacks=10, reset_on="swap_out")]
+        r = one(Hit(10, 1, "psyche"), eff, [(0, "tick"), (1, "tick"), (5, "swap_out"), (6, "tick")])
+        self.assertAlmostEqual(r / one(Hit(0, 1, "psyche")), 1.1, 6)
+
 
 if __name__ == "__main__":
     unittest.main()

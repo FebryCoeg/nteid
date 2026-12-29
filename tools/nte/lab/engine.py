@@ -50,6 +50,7 @@ class Effect:
     max_stacks: int = 1
     cooldown: float = 0.0
     name: str = ""
+    reset_on: str = ""             # kejadian yang menghapus semua stack (mis. "swap_out")
 
 
 @dataclass
@@ -83,6 +84,8 @@ def simulate(hits, events, effects, base, enemy, char_lv=80, duration=None):
 
     def fire(name, t):
         for i, e in enumerate(effects):
+            if e.reset_on and e.reset_on == name:
+                stacks[i] = []
             if e.trigger != name:
                 continue
             if i in last and t - last[i] < e.cooldown - 1e-9:
