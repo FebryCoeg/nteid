@@ -48,6 +48,29 @@ class T(unittest.TestCase):
             if slug not in arcs.MODELLED:
                 self.assertTrue(notes, slug)
 
+    def test_hp_sub(self):
+        s = Stats(base_hp=10000)
+        arcs.apply_sub(s, "HP %", 0.3)
+        self.assertAlmostEqual(s.hp_pct, 0.3)
+
+    def test_flower_box_team_buff(self):
+        effs, notes = arcs.arc_team_effects("flower-box-theater", 1, wearer_hp=21500)
+        s = Stats()
+        effs[0].apply(s, 1, Hit(0, 1))
+        self.assertAlmostEqual(s.dmg["all"], 0.003 * 21)
+        self.assertEqual(effs[0].trigger, "heal")
+        effs, _ = arcs.arc_team_effects("flower-box-theater", 1, wearer_hp=90000)
+        s = Stats(); effs[0].apply(s, 1, Hit(0, 1))
+        self.assertAlmostEqual(s.dmg["all"], 0.15)
+        self.assertEqual(arcs.arc_team_effects("e8-q", 1, wearer_hp=20000), ([], []))
+
+    def test_all_synthesis_known(self):
+        for slug in gamedata.arcs_of_type("Synthesis"):
+            effs, notes, extra = arcs.arc_effects(slug, 1, TEAM)
+            self.assertIsInstance(extra(25.0, 0.0), list)
+            if slug not in arcs.MODELLED:
+                self.assertTrue(notes, slug)
+
 
 if __name__ == "__main__":
     unittest.main()

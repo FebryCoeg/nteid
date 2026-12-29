@@ -11,7 +11,7 @@ arc_effects(slug, tier, team) -> (efek, catatan, extra_hits(cycle_len, t0) -> li
 from . import gamedata
 from .engine import Effect, Hit
 
-SUB = {"ATK %": "atk_pct", "CRIT Rate": "cr", "CRIT DMG": "cd"}
+SUB = {"ATK %": "atk_pct", "CRIT Rate": "cr", "CRIT DMG": "cd", "HP %": "hp_pct"}
 
 
 def arc_base(slug, lv=80):
@@ -112,6 +112,51 @@ def _first_step(v, team):
     return [Effect("redirect", _add("atk_pct", v[0]), duration=v[1], cooldown=v[2], name="Noros")], [], _none
 
 
+# ------------------------------------------------------------------ Synthesis
+def _hp_only(i, note=""):
+    def f(v, team):
+        return [Effect("always", _add("hp_pct", v[i]))], ([note] if note else []), _none
+    return f
+
+
+def _flower_box(v, team):
+    return [Effect("always", _add("hp_pct", v[0]))], \
+        ["Flower Box Theater: Cycle Intensity untuk target yang disembuhkan tidak dihitung"], _none
+
+
+def _eternal_waltz(v, team):
+    return [Effect("always", _add("hp_pct", v[0])),
+            Effect("ultimate", _add("dmg", v[1], "mental"), duration=v[2], name="Eternal Waltz")], [], _none
+
+
+def _whats_desired(v, team):
+    return [Effect("redirect", _add("cd", v[1]), duration=v[2], name="What's Desired"),
+            Effect("ultimate", _add("cd", v[1]), duration=v[2], name="What's Desired")], \
+        ["What's Desired: bonus Lakshana DMG tidak berlaku"], _none
+
+
+def _time_will_come(v, team):
+    return [Effect("always", _add("atk_pct", v[0])), Effect("always", _add("hp_pct", v[2]))], \
+        ["A Time Will Come: tim diasumsikan punya 3 Esper Type berbeda"], _none
+
+
+def _team_flower_box(v, wearer_hp):
+    stacks = min(50, int(wearer_hp // 1000))
+    return [Effect("heal", _add("dmg", v[1] * stacks, "all"), duration=20, name=f"Flower Box {stacks} stack")], \
+        [f"Flower Box Theater: {stacks} stack (Max HP pemakai {wearer_hp:,.0f}) = Universal DMG +{v[1] * stacks * 100:.1f}% untuk yang disembuhkan"]
+
+
+TEAM_MODELS = {"flower-box-theater": _team_flower_box}
+
+
+def arc_team_effects(slug, tier, wearer_hp):
+    """Efek Arc yang diberikan ke rekan (karakter aktif). Dikembalikan (efek, catatan)."""
+    f = TEAM_MODELS.get(slug)
+    if not f:
+        return [], []
+    return f(gamedata.arc(slug)["values"](tier), wearer_hp)
+
+
 MODELS = {
     "e8-q": _e8q,
     "marching-beyond-time": _marching,
@@ -122,5 +167,10 @@ MODELS = {
     "day-off": _atk_only("Day Off: Eclipse (Ultimate Energy dari musuh kalah) tidak dihitung"),
     "the-forgotten": _atk_only("The Forgotten: HP di atas 50% diasumsikan"),
     "first-step-to-success": _first_step,
+    "flower-box-theater": _flower_box,
+    "eternal-waltz": _eternal_waltz,
+    "what-s-desired": _whats_desired,
+    "a-time-will-come": _time_will_come,
+    "umbrella": _hp_only(0, "Umbrella: penguatan perisai tidak dihitung"),
 }
 MODELLED = set(MODELS)
