@@ -28,9 +28,16 @@ class Stats:
     res_ignore: dict = field(default_factory=dict)   # jenis (psyche/mental) -> pecahan
     res_red: dict = field(default_factory=dict)
     ratio_mult: float = 1.0                          # pengali rasio (mis. "rasio +40%")
+    base_hp: float = 0.0
+    hp_pct: float = 0.0
+    hp_flat: float = 0.0
+    heal_bonus: float = 0.0
 
     def atk(self):
         return self.base_atk * (1 + self.atk_pct) + self.atk_flat
+
+    def hp(self):
+        return self.base_hp * (1 + self.hp_pct) + self.hp_flat
 
 
 @dataclass
@@ -40,6 +47,7 @@ class Hit:
     kind: str = "psyche"           # "psyche" atau "mental" (Mental DMG mengabaikan DEF)
     tags: tuple = ()
     name: str = ""
+    scale: str = "atk"             # "atk" atau "hp" (rasio berbasis Max HP)
 
 
 @dataclass
@@ -75,7 +83,8 @@ def hit_damage(s, h, enemy, char_lv=80):
         deff = k / (enemy["def"] * (1 - s.def_red) * (1 - min(s.def_ignore, 1.0)) + k)
     res = enemy["res"].get(h.kind, enemy["res"].get("psyche", 0.0))
     resz = F.res_zone(res, reduction=s.res_red.get(h.kind, 0.0), ignore=s.res_ignore.get(h.kind, 0.0))
-    return s.atk() * h.ratio * s.ratio_mult * bonus * F.crit_mult(s.cr, s.cd) * deff * resz * (1 + s.final)
+    stat = s.hp() if h.scale == "hp" else s.atk()
+    return stat * h.ratio * s.ratio_mult * bonus * F.crit_mult(s.cr, s.cd) * deff * resz * (1 + s.final)
 
 
 def simulate(hits, events, effects, base, enemy, char_lv=80, duration=None):

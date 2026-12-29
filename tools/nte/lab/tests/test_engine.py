@@ -67,6 +67,12 @@ class T(unittest.TestCase):
         r = one(Hit(10, 1, "psyche"), eff, [(0, "tick"), (1, "tick"), (5, "swap_out"), (6, "tick")])
         self.assertAlmostEqual(r / one(Hit(0, 1, "psyche")), 1.1, 6)
 
+    def test_hp_scaling(self):
+        b = Stats(base_atk=1000, base_hp=20000, hp_pct=0.5, hp_flat=1000, cr=0.05, cd=0.5)
+        r = simulate([Hit(0, 0.1, "psyche", scale="hp")], [], [], b, ENEMY).total
+        a = simulate([Hit(0, 1.0, "psyche")], [], [], b, ENEMY).total
+        self.assertAlmostEqual(r / a, (20000 * 1.5 + 1000) * 0.1 / 1000, 6)
+
 
 if __name__ == "__main__":
     unittest.main()
