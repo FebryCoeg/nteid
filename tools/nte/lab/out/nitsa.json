@@ -1,0 +1,147 @@
+{
+ "esper": "nitsa",
+ "signature": "e8-q",
+ "enemy": {
+  "name": "Debt Collector",
+  "level_key": "19-12",
+  "def": 1080,
+  "res": {
+   "normal": 0.3,
+   "cosmos": 0.3,
+   "nature": 0.3,
+   "incantation": 0.1,
+   "chaos": 0.3,
+   "psyche": 0.1,
+   "lakshana": 0.3
+  },
+  "hp": 4369491
+ },
+ "assumptions": [
+  "Satu rotasi dari awal pertarungan, ~29 detik: [Induce Fear → Blockade 1-5] → Hyper-Empathy → Fear Form 1-3 → Check (3 stack) → Blockade 1-5 → Induce Fear → Hyper-Empathy → Fear Form 1-3 → keluar medan → 3 aksi rekan memicu Flaw in the Mind ×3 → masuk lewat Support (The Final Piece) → Ultimate.",
+  "Durasi aksi (detik, perkiraan): Induce Fear 1,0 · Blockade 1-5 3,5 · Hyper-Empathy 1,5 · Fear Form 1-3 2,4 · Check 1,6 · aksi rekan 2,0 · The Final Piece 1,0 · Ultimate 3,0.",
+  "Scattered Thoughts penuh setelah Induce Fear + Blockade 1-5. Ultimate Energy penuh sekali per rotasi.",
+  "Cassette: Devil's Blood: Curse 4 keping (Psyche DMG +10%, DMG +18%), total sub/main: ATK +35%, ATK +200, CRIT Rate +25%, CRIT DMG +60%.",
+  "Tim: rekan melakukan 3 Redirect/Support saat Nitsa di luar medan (1 di antaranya Support). Buff dari rekan tidak dihitung.",
+  "Musuh: boss Abyss terbaru, satu target. Mental RES = Psyche RES."
+ ],
+ "arcs": {
+  "e8-q@5": 138.13975906455175,
+  "e8-q@1": 100.0,
+  "hethereau-s-keeper@1": 83.6810404532574,
+  "marching-beyond-time@1": 82.20004709731833,
+  "echoes-on-hold@1": 79.95503867389249,
+  "reality-refuge@1": 69.7351685053424,
+  "blow-up-the-crowd@1": 69.3281312042227,
+  "fluff-of-fearlessness@1": 69.15031785569082,
+  "the-rain-that-shook-the-world@1": 66.54690852076888,
+  "day-off@1": 66.02397873331451,
+  "the-forgotten@1": 60.447540019527914,
+  "your-happiness-is-priceless@1": 55.99280543415467,
+  "first-step-to-success@1": 54.71489524467197,
+  "time-bandit@1": 54.0296288528178
+ },
+ "awakening": {
+  "single": {
+   "1": 15.786633150481961,
+   "2": 9.510514417784933,
+   "3": 23.12613829904859,
+   "4": 8.194140357111564,
+   "5": 0.0,
+   "6": 10.902623964578922
+  },
+  "order": [
+   3,
+   1,
+   6,
+   2,
+   4,
+   5
+  ],
+  "steps": [
+   {
+    "awakening": 3,
+    "gain_pct": 23.12613829904859,
+    "total_pct": 123.12613829904859
+   },
+   {
+    "awakening": 1,
+    "gain_pct": 18.57621125667852,
+    "total_pct": 145.99830986167
+   },
+   {
+    "awakening": 6,
+    "gain_pct": 50.324159474357266,
+    "total_pct": 219.4707321463231
+   },
+   {
+    "awakening": 2,
+    "gain_pct": 9.561725536445053,
+    "total_pct": 240.455921186981
+   },
+   {
+    "awakening": 4,
+    "gain_pct": 7.815283967491982,
+    "total_pct": 259.2482342443923
+   },
+   {
+    "awakening": 5,
+    "gain_pct": 7.5630288755266895,
+    "total_pct": 278.85525305958873
+   }
+  ]
+ },
+ "skills": {
+  "redirect": 4.45307177927714,
+  "ultimate": 1.9930191103455952,
+  "basic": 1.0951902927792245,
+  "support": 0.16202786324623908
+ },
+ "substats": {
+  "CRIT Rate +1%": 0.7925428681487432,
+  "DMG +1%": 0.6833988512279774,
+  "CRIT DMG +2%": 0.6307488824125613,
+  "ATK +10": 0.616252124099816,
+  "ATK +1%": 0.6014620731214535
+ },
+ "panel": {
+  "ATK": 1518,
+  "CRIT Rate": 54.0,
+  "CRIT DMG": 110.0
+ },
+ "reference": {
+  "dps": 16027.420321063937,
+  "total": 468000.67337506695,
+  "duration": 29.2,
+  "by_name": {
+   "Fear Form": 23.4,
+   "Blockade": 14.9,
+   "Check (Solid Emotion)": 12.5,
+   "Ultimate (Renewed Resolve)": 11.2,
+   "Ultimate (Reshaped Self)": 9.7,
+   "Flaw in the Mind": 9.5,
+   "Induce Fear": 5.0,
+   "Ultimate": 4.9,
+   "Hyper-Empathy": 4.8,
+   "The Final Piece": 2.2,
+   "Check": 1.8
+  }
+ },
+ "notes": [
+  "Discovered Check (Esper Cycle dari Support) dan Nova dari Double Check bergantung tim, tidak dihitung.",
+  "Pasif Nitsa_Passive_PsychicallyAdd/PsycheAdd (per 20 satuan +1,5%/+2%) belum diketahui pemicunya, tidak dihitung.",
+  "Level skill di atas 10 (bonus Awakening) diperkirakan dari laju kenaikan Lv9→Lv10.",
+  "Nilai sub-stat dihitung per satuan tetap (CRIT Rate +1%, CRIT DMG +2%, ATK +1%, ATK +10, DMG +1%).",
+  "Ultimate dengan Reshaped Self 3 dan Renewed Resolve 3 stack.",
+  "Blow Up the Crowd: buff ATK untuk karakter aktif saat pemakai di luar medan tidak dihitung (untuk rekan)",
+  "Day Off: Eclipse (Ultimate Energy dari musuh kalah) tidak dihitung",
+  "Echoes on Hold: DEF Ignore hanya dari awal pertarungan (Follow-up Attack tidak ada di rotasi)",
+  "Echoes on Hold: penetrasi RES Cosmos tidak berlaku",
+  "Hethereau's Keeper: Officer Whisker 1 hit tiap 1 detik (asumsi), aktif 50% waktu",
+  "Marching Beyond Time: Wastetime 3 stack dari aksi rekan (asumsi tim)",
+  "Reality Refuge: efek belum dimodelkan, hanya stat dasar",
+  "The Rain That Shook the World: tidak ada teks efek di data, hanya stat dasar",
+  "Your Happiness is Priceless: efek belum dimodelkan, hanya stat dasar",
+  "The Forgotten: HP di atas 50% diasumsikan",
+  "Time Bandit: efek belum dimodelkan, hanya stat dasar"
+ ]
+}
