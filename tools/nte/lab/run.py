@@ -40,6 +40,10 @@ def base_stats(profile, arc_slug, extra=None):
 
 
 def dps(profile, arc_slug="", tier=1, skill_lv=None, awk=(), extra=None):
+    """DPS satu Esper; untuk profil support (punya team_dps) = DPS kontribusinya ke tim."""
+    if hasattr(profile, "team_dps"):
+        r = profile.team_dps(arc_slug, tier, skill_lv, awk, extra)
+        return r, r.notes
     arc_slug = arc_slug or profile.SIGNATURE
     skill_lv = skill_lv or {g: 10 for g in GROUPS}
     hits, events, effs, dur, notes = profile.build(skill_lv, set(awk))
@@ -64,10 +68,15 @@ def compare(profile):
         for t in tiers:
             r, n = dps(profile, slug, t)
             arcs[f"{slug}@{t}"] = pct(r.dps)
+            if hasattr(r, "team_total"):
+                out.setdefault("arcs_team", {})[f"{slug}@{t}"] = 100.0 * (r.team_total / r.nitsa_alone - 1)
             allnotes += [x for x in n if x not in allnotes]
     out["arcs"] = dict(sorted(arcs.items(), key=lambda kv: -kv[1]))
 
     single = {str(a): pct(dps(profile, awk={a})[0].dps) - 100.0 for a in range(1, 7)}
+    if hasattr(ref, "team_total"):
+        out["awakening_team"] = {str(a): 100.0 * (r.team_total / r.nitsa_alone - 1)
+                                 for a in range(1, 7) for r in [dps(profile, awk={a})[0]]}
     order, have, steps = [], set(), []
     for _ in range(6):
         cur = dps(profile, awk=have)[0].dps
@@ -85,11 +94,18 @@ def compare(profile):
         skills[g] = 100.0 * (ref_dps / dps(profile, skill_lv=lv)[0].dps - 1)
     out["skills"] = dict(sorted(skills.items(), key=lambda kv: -kv[1]))
 
-    subs = {k: pct(dps(profile, extra=v)[0].dps) - 100.0 for k, v in SUBSTATS.items()}
+    subs = {k: pct(dps(profile, extra=v)[0].dps) - 100.0 for k, v in getattr(profile, "SUBSTATS", SUBSTATS).items()}
     out["substats"] = dict(sorted(subs.items(), key=lambda kv: -kv[1]))
 
-    s = base_stats(profile, sig)
-    out["panel"] = {"ATK": round(s.atk()), "CRIT Rate": round(s.cr * 100, 1), "CRIT DMG": round(s.cd * 100, 1)}
+    if hasattr(profile, "panel"):
+        out["panel"] = profile.panel(sig)
+        out["team"] = {"parts_pct_of_contribution": {k: round(100 * v / ref.total, 1) for k, v in ref.parts.items()},
+                       "contribution_pct_of_team": round(100 * ref.contrib_total / ref.team_total, 1),
+                       "team_gain_pct": round(100 * (ref.team_total / ref.nitsa_alone - 1), 1),
+                       "heal_per_cycle": round(ref.heal_per_cycle), "ellie_hp": round(ref.ellie_hp)}
+    else:
+        s = base_stats(profile, sig)
+        out["panel"] = {"ATK": round(s.atk()), "CRIT Rate": round(s.cr * 100, 1), "CRIT DMG": round(s.cd * 100, 1)}
     out["reference"] = {"dps": ref_dps, "total": ref.total, "duration": ref.duration,
                         "by_name": {k: round(100 * v / ref.total, 1) for k, v in sorted(ref.by_name.items(), key=lambda kv: -kv[1])}}
     out["notes"] = allnotes
@@ -101,14 +117,23 @@ def report(res):
     L = [f"=== NTE Lab: {res['esper']} (patokan: {name(res['signature'])} T1 = 100%) ===",
          f"Musuh: {res['enemy']['name']} Abyss {res['enemy']['level_key']} · panel: " +
          ", ".join(f"{k} {v}" for k, v in res["panel"].items()), "", "Arc (DPS relatif):"]
+    team = res.get("arcs_team")
+    if team:
+        L[-1] = "Arc (kontribusi Ellie relatif · naik damage tim dibanding Nitsa tanpa Ellie):"
     for k, v in res["arcs"].items():
         slug, t = k.split("@")
-        L.append(f"  {v:6.1f}%  {name(slug)} T{t}")
+        L.append(f"  {v:6.1f}%  {name(slug)} T{t}" + (f"   (tim +{team[k]:.1f}%)" if team else ""))
     L += ["", "Awakening (dipasang sendiri, kenaikan DPS):"]
-    L += [f"  A{a}: +{v:.1f}%" for a, v in res["awakening"]["single"].items()]
+    at = res.get("awakening_team")
+    L += [f"  A{a}: +{v:.1f}%" + (f"   (tim jadi +{at[a]:.1f}%)" if at else "") for a, v in res["awakening"]["single"].items()]
     bonus = {3: ", termasuk bonus 3 Awakening", 6: ", termasuk bonus 6 Awakening"}
     L.append("  Urutan terbaik: " + " → ".join(f"A{x['awakening']} (+{x['gain_pct']:.1f}%{bonus.get(i + 1, '')})"
                                                for i, x in enumerate(res["awakening"]["steps"])))
+    if "team" in res:
+        t = res["team"]
+        L += ["", f"Tim dengan Nitsa: Ellie menaikkan damage tim +{t['team_gain_pct']}% (kontribusi {t['contribution_pct_of_team']}% dari damage tim)",
+              "  Isi kontribusi: " + ", ".join(f"{k} {v}%" for k, v in t["parts_pct_of_contribution"].items()),
+              f"  Heal per rotasi: {t['heal_per_cycle']:,} HP (Max HP Ellie {t['ellie_hp']:,})"]
     L += ["", "Naik skill Lv9→10 (kenaikan DPS):"] + [f"  {g}: +{v:.1f}%" for g, v in res["skills"].items()]
     L += ["", "Sub-stat (per satuan):"] + [f"  {k}: +{v:.2f}%" for k, v in res["substats"].items()]
     L += ["", "Porsi damage rotasi patokan:"] + [f"  {k}: {v}%" for k, v in list(res["reference"]["by_name"].items())[:10]]

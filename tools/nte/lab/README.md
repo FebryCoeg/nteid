@@ -45,6 +45,16 @@ naik ke atas Marching.
 
 Urutan Awakening lab: A3 → A1 → A2 → A6 → A4 → A5; build video: A1 → A3 → A2 → A4 → A6 → A5.
 
+## Profil support (Ellie, 30 Des 2026)
+Profil yang punya `team_dps(...)` diukur sebagai support: nilai = kontribusi ke damage tim (damage sendiri +
+Marionette DMG + kenaikan damage Nitsa dari buff), dengan Nitsa build standar sebagai DPS. Laporan juga mencetak
+"tim +X%" (kenaikan damage tim dibanding Nitsa tanpa Ellie) dan heal per rotasi.
+
+Hasil Ellie (Lv80, A0): Flower Box Theater T1 tim +8,9% (T5 +14,2%), Eternal Waltz +5,0%, Arc lain +4,3–4,9%.
+Isi kontribusi: buff ke Nitsa 43%, Marionette 30%, damage Ellie 27%. Awakening untuk damage tim: A1 (tim jadi
++20,1%) jauh di atas yang lain; A3 +10,9%, A4 +10,0%, A5 +9,4%; A2/A6 hanya heal/banyak target. Tidak ada patokan
+video; draf build (heal) memakai urutan Arc yang sama di dua teratas.
+
 ## Batasan yang diketahui
 - Durasi aksi dan rotasi adalah perkiraan (data animasi tidak ada di NTE_Assets).
 - Stat cassette belum dibaca dari data (sistem atribut inti di `DataTable/Equipment`); panel = asumsi.
